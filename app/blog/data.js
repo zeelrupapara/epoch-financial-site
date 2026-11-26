@@ -2789,7 +2789,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "Accounts Receivable Financing is a method that allows businesses to use their outstanding invoices as collateral to secure immediate cash flow. Instead of waiting for customers to pay their invoices, companies can sell or borrow against them, providing quick access to capital. This solution helps businesses bridge the gap between invoicing and payment, improving cash flow, and enabling them to maintain operations without incurring additional debt or affecting their credit lines. AR financing is commonly used by businesses with significant receivables."
+              "text": "AR financing is a method that allows businesses to use their outstanding invoices as collateral to secure immediate cash flow. Instead of waiting for customers to pay their invoices, companies can sell or borrow against them, providing quick access to capital. This solution helps businesses bridge the gap between invoicing and payment, improving cash flow, and enabling them to maintain operations without incurring additional debt or affecting their credit lines. AR financing is commonly used by businesses with significant receivables."
           },
           {
               "type": "subheading",
@@ -2797,7 +2797,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "To fully understand Accounts Receivable Financing, it’s important to familiarize yourself with key terms that are commonly used in the process. Understanding these key terms helps businesses make informed decisions about the type of AR financing that best suits their needs and operations."
+              "text": "To fully understand invoice financing, it’s important to familiarize yourself with key terms that are commonly used in the process. Understanding these key terms helps businesses make informed decisions about the type of AR financing that best suits their needs and operations."
           },
           {
               "type": "paragraph",
@@ -2836,7 +2836,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "There are several types of Accounts Receivable Financing, each offering unique advantages and features. Understanding these options allows businesses to select the most suitable financing solution for their specific needs. Below are the most common types:"
+              "text": "There are several types of AR financing, each offering unique advantages and features. Understanding these options allows businesses to select the most suitable financing solution for their specific needs. Below are the most common types:"
           },
           {
               "type": "list",
@@ -3063,11 +3063,11 @@ export const articles = [
           },
           {
               "type": "heading",
-              "text": "Partner with EPOCH Financial for Accounts Receivable Financing Excellence"
+              "text": "Partner with EPOCH Financial for Invoice Factoring Excellence"
           },
           {
               "type": "paragraph",
-              "text": "Accounts receivable financing is a crucial financial solution for middle-market businesses. It offers the liquidity needed to ensure smooth operations, fuel growth, and address challenges effectively."
+              "text": "Invoice factoring is a crucial financial solution for middle-market businesses. It offers the liquidity needed to ensure smooth operations, fuel growth, and address challenges effectively."
           },
           {
               "type": "paragraph",
@@ -3532,7 +3532,7 @@ export const articles = [
           },
           {
               "type": "heading",
-              "text": "What Is Accounts Receivable Financing?"
+              "text": "What Is AR Financing?"
           },
           {
               "type": "paragraph",
@@ -3704,7 +3704,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "Impact on Debt: One of the major advantages of Accounts Receivable financing is that it does not appear as debt on the company’s balance sheet. Instead, it functions as an advance against receivables. Traditional loans, however, increase a company’s liabilities, affecting debt-to-equity ratios and financial flexibility."
+              "text": "Impact on Debt: One of the major advantages of working capital financing is that it does not appear as debt on the company’s balance sheet. Instead, it functions as an advance against receivables. Traditional loans, however, increase a company’s liabilities, affecting debt-to-equity ratios and financial flexibility."
           },
           {
               "type": "paragraph",
@@ -3756,7 +3756,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "At EPOCH Financial, we help businesses unlock the full potential of their business with Accounts Receivable Financing. Whether we’re supporting expansion, managing high-value contracts, or optimizing cash flow, our tailored, debt-free funding solutions ensure businesses have the liquidity needed to scale without financial constraints. We don’t let unpaid invoices slow our clients down—our financing solutions provide the capital needed to drive growth."
+              "text": "At EPOCH Financial, we help businesses unlock the full potential of their business with invoice-based financing. Whether we’re supporting expansion, managing high-value contracts, or optimizing cash flow, our tailored, debt-free funding solutions ensure businesses have the liquidity needed to scale without financial constraints. We don’t let unpaid invoices slow our clients down—our financing solutions provide the capital needed to drive growth."
           }
       ]
   },
@@ -4773,7 +4773,7 @@ export const articles = [
           },
           {
               "type": "subheading",
-              "text": "The Pros of Accounts Receivable Financing"
+              "text": "The Pros of Accounts Receivable Loans"
           },
           {
               "type": "subheading",
@@ -4781,7 +4781,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "Accounts receivable financing provides middle-market businesses with quick access to working capital without waiting for customer payments. Instead of relying on long payment cycles, companies can leverage outstanding invoices to maintain cash flow, meet operational expenses, and invest in expansion without disrupting daily financial stability. This ensures continuous growth without cash shortages."
+              "text": "Accounts receivable loans provide middle-market businesses with quick access to working capital without waiting for customer payments. Instead of relying on long payment cycles, companies can leverage outstanding invoices to maintain cash flow, meet operational expenses, and invest in expansion without disrupting daily financial stability. This ensures continuous growth without cash shortages."
           },
           {
               "type": "subheading",
@@ -4825,7 +4825,7 @@ export const articles = [
           },
           {
               "type": "paragraph",
-              "text": "Accounts receivable financing often comes with higher interest rates and fees than traditional bank loans. Lenders charge service fees, discount rates, and administrative costs, which can reduce the actual amount received. For lower middle-market companies handling high-value receivables, these costs can add up, impacting overall profitability and making it a more expensive financing option."
+              "text": "Invoice-based lending often comes with higher interest rates and fees than traditional bank loans. Lenders charge service fees, discount rates, and administrative costs, which can reduce the actual amount received. For lower middle-market companies handling high-value receivables, these costs can add up, impacting overall profitability and making it a more expensive financing option."
           },
           {
               "type": "subheading",
