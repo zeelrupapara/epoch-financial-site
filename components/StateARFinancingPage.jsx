@@ -38,6 +38,7 @@ export default function StateARFinancingPage({ data }) {
     review,
     borrowingBase,
     triggers,
+    highlights,
     industries,
     locations,
     role,
@@ -117,6 +118,7 @@ export default function StateARFinancingPage({ data }) {
                 </tbody>
               </table>
             </div>
+            {profile.outro && <p className="text-body-gray text-xs md:text-sm leading-relaxed mt-4 italic">{profile.outro}</p>}
           </FadeUp>
         </div>
       </section>
@@ -212,7 +214,33 @@ export default function StateARFinancingPage({ data }) {
         );
       })()}
 
-      {/* ─── INDUSTRIES ─── */}
+      {/* ─── HIGHLIGHTS (optional): titled cards for sections such as how a
+          facility is structured or why companies work with EPOCH ─── */}
+      {highlights && (() => {
+        const bg = nextBg();
+        return (
+          <section className={`${bg} ${SECTION}`}>
+            <div className="mx-auto max-w-[1600px]">
+              <SectionHeading eyebrow={highlights.eyebrow ?? "Our Approach"} title={highlights.title} lead={highlights.intro} />
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {highlights.points.map((p, i) => (
+                  <FadeUp key={p.title} delay={i * 50}>
+                    <div className={`flex flex-col gap-3 rounded-2xl border border-border-light ${bg === "bg-white" ? "bg-bg-alt" : "bg-white"} p-7 h-full`}>
+                      <span className="material-symbols-outlined text-primary" style={{ fontSize: 26 }}>check_circle</span>
+                      <h3 className="text-secondary font-bold text-lg leading-snug">{p.title}</h3>
+                      {p.description && <p className="text-body-gray text-sm leading-relaxed">{p.description}</p>}
+                    </div>
+                  </FadeUp>
+                ))}
+              </div>
+              {highlights.outro && <p className={`${LEAD} mt-8`}>{highlights.outro}</p>}
+            </div>
+          </section>
+        );
+      })()}
+
+      {/* ─── INDUSTRIES (optional) ─── */}
+      {industries && (
       <section className={`${nextBg()} ${SECTION}`}>
         <div className="mx-auto max-w-[1600px]">
           <SectionHeading eyebrow="Industries" title={industries.title} lead={industries.intro} />
@@ -229,13 +257,32 @@ export default function StateARFinancingPage({ data }) {
               </FadeUp>
             ))}
           </div>
+          {industries.outro && <p className={`${LEAD} mt-8`}>{industries.outro}</p>}
         </div>
       </section>
+      )}
 
       {/* ─── LOCATIONS ─── */}
       <section className={`${nextBg()} ${SECTION}`}>
         <div className="mx-auto max-w-[1600px]">
           <SectionHeading eyebrow="Locations" title={locations.title} lead={locations.intro} />
+          {/* A city is a plain name, or { name, description } when the page
+              describes the market. */}
+          {locations.cities.some((c) => typeof c !== "string") ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {locations.cities.map((c, i) => (
+                <FadeUp key={c.name} delay={i * 30}>
+                  <div className="flex items-start gap-3 rounded-2xl border border-border-light bg-bg-alt px-5 py-4 h-full">
+                    <span className="material-symbols-outlined text-primary shrink-0" style={{ fontSize: 22 }}>location_on</span>
+                    <span className="flex flex-col gap-1">
+                      <span className="text-secondary font-semibold text-base">{c.name}</span>
+                      {c.description && <span className="text-body-gray text-[13px] leading-relaxed">{c.description}</span>}
+                    </span>
+                  </div>
+                </FadeUp>
+              ))}
+            </div>
+          ) : (
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
             {locations.cities.map((city, i) => (
               <FadeUp key={city} delay={i * 30}>
@@ -246,6 +293,8 @@ export default function StateARFinancingPage({ data }) {
               </FadeUp>
             ))}
           </div>
+          )}
+          {locations.outro && <p className={`${LEAD} mt-8`}>{locations.outro}</p>}
         </div>
       </section>
 
@@ -253,7 +302,7 @@ export default function StateARFinancingPage({ data }) {
       {role && (
         <section className={`${nextBg()} ${SECTION}`}>
           <div className="mx-auto max-w-[1600px]">
-            <SectionHeading eyebrow="Our Role" title={role.title} lead={role.intro} />
+            <SectionHeading eyebrow={role.eyebrow ?? "Our Role"} title={role.title} lead={role.intro} />
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
               {role.providers.map((r, i) => (
                 <FadeUp key={r} delay={i * 40}>
@@ -272,7 +321,7 @@ export default function StateARFinancingPage({ data }) {
       {process && (
         <section className={`${nextBg()} ${SECTION}`}>
           <div className="mx-auto max-w-[1600px]">
-            <SectionHeading eyebrow="Our Process" title={process.title} lead={process.intro} />
+            <SectionHeading eyebrow={process.eyebrow ?? "Our Process"} title={process.title} lead={process.intro} />
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {process.steps.map((step, i) => (
                 <FadeUp key={step.title} delay={i * 60}>
@@ -284,6 +333,7 @@ export default function StateARFinancingPage({ data }) {
                 </FadeUp>
               ))}
             </div>
+            {process.outro && <p className={`${LEAD} mt-8`}>{process.outro}</p>}
           </div>
         </section>
       )}
@@ -312,16 +362,20 @@ export default function StateARFinancingPage({ data }) {
             <div className="overflow-x-auto rounded-2xl border border-border-light">
               <table className="w-full text-left text-sm md:text-[15px]">
                 <thead>
+                  {/* `headers` overrides the default two columns; with three, the
+                      first column labels each row. */}
                   <tr className="bg-secondary text-white">
-                    <th className="px-5 py-4 font-semibold w-1/2">Accounts Receivable Financing</th>
-                    <th className="px-5 py-4 font-semibold w-1/2">{comparison.rightLabel ?? "Traditional Factoring"}</th>
+                    {(comparison.headers ?? ["Accounts Receivable Financing", comparison.rightLabel ?? "Traditional Factoring"]).map((h, i, all) => (
+                      <th key={h} className={`px-5 py-4 font-semibold ${all.length === 2 ? "w-1/2" : i === 0 ? "w-1/5" : ""}`}>{h}</th>
+                    ))}
                   </tr>
                 </thead>
                 <tbody>
-                  {comparison.rows.map(([left, right], i) => (
+                  {comparison.rows.map((cells, i) => (
                     <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-bg-alt"}>
-                      <td className="px-5 py-4 text-secondary align-top leading-relaxed">{left}</td>
-                      <td className="px-5 py-4 text-body-gray align-top leading-relaxed">{right}</td>
+                      {cells.map((cell, j) => (
+                        <td key={j} className={`px-5 py-4 align-top leading-relaxed ${cells.length === 3 && j === 0 ? "text-secondary font-semibold" : j === 0 || (cells.length === 3 && j === 1) ? "text-secondary" : "text-body-gray"}`}>{cell}</td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>
