@@ -1,51 +1,51 @@
 version: 1
 pages:
   /:
-    title: EPOCH Financial | Middle Market Credit
-    description: EPOCH Financial provides structured credit and working capital solutions for middle market companies, including AR financing and asset-based lending.
-    keywords: middle market financing, structured credit solutions, commercial finance advisory, capital solutions for operating companies, institutional financing solutions, private credit solutions, specialty finance solutions, corporate finance advisory, liquidity solutions for middle market companies, structured capital solutions
+    title: EPOCH Financial | Structured Credit & Strategic Capital Solutions
+    description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm arranging structured credit and strategic capital solutions of $10M to $500M+ nationwide.
+    keywords: structured credit, strategic capital solutions, commercial finance advisory, institutional capital, private equity financing, large corporate financing, middle market financing, structured credit solutions, commercial finance advisory, capital solutions for operating companies, institutional financing solutions, private credit solutions, specialty finance solutions, corporate finance advisory, liquidity solutions for middle market companies, structured capital solutions
     canonical: /
     og:
-      title: EPOCH Financial | Middle Market Credit
-      description: EPOCH Financial provides structured credit and working capital solutions for middle market companies, including AR financing and asset-based lending.
+      title: EPOCH Financial | Structured Credit & Strategic Capital Solutions
+      description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm arranging structured credit and strategic capital solutions of $10M to $500M+ nationwide.
       url: https://www.epochfinancial.com
       type: website
     twitter:
       card: summary_large_image
-      title: EPOCH Financial | Middle Market Credit
-      description: EPOCH Financial provides structured credit and working capital solutions for middle market companies, including AR financing and asset-based lending.
+      title: EPOCH Financial | Structured Credit & Strategic Capital Solutions
+      description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm arranging structured credit and strategic capital solutions of $10M to $500M+ nationwide.
   /about:
-    title: About EPOCH Financial | Middle Market Credit
-    description: EPOCH Financial is a commercial finance advisory firm focused on delivering structured credit solutions for middle market companies.
+    title: About EPOCH Financial | Independent Commercial Finance Advisory
+    description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm serving middle-market and large corporations, private equity firms and their portfolio companies nationwide.
     keywords: about EPOCH Financial, commercial finance advisory, middle market, structured credit, receivable financing, asset based lending
     canonical: /about
     schema:
       breadcrumb: auto
     og:
-      title: About EPOCH Financial | Middle Market Credit
-      description: EPOCH Financial is a commercial finance advisory firm focused on delivering structured credit solutions for middle market companies.
+      title: About EPOCH Financial | Independent Commercial Finance Advisory
+      description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm serving middle-market and large corporations, private equity firms and their portfolio companies nationwide.
       url: https://www.epochfinancial.com/about
       type: website
     twitter:
       card: summary_large_image
-      title: About EPOCH Financial | Middle Market Credit
-      description: EPOCH Financial is a commercial finance advisory firm focused on delivering structured credit solutions for middle market companies.
+      title: About EPOCH Financial | Independent Commercial Finance Advisory
+      description: Established in 1999, EPOCH Financial is an independent commercial finance advisory firm serving middle-market and large corporations, private equity firms and their portfolio companies nationwide.
   /about/our-approach:
     title: Our Capital Approach | EPOCH Financial
-    description: EPOCH Financial works with middle market companies to structure and execute credit solutions within complex, capital-intensive environments.
+    description: EPOCH Financial works with corporations, private equity firms and their portfolio companies to structure and execute credit solutions within complex, capital-intensive environments.
     keywords: capital approach, structured credit, middle market, asset based lending, receivable financing, EPOCH Financial
     canonical: /about/our-approach
     schema:
       breadcrumb: auto
     og:
       title: Our Capital Approach | EPOCH Financial
-      description: EPOCH Financial works with middle market companies to structure and execute credit solutions within complex, capital-intensive environments.
+      description: EPOCH Financial works with corporations, private equity firms and their portfolio companies to structure and execute credit solutions within complex, capital-intensive environments.
       url: https://www.epochfinancial.com/about/our-approach
       type: website
     twitter:
       card: summary_large_image
       title: Our Capital Approach | EPOCH Financial
-      description: EPOCH Financial works with middle market companies to structure and execute credit solutions within complex, capital-intensive environments.
+      description: EPOCH Financial works with corporations, private equity firms and their portfolio companies to structure and execute credit solutions within complex, capital-intensive environments.
   /articles:
     title: Insights & Perspectives | EPOCH Financial
     description: In-depth perspectives on middle market capital, structured credit, and how financing decisions actually get made inside operating companies.
@@ -140,7 +140,7 @@ pages:
       service:
         name: Accounts Receivable Financing
         serviceType: Accounts Receivable Financing
-        description: Senior secured revolving facilities against eligible receivables, $5M to $100M+, 85-90% advance rates, funding in 24-48 hours per draw.
+        description: Senior secured revolving facilities against eligible receivables with institutional advance rates and scalable availability.
     og:
       title: Accounts Receivable Financing | EPOCH Financial
       description: Access scalable liquidity through accounts receivable financing. EPOCH Financial provides AR financing for middle-market companies.
@@ -182,8 +182,8 @@ pages:
       title: Asset-Based Lending | EPOCH Financial
       description: Asset-based lending facilities secured by receivables, inventory, and equipment, giving middle market companies dependable access to growth capital.
   /financial-services/strategic-capital-solutions:
-    title: Strategic Capital Solutions for Middle Market Companies
-    description: EPOCH Financial structures acquisition financing, recapitalizations, special situation credit, and middle market financing from $20MM to $200MM+.
+    title: Strategic Capital Solutions | EPOCH Financial
+    description: EPOCH Financial advises corporations, private equity firms and their portfolio companies on acquisition financing, recapitalizations and special situation credit.
     keywords: strategic capital solutions, acquisition financing middle market, recapitalization financing, partner buyout financing, shareholder buyout, management buyout, special situations financing, transitional credit, unitranche financing, mezzanine debt, sponsor backed financing, lender replacement, refinancing middle market, middle market private credit, structured private credit, complex middle market financing
     canonical: /financial-services/strategic-capital-solutions
     schema:
@@ -191,19 +191,19 @@ pages:
       service:
         name: Strategic Capital Solutions
         serviceType: Structured Credit
-        description: Acquisition, recapitalization and special-situation credit from $20M to $200M+, combining senior secured, unitranche and subordinated debt.
+        description: Acquisition, recapitalization and special-situation credit combining senior secured, unitranche and subordinated debt.
     og:
-      title: Strategic Capital Solutions for Middle Market Companies
-      description: EPOCH Financial structures acquisition financing, recapitalizations, special situation credit, and middle market financing from $20MM to $200MM+.
+      title: Strategic Capital Solutions | EPOCH Financial
+      description: EPOCH Financial advises corporations, private equity firms and their portfolio companies on acquisition financing, recapitalizations and special situation credit.
       url: https://www.epochfinancial.com/financial-services/strategic-capital-solutions
       type: website
     twitter:
       card: summary_large_image
-      title: Strategic Capital Solutions for Middle Market Companies
-      description: EPOCH Financial structures acquisition financing, recapitalizations, special situation credit, and middle market financing from $20MM to $200MM+.
+      title: Strategic Capital Solutions | EPOCH Financial
+      description: EPOCH Financial advises corporations, private equity firms and their portfolio companies on acquisition financing, recapitalizations and special situation credit.
   /financial-services/bridge-financing:
     title: Commercial Bridge Financing | EPOCH Financial
-    description: Secure bridge loan financing to overcome temporary cash constraints, fund acquisitions, refinancing, and commercial real estate transactions with certainty.
+    description: EPOCH Financial facilitates commercial bridge financing for established corporations requiring timely access to capital for acquisitions, refinancing and transitional needs.
     keywords: commercial real estate financing, structured real estate financing, institutional real estate debt, bridge financing commercial real estate, transitional real estate financing, CRE credit solutions, acquisition financing real estate, real estate recapitalization, value add real estate financing, office building financing, commercial refinance solutions, acquisition financing middle market, leveraged finance middle market, growth capital solutions, recapitalization financing, turnaround financing, special situations financing, event driven financing, strategic capital solutions, corporate liquidity solutions, expansion financing middle market
     canonical: /financial-services/bridge-financing
     schema:
@@ -226,16 +226,36 @@ pages:
       service:
         name: Commercial Bridge Financing
         serviceType: Bridge Financing
-        description: Transitional capital of $5M to $100M+ over 6 to 18 months for acquisitions, refinancing and time-sensitive events.
+        description: Commercial bridge financing for acquisitions, refinancing, liquidity requirements and transitional financing needs.
     og:
       title: Commercial Bridge Financing | EPOCH Financial
-      description: Secure bridge loan financing to overcome temporary cash constraints, fund acquisitions, refinancing, and commercial real estate transactions with certainty.
+      description: EPOCH Financial facilitates commercial bridge financing for established corporations requiring timely access to capital for acquisitions, refinancing and transitional needs.
       url: https://www.epochfinancial.com/financial-services/bridge-financing
       type: website
     twitter:
       card: summary_large_image
       title: Commercial Bridge Financing | EPOCH Financial
-      description: Secure bridge loan financing to overcome temporary cash constraints, fund acquisitions, refinancing, and commercial real estate transactions with certainty.
+      description: EPOCH Financial facilitates commercial bridge financing for established corporations requiring timely access to capital for acquisitions, refinancing and transitional needs.
+  /financial-services/private-equity:
+    title: Financing Solutions for Private Equity Firms & Portfolio Companies
+    description: EPOCH Financial works with private equity sponsors, operating partners and portfolio company executives to facilitate institutional credit for acquisitions, refinancing, recapitalizations and growth.
+    keywords: private equity financing, portfolio company financing, sponsor backed financing, add-on acquisition financing, platform acquisition financing, portfolio company working capital, asset based revolving credit facilities, recapitalization financing, transitional financing, bridge financing private equity
+    canonical: /financial-services/private-equity
+    schema:
+      breadcrumb: auto
+      service:
+        name: Financing Solutions for Private Equity Firms & Portfolio Companies
+        serviceType: Private Equity Financing Advisory
+        description: Institutional credit solutions for private equity sponsors and portfolio companies supporting acquisitions, refinancing, recapitalizations and strategic growth initiatives.
+    og:
+      title: Financing Solutions for Private Equity Firms & Portfolio Companies
+      description: EPOCH Financial works with private equity sponsors, operating partners and portfolio company executives to facilitate institutional credit for acquisitions, refinancing, recapitalizations and growth.
+      url: https://www.epochfinancial.com/financial-services/private-equity
+      type: website
+    twitter:
+      card: summary_large_image
+      title: Financing Solutions for Private Equity Firms & Portfolio Companies
+      description: EPOCH Financial works with private equity sponsors, operating partners and portfolio company executives to facilitate institutional credit for acquisitions, refinancing, recapitalizations and growth.
   /industries:
     title: Structured Credit Solutions for Middle Market Industries
     description: EPOCH Financial provides structured credit solutions for manufacturing, staffing, logistics, healthcare, and other middle market industries.
@@ -608,8 +628,8 @@ pages:
       title: Transportation & Freight Financing | EPOCH Financial
       description: Structured financing for transportation companies with freight receivables, fleet funding, and working capital solutions to support growth and efficiency.
   /financial-services/accounts-receivable-financing/texas:
-    title: "Accounts Receivable Financing in Texas | $3M–$75M+"
-    description: "EPOCH Financial advises Texas middle-market companies on $3M–$75M+ accounts receivable financing based on A/R quality, liquidity, and capital structure."
+    title: "Accounts Receivable Financing in Texas | $10M–$500M+"
+    description: "EPOCH Financial advises Texas middle-market companies on $10M–$500M+ accounts receivable financing based on A/R quality, liquidity, and capital structure."
     keywords: "accounts receivable financing Texas, accounts receivable financing in Texas, factoring companies in Texas, AR financing Texas, working capital financing Texas, middle market financing Texas"
     canonical: /financial-services/accounts-receivable-financing/texas
     schema:
@@ -618,7 +638,7 @@ pages:
       - q: Can accounts receivable financing work alongside existing debt?
         a: Yes. It can be structured alongside senior credit facilities or incorporated into a broader capital strategy. The structure is tailored to complement your existing capital stack while optimizing working capital availability.
       - q: Which Texas companies typically consider accounts receivable financing?
-        a: We advise established Texas middle-market companies with $15 million to $1 billion+ in annual revenue that are evaluating $3 million to $75 million+ in receivables-backed financing. We help companies evaluate financing structures aligned with their liquidity requirements, capital position, and growth objectives.
+        a: We advise established Texas companies evaluating $10 million to $500 million+ in receivables-backed financing. We help companies evaluate financing structures aligned with their liquidity requirements, capital position, and growth objectives.
       - q: What factors influence advance rates?
         a: Advance rates are based on receivables quality, customer payment history, industry risk, and portfolio concentration. The final advance rate depends on the receivables profile, collateral quality, customer concentration, and requirements established through lender diligence.
       - q: Can the financing facility support acquisitions?
@@ -630,17 +650,17 @@ pages:
           type: State
           name: Texas
     og:
-      title: "Accounts Receivable Financing in Texas | $3M–$75M+"
-      description: "Accounts receivable financing for Texas middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around A/R quality and capital structure."
+      title: "Accounts Receivable Financing in Texas | $10M–$500M+"
+      description: "Accounts receivable financing for Texas middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around A/R quality and capital structure."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/texas
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Texas | $3M–$75M+"
-      description: "Accounts receivable financing for Texas middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around A/R quality and capital structure."
+      title: "Accounts Receivable Financing in Texas | $10M–$500M+"
+      description: "Accounts receivable financing for Texas middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around A/R quality and capital structure."
   /financial-services/accounts-receivable-financing/georgia:
-    title: "Accounts Receivable Financing in Georgia | $3M–$75M+"
-    description: "Georgia middle-market companies can access $3M–$75M+ accounts receivable financing to support liquidity, working capital, growth, and broader capital needs."
+    title: "Accounts Receivable Financing in Georgia | $10M–$500M+"
+    description: "Georgia middle-market companies can access $10M–$500M+ accounts receivable financing to support liquidity, working capital, growth, and broader capital needs."
     keywords: "accounts receivable financing in Georgia, accounts receivable Georgia, factoring companies in Georgia, Georgia factoring companies, Georgia factoring company, AR financing Georgia"
     canonical: /financial-services/accounts-receivable-financing/georgia
     schema:
@@ -659,17 +679,17 @@ pages:
           type: State
           name: Georgia
     og:
-      title: "Accounts Receivable Financing in Georgia | $3M–$75M+"
-      description: "Accounts receivable financing for Georgia middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around receivable quality and capital needs."
+      title: "Accounts Receivable Financing in Georgia | $10M–$500M+"
+      description: "Accounts receivable financing for Georgia middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around receivable quality and capital needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/georgia
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Georgia | $3M–$75M+"
-      description: "Accounts receivable financing for Georgia middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around receivable quality and capital needs."
+      title: "Accounts Receivable Financing in Georgia | $10M–$500M+"
+      description: "Accounts receivable financing for Georgia middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around receivable quality and capital needs."
   /service-areas/california:
     title: Accounts Receivable Financing in California
-    description: "EPOCH Financial structures accounts receivable financing and asset-based lending for California middle market companies, with facilities from $3M to $75M+."
+    description: "EPOCH Financial structures accounts receivable financing and asset-based lending for California middle market companies, with facilities from $10M to $500M+."
     keywords: "accounts receivable financing California, asset based lending California, AR line of credit California, working capital financing California, middle market financing California"
     canonical: /service-areas/california
     schema:
@@ -691,13 +711,13 @@ pages:
           name: California
     og:
       title: Accounts Receivable Financing California | EPOCH Financial
-      description: Accounts receivable financing and asset-based lending for California companies. Facilities from $3M to $75M+, 85-90% advance rates, funding in 24-48 hours.
+      description: Accounts receivable financing and asset-based lending for California companies. Facilities from $10M to $500M+, 85-90% advance rates, funding in 24-48 hours.
       url: https://www.epochfinancial.com/service-areas/california
       type: website
     twitter:
       card: summary_large_image
       title: Accounts Receivable Financing California | EPOCH Financial
-      description: Accounts receivable financing and asset-based lending for California companies. Facilities from $3M to $75M+, 85-90% advance rates, funding in 24-48 hours.
+      description: Accounts receivable financing and asset-based lending for California companies. Facilities from $10M to $500M+, 85-90% advance rates, funding in 24-48 hours.
   /asset-based-lending-north-dakota:
     title: Asset Based Lending North Dakota | Middle Market Financing
     description: "Asset based financing in North Dakota structured around collateral availability, borrowing capacity, and liquidity requirements for middle market companies."
@@ -714,14 +734,14 @@ pages:
           a: "We evaluate the company's financing requirements, help develop a lender-ready opportunity, identify appropriate financing sources, coordinate lender engagement, and manage the process through diligence and execution. EPOCH Financial acts as an advisor and process manager rather than the direct capital provider."
   /financial-services/accounts-receivable-financing/florida:
     title: "Accounts Receivable Financing in Florida | Middle Market"
-    description: "Evaluate $3M–$75M+ accounts receivable financing in Florida with EPOCH Financial, focused on eligible receivables, liquidity requirements, and capital structure."
+    description: "Evaluate $10M–$500M+ accounts receivable financing in Florida with EPOCH Financial, focused on eligible receivables, liquidity requirements, and capital structure."
     keywords: "accounts receivable financing Florida, accounts receivable finance in Florida, factoring companies in Florida, AR financing Florida, working capital financing Florida, middle market financing Florida"
     canonical: /financial-services/accounts-receivable-financing/florida
     schema:
       breadcrumb: auto
       faq:
       - q: What size companies does EPOCH Financial work with?
-        a: EPOCH Financial primarily works with middle-market businesses generating approximately $15 million to $1 billion+ in annual revenue. Financing opportunities are evaluated based on factors such as financial performance, collateral availability, industry dynamics, liquidity requirements, and transaction objectives.
+        a: EPOCH Financial serves middle-market and large corporations, private equity firms and their portfolio companies nationwide. Financing opportunities are evaluated based on factors such as financial performance, collateral availability, industry dynamics, liquidity requirements, and transaction objectives.
       - q: How does accounts receivable financing support Florida businesses?
         a: Accounts receivable financing helps Florida businesses convert outstanding invoices into working capital that can be used for growth initiatives, operating expenses, inventory purchases, and other business requirements. This financing structure can improve liquidity while allowing companies to continue extending payment terms to customers.
       service:
@@ -732,15 +752,15 @@ pages:
           name: Florida
     og:
       title: "Accounts Receivable Financing in Florida | Middle Market"
-      description: "Accounts receivable financing for Florida middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      description: "Accounts receivable financing for Florida middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/florida
       type: website
     twitter:
       card: summary_large_image
       title: "Accounts Receivable Financing in Florida | Middle Market"
-      description: "Accounts receivable financing for Florida middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      description: "Accounts receivable financing for Florida middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/oklahoma:
-    title: "Accounts Receivable Financing in Oklahoma | $3M–$75M+"
+    title: "Accounts Receivable Financing in Oklahoma | $10M–$500M+"
     description: "Assess accounts receivable financing options for Oklahoma businesses with guidance on eligible receivables, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Oklahoma, accounts receivable financing in Oklahoma, factoring companies in Oklahoma, AR financing Oklahoma, working capital financing Oklahoma, middle market financing Oklahoma"
     canonical: /financial-services/accounts-receivable-financing/oklahoma
@@ -760,16 +780,16 @@ pages:
           type: State
           name: Oklahoma
     og:
-      title: "Accounts Receivable Financing in Oklahoma | $3M–$75M+"
-      description: "Accounts receivable financing for Oklahoma middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Oklahoma | $10M–$500M+"
+      description: "Accounts receivable financing for Oklahoma middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/oklahoma
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Oklahoma | $3M–$75M+"
-      description: "Accounts receivable financing for Oklahoma middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Oklahoma | $10M–$500M+"
+      description: "Accounts receivable financing for Oklahoma middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/colorado:
-    title: "Accounts Receivable Financing in Colorado | $3M–$75M+"
+    title: "Accounts Receivable Financing in Colorado | $10M–$500M+"
     description: "We advise Colorado companies on accounts receivable financing, evaluating receivables eligibility, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Colorado, accounts receivable financing in Colorado, factoring companies in Colorado, AR financing Colorado, working capital financing Colorado, middle market financing Colorado"
     canonical: /financial-services/accounts-receivable-financing/colorado
@@ -789,16 +809,16 @@ pages:
           type: State
           name: Colorado
     og:
-      title: "Accounts Receivable Financing in Colorado | $3M–$75M+"
-      description: "Accounts receivable financing for Colorado middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Colorado | $10M–$500M+"
+      description: "Accounts receivable financing for Colorado middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/colorado
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Colorado | $3M–$75M+"
-      description: "Accounts receivable financing for Colorado middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Colorado | $10M–$500M+"
+      description: "Accounts receivable financing for Colorado middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/virginia:
-    title: "Accounts Receivable Financing in Virginia | $3M–$75M+"
+    title: "Accounts Receivable Financing in Virginia | $10M–$500M+"
     description: "Virginia middle-market companies can work with us to evaluate accounts receivable financing capacity, refinancing requirements, and capital structure needs."
     keywords: "accounts receivable financing Virginia, accounts receivable financing in Virginia, factoring companies in Virginia, AR financing Virginia, working capital financing Virginia, middle market financing Virginia"
     canonical: /financial-services/accounts-receivable-financing/virginia
@@ -818,16 +838,16 @@ pages:
           type: State
           name: Virginia
     og:
-      title: "Accounts Receivable Financing in Virginia | $3M–$75M+"
-      description: "Accounts receivable financing for Virginia middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Virginia | $10M–$500M+"
+      description: "Accounts receivable financing for Virginia middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/virginia
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Virginia | $3M–$75M+"
-      description: "Accounts receivable financing for Virginia middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Virginia | $10M–$500M+"
+      description: "Accounts receivable financing for Virginia middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/hawaii:
-    title: "Accounts Receivable Financing in Hawaii | $3M–$75M+"
+    title: "Accounts Receivable Financing in Hawaii | $10M–$500M+"
     description: "We advise Hawaii middle-market companies on accounts receivable financing to assess borrowing capacity, improve liquidity, and evaluate working capital options."
     keywords: "accounts receivable financing Hawaii, accounts receivable financing in Hawaii, factoring companies in Hawaii, AR financing Hawaii, working capital financing Hawaii, middle market financing Hawaii"
     canonical: /financial-services/accounts-receivable-financing/hawaii
@@ -849,17 +869,17 @@ pages:
           type: State
           name: Hawaii
     og:
-      title: "Accounts Receivable Financing in Hawaii | $3M–$75M+"
-      description: "Accounts receivable financing for Hawaii middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Hawaii | $10M–$500M+"
+      description: "Accounts receivable financing for Hawaii middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/hawaii
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Hawaii | $3M–$75M+"
-      description: "Accounts receivable financing for Hawaii middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Hawaii | $10M–$500M+"
+      description: "Accounts receivable financing for Hawaii middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/north-dakota:
-    title: "Accounts Receivable Financing in North Dakota | $3M–$75M+"
-    description: "Access $3M–$75M+ accounts receivable financing for North Dakota middle-market companies. EPOCH structures AR facilities for liquidity, growth, and refinancing."
+    title: "Accounts Receivable Financing in North Dakota | $10M–$500M+"
+    description: "Access $10M–$500M+ accounts receivable financing for North Dakota middle-market companies. EPOCH structures AR facilities for liquidity, growth, and refinancing."
     keywords: "accounts receivable financing North Dakota, accounts receivable financing in North Dakota, factoring companies in North Dakota, AR financing North Dakota, working capital financing North Dakota, middle market financing North Dakota"
     canonical: /financial-services/accounts-receivable-financing/north-dakota
     schema:
@@ -878,17 +898,17 @@ pages:
           type: State
           name: North Dakota
     og:
-      title: "Accounts Receivable Financing in North Dakota | $3M–$75M+"
-      description: "Accounts receivable financing for North Dakota middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in North Dakota | $10M–$500M+"
+      description: "Accounts receivable financing for North Dakota middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/north-dakota
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in North Dakota | $3M–$75M+"
-      description: "Accounts receivable financing for North Dakota middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in North Dakota | $10M–$500M+"
+      description: "Accounts receivable financing for North Dakota middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/oregon:
-    title: "Accounts Receivable Financing in Oregon | $3M–$75M+"
-    description: "We advise Oregon middle-market companies on $3M–$75M+ accounts receivable financing for working capital, growth, and refinancing needs."
+    title: "Accounts Receivable Financing in Oregon | $10M–$500M+"
+    description: "We advise Oregon middle-market companies on $10M–$500M+ accounts receivable financing for working capital, growth, and refinancing needs."
     keywords: "accounts receivable financing Oregon, accounts receivable financing in Oregon, factoring companies in Oregon, AR financing Oregon, working capital financing Oregon, middle market financing Oregon"
     canonical: /financial-services/accounts-receivable-financing/oregon
     schema:
@@ -913,17 +933,17 @@ pages:
           type: State
           name: Oregon
     og:
-      title: "Accounts Receivable Financing in Oregon | $3M–$75M+"
-      description: "Accounts receivable financing for Oregon middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Oregon | $10M–$500M+"
+      description: "Accounts receivable financing for Oregon middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/oregon
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Oregon | $3M–$75M+"
-      description: "Accounts receivable financing for Oregon middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Oregon | $10M–$500M+"
+      description: "Accounts receivable financing for Oregon middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/arizona:
-    title: "Accounts Receivable Financing in Arizona | $3M–$75M+"
-    description: "Evaluate $3M–$75M+ accounts receivable financing in Arizona based on collateral quality, borrowing capacity, and middle-market liquidity requirements."
+    title: "Accounts Receivable Financing in Arizona | $10M–$500M+"
+    description: "Evaluate $10M–$500M+ accounts receivable financing in Arizona based on collateral quality, borrowing capacity, and middle-market liquidity requirements."
     keywords: "accounts receivable financing Arizona, accounts receivable financing in Arizona, factoring companies in Arizona, AR financing Arizona, working capital financing Arizona, middle market financing Arizona"
     canonical: /financial-services/accounts-receivable-financing/arizona
     schema:
@@ -942,16 +962,16 @@ pages:
           type: State
           name: Arizona
     og:
-      title: "Accounts Receivable Financing in Arizona | $3M–$75M+"
-      description: "Accounts receivable financing for Arizona middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Arizona | $10M–$500M+"
+      description: "Accounts receivable financing for Arizona middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/arizona
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Arizona | $3M–$75M+"
-      description: "Accounts receivable financing for Arizona middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Arizona | $10M–$500M+"
+      description: "Accounts receivable financing for Arizona middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/maryland:
-    title: "Accounts Receivable Financing in Maryland | $3M–$75M+"
+    title: "Accounts Receivable Financing in Maryland | $10M–$500M+"
     description: "We advise Maryland middle-market companies on accounts receivable financing to support working capital needs, liquidity requirements, and business growth."
     keywords: "accounts receivable financing Maryland, accounts receivable financing in Maryland, factoring companies in Maryland, AR financing Maryland, working capital financing Maryland, middle market financing Maryland"
     canonical: /financial-services/accounts-receivable-financing/maryland
@@ -971,16 +991,16 @@ pages:
           type: State
           name: Maryland
     og:
-      title: "Accounts Receivable Financing in Maryland | $3M–$75M+"
-      description: "Accounts receivable financing for Maryland middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Maryland | $10M–$500M+"
+      description: "Accounts receivable financing for Maryland middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/maryland
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Maryland | $3M–$75M+"
-      description: "Accounts receivable financing for Maryland middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Maryland | $10M–$500M+"
+      description: "Accounts receivable financing for Maryland middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/alabama:
-    title: "Accounts Receivable Financing in Alabama | $3M–$75M+"
+    title: "Accounts Receivable Financing in Alabama | $10M–$500M+"
     description: "Unlock working capital from eligible receivables with our accounts receivable financing strategies tailored to Alabama middle-market companies."
     keywords: "accounts receivable financing Alabama, accounts receivable financing in Alabama, factoring companies in Alabama, AR financing Alabama, working capital financing Alabama, middle market financing Alabama"
     canonical: /financial-services/accounts-receivable-financing/alabama
@@ -1000,16 +1020,16 @@ pages:
           type: State
           name: Alabama
     og:
-      title: "Accounts Receivable Financing in Alabama | $3M–$75M+"
-      description: "Accounts receivable financing for Alabama middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Alabama | $10M–$500M+"
+      description: "Accounts receivable financing for Alabama middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/alabama
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Alabama | $3M–$75M+"
-      description: "Accounts receivable financing for Alabama middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Alabama | $10M–$500M+"
+      description: "Accounts receivable financing for Alabama middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/ohio:
-    title: "Accounts Receivable Financing in Ohio | $3M–$75M+"
+    title: "Accounts Receivable Financing in Ohio | $10M–$500M+"
     description: "Unlock working capital from eligible receivables with our accounts receivable financing strategies tailored to Ohio middle-market companies."
     keywords: "accounts receivable financing Ohio, accounts receivable financing in Ohio, factoring companies in Ohio, AR financing Ohio, working capital financing Ohio, middle market financing Ohio"
     canonical: /financial-services/accounts-receivable-financing/ohio
@@ -1029,16 +1049,16 @@ pages:
           type: State
           name: Ohio
     og:
-      title: "Accounts Receivable Financing in Ohio | $3M–$75M+"
-      description: "Accounts receivable financing for Ohio middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Ohio | $10M–$500M+"
+      description: "Accounts receivable financing for Ohio middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/ohio
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Ohio | $3M–$75M+"
-      description: "Accounts receivable financing for Ohio middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Ohio | $10M–$500M+"
+      description: "Accounts receivable financing for Ohio middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/south-carolina:
-    title: "Accounts Receivable Financing in South Carolina | $3M–$75M+"
+    title: "Accounts Receivable Financing in South Carolina | $10M–$500M+"
     description: "Our Accounts Receivable Financing advisory process evaluates South Carolina businesses' financial positions, receivables portfolios, and borrowing requirements."
     keywords: "accounts receivable financing South Carolina, accounts receivable financing in South Carolina, factoring companies in South Carolina, AR financing South Carolina, working capital financing South Carolina, middle market financing South Carolina"
     canonical: /financial-services/accounts-receivable-financing/south-carolina
@@ -1046,7 +1066,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What is the typical facility size for accounts receivable financing in South Carolina?"
-        a: "Accounts receivable financing opportunities generally range from $3MM to $75MM+. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, existing obligations, and overall financial performance."
+        a: "Accounts receivable financing opportunities generally range from $10MM to $500MM+. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, existing obligations, and overall financial performance."
       - q: "Which South Carolina businesses may qualify for accounts receivable financing?"
         a: "Middle-market companies with established B2B operations and eligible commercial receivables may be considered. Manufacturing, automotive supply, distribution, logistics, food processing, and business services companies are among the sectors where this financing structure may be evaluated."
       - q: "What percentage of eligible receivables can support financing?"
@@ -1066,16 +1086,16 @@ pages:
           type: State
           name: South Carolina
     og:
-      title: "Accounts Receivable Financing in South Carolina | $3M–$75M+"
-      description: "Accounts receivable financing for South Carolina middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in South Carolina | $10M–$500M+"
+      description: "Accounts receivable financing for South Carolina middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/south-carolina
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in South Carolina | $3M–$75M+"
-      description: "Accounts receivable financing for South Carolina middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in South Carolina | $10M–$500M+"
+      description: "Accounts receivable financing for South Carolina middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/louisiana:
-    title: "Accounts Receivable Financing in Louisiana | $3MM - $75MM+"
+    title: "Accounts Receivable Financing in Louisiana | $10MM–$500MM+"
     description: "We advise Louisiana middle-market companies on accounts receivable financing, evaluating eligible receivables, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Louisiana, accounts receivable financing in Louisiana, factoring companies in Louisiana, AR financing Louisiana, working capital financing Louisiana, middle market financing Louisiana"
     canonical: /financial-services/accounts-receivable-financing/louisiana
@@ -1099,16 +1119,16 @@ pages:
           type: State
           name: Louisiana
     og:
-      title: "Accounts Receivable Financing in Louisiana | $3MM - $75MM+"
-      description: "Accounts receivable financing for Louisiana middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Louisiana | $10MM–$500MM+"
+      description: "Accounts receivable financing for Louisiana middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/louisiana
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Louisiana | $3MM - $75MM+"
-      description: "Accounts receivable financing for Louisiana middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Louisiana | $10MM–$500MM+"
+      description: "Accounts receivable financing for Louisiana middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/vermont:
-    title: "Accounts Receivable Financing in Vermont | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Vermont | $10MM–$500MM+"
     description: "We advise Vermont middle-market companies on accounts receivable financing, evaluating eligible receivables, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Vermont, accounts receivable financing in Vermont, factoring companies in Vermont, AR financing Vermont, working capital financing Vermont, middle market financing Vermont"
     canonical: /financial-services/accounts-receivable-financing/vermont
@@ -1116,7 +1136,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "Which Vermont businesses may qualify for accounts receivable financing?"
-        a: "Middle-market companies with annual revenue of $15MM+ and eligible commercial B2B receivables may be considered. Manufacturing, food processing, wholesale distribution, transportation, and business services are among the sectors where receivables-backed structures may be evaluated."
+        a: "Companies with eligible commercial B2B receivables may be considered. Manufacturing, food processing, wholesale distribution, transportation, and business services are among the sectors where receivables-backed structures may be evaluated."
       - q: "How much financing can a Vermont company obtain against its receivables?"
         a: "Eligible businesses may receive advances of up to 90% against qualifying receivables. Actual borrowing capacity depends on invoice eligibility, customer payment history, concentration limits, dilution, and applicable reserves."
       - q: "What financial information is required to evaluate an accounts receivable financing opportunity?"
@@ -1132,16 +1152,16 @@ pages:
           type: State
           name: Vermont
     og:
-      title: "Accounts Receivable Financing in Vermont | $3MM-$75MM+"
-      description: "Accounts receivable financing for Vermont middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Vermont | $10MM–$500MM+"
+      description: "Accounts receivable financing for Vermont middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/vermont
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Vermont | $3MM-$75MM+"
-      description: "Accounts receivable financing for Vermont middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Vermont | $10MM–$500MM+"
+      description: "Accounts receivable financing for Vermont middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/delaware:
-    title: "Accounts Receivable Financing in Delaware | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Delaware | $10MM–$500MM+"
     description: "We advise Delaware middle-market companies on accounts receivable financing, evaluating invoice eligibility, borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Delaware, accounts receivable financing in Delaware, factoring companies in Delaware, AR financing Delaware, working capital financing Delaware, middle market financing Delaware"
     canonical: /financial-services/accounts-receivable-financing/delaware
@@ -1149,7 +1169,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What is the typical facility size for accounts receivable financing in Delaware?"
-        a: "Accounts receivable financing opportunities generally range from $3MM to $75MM+ for middle-market companies. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, payment history, and overall borrowing requirements."
+        a: "Accounts receivable financing opportunities generally range from $10MM to $500MM+ for middle-market companies. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, payment history, and overall borrowing requirements."
       - q: "Which companies may qualify for accounts receivable financing in Delaware?"
         a: "Companies with established B2B operations, consistent commercial sales, and eligible outstanding invoices may be considered. The evaluation typically includes receivables aging, customer creditworthiness, collection performance, financial condition, and existing debt obligations."
       - q: "How much borrowing capacity can eligible receivables support?"
@@ -1163,16 +1183,16 @@ pages:
           type: State
           name: Delaware
     og:
-      title: "Accounts Receivable Financing in Delaware | $3MM-$75MM+"
-      description: "Accounts receivable financing for Delaware middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Delaware | $10MM–$500MM+"
+      description: "Accounts receivable financing for Delaware middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/delaware
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Delaware | $3MM-$75MM+"
-      description: "Accounts receivable financing for Delaware middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Delaware | $10MM–$500MM+"
+      description: "Accounts receivable financing for Delaware middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/iowa:
-    title: "Accounts Receivable Financing in Iowa | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Iowa | $10MM–$500MM+"
     description: "We advise Iowa middle-market companies on Accounts Receivable Financing, evaluating eligible receivables, borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Iowa, accounts receivable financing in Iowa, factoring companies in Iowa, AR financing Iowa, working capital financing Iowa, middle market financing Iowa"
     canonical: /financial-services/accounts-receivable-financing/iowa
@@ -1180,7 +1200,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What is the typical facility size for accounts receivable financing in Iowa?"
-        a: "Facilities generally range from $3MM to $75MM+, depending on eligible receivables, annual revenue, customer concentration, and the company's overall financial position."
+        a: "Facilities generally range from $10MM to $500MM+, depending on eligible receivables, annual revenue, customer concentration, and the company's overall financial position."
       - q: "Which Iowa businesses may qualify for accounts receivable financing?"
         a: "Middle-market companies with established B2B operations and eligible commercial receivables may be considered. Manufacturing, distribution, agricultural processing, transportation, and industrial services businesses are among the sectors that may be evaluated."
       - q: "How much borrowing capacity can eligible receivables support?"
@@ -1198,16 +1218,16 @@ pages:
           type: State
           name: Iowa
     og:
-      title: "Accounts Receivable Financing in Iowa | $3MM-$75MM+"
-      description: "Accounts receivable financing for Iowa middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Iowa | $10MM–$500MM+"
+      description: "Accounts receivable financing for Iowa middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/iowa
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Iowa | $3MM-$75MM+"
-      description: "Accounts receivable financing for Iowa middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Iowa | $10MM–$500MM+"
+      description: "Accounts receivable financing for Iowa middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/kentucky:
-    title: "Accounts Receivable Financing in Kentucky | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Kentucky | $10MM–$500MM+"
     description: "EPOCH Financial advises Kentucky businesses on Accounts Receivable Financing, assessing collateral quality, credit requirements, and borrowing potential."
     keywords: "accounts receivable financing Kentucky, accounts receivable financing in Kentucky, factoring companies in Kentucky, AR financing Kentucky, working capital financing Kentucky, middle market financing Kentucky"
     canonical: /financial-services/accounts-receivable-financing/kentucky
@@ -1215,7 +1235,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What annual revenue is generally required for accounts receivable financing?"
-        a: "Our typical target profile includes companies with annual revenue of $15MM or more. Revenue is considered alongside receivables quality, financial performance, and overall borrowing requirements."
+        a: "Receivables quality, financial performance, and overall borrowing requirements are considered together."
       - q: "How much can a company borrow against its accounts receivable?"
         a: "Advance rates can reach up to 90% of eligible commercial receivables. The applicable rate depends on invoice eligibility, customer payment history, concentration levels, and other collateral considerations."
       - q: "Can Kentucky companies use accounts receivable financing to support expansion?"
@@ -1229,16 +1249,16 @@ pages:
           type: State
           name: Kentucky
     og:
-      title: "Accounts Receivable Financing in Kentucky | $3MM-$75MM+"
-      description: "Accounts receivable financing for Kentucky middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Kentucky | $10MM–$500MM+"
+      description: "Accounts receivable financing for Kentucky middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/kentucky
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Kentucky | $3MM-$75MM+"
-      description: "Accounts receivable financing for Kentucky middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Kentucky | $10MM–$500MM+"
+      description: "Accounts receivable financing for Kentucky middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/tennessee:
-    title: "Accounts Receivable Financing in Tennessee | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Tennessee | $10MM–$500MM+"
     description: "We advise Tennessee middle-market companies on Accounts Receivable Financing, evaluating eligible receivables, borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Tennessee, accounts receivable financing in Tennessee, factoring companies in Tennessee, AR financing Tennessee, working capital financing Tennessee, middle market financing Tennessee"
     canonical: /financial-services/accounts-receivable-financing/tennessee
@@ -1246,7 +1266,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What is the potential facility size for accounts receivable financing in Tennessee?"
-        a: "Tennessee middle-market companies may evaluate accounts receivable financing facilities ranging from $3MM to $75MM+. Actual availability depends on eligible receivables, customer credit quality, concentration exposure, and other underwriting considerations."
+        a: "Tennessee middle-market companies may evaluate accounts receivable financing facilities ranging from $10MM to $500MM+. Actual availability depends on eligible receivables, customer credit quality, concentration exposure, and other underwriting considerations."
       - q: "How much borrowing capacity can a company obtain against its receivables?"
         a: "Advance rates may reach up to 90% of eligible receivables. The actual borrowing base depends on portfolio quality, customer payment performance, applicable reserves, concentration limits, and other structural requirements."
       - q: "Which Tennessee industries can consider accounts receivable financing?"
@@ -1260,16 +1280,16 @@ pages:
           type: State
           name: Tennessee
     og:
-      title: "Accounts Receivable Financing in Tennessee | $3MM-$75MM+"
-      description: "Accounts receivable financing for Tennessee middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Tennessee | $10MM–$500MM+"
+      description: "Accounts receivable financing for Tennessee middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/tennessee
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Tennessee | $3MM-$75MM+"
-      description: "Accounts receivable financing for Tennessee middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Tennessee | $10MM–$500MM+"
+      description: "Accounts receivable financing for Tennessee middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/wisconsin:
-    title: "Accounts Receivable Financing in Wisconsin | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Wisconsin | $10MM–$500MM+"
     description: "EPOCH Financial advises Wisconsin middle-market companies on accounts receivable financing, evaluating eligible receivables, borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Wisconsin, accounts receivable financing in Wisconsin, factoring companies in Wisconsin, AR financing Wisconsin, working capital financing Wisconsin, middle market financing Wisconsin"
     canonical: /financial-services/accounts-receivable-financing/wisconsin
@@ -1291,16 +1311,16 @@ pages:
           type: State
           name: Wisconsin
     og:
-      title: "Accounts Receivable Financing in Wisconsin | $3MM-$75MM+"
-      description: "Accounts receivable financing for Wisconsin middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Wisconsin | $10MM–$500MM+"
+      description: "Accounts receivable financing for Wisconsin middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/wisconsin
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Wisconsin | $3MM-$75MM+"
-      description: "Accounts receivable financing for Wisconsin middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Wisconsin | $10MM–$500MM+"
+      description: "Accounts receivable financing for Wisconsin middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/utah:
-    title: "Accounts Receivable Financing in Utah | $3MM - $75MM+"
+    title: "Accounts Receivable Financing in Utah | $10MM–$500MM+"
     description: "EPOCH Financial advises Utah companies on receivables-based financing, with a focus on collateral eligibility, facility structure, and liquidity requirements."
     keywords: "accounts receivable financing Utah, accounts receivable financing in Utah, factoring companies in Utah, AR financing Utah, working capital financing Utah, middle market financing Utah"
     canonical: /financial-services/accounts-receivable-financing/utah
@@ -1322,16 +1342,16 @@ pages:
           type: State
           name: Utah
     og:
-      title: "Accounts Receivable Financing in Utah | $3MM - $75MM+"
-      description: "Accounts receivable financing for Utah middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Utah | $10MM–$500MM+"
+      description: "Accounts receivable financing for Utah middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/utah
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Utah | $3MM - $75MM+"
-      description: "Accounts receivable financing for Utah middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Utah | $10MM–$500MM+"
+      description: "Accounts receivable financing for Utah middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/new-jersey:
-    title: "Accounts Receivable Financing in New Jersey | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in New Jersey | $10MM–$500MM+"
     description: "New Jersey companies can evaluate accounts receivable financing options aligned with receivables quality, borrowing capacity, and liquidity needs."
     keywords: "accounts receivable financing New Jersey, accounts receivable financing in New Jersey, factoring companies in New Jersey, AR financing New Jersey, working capital financing New Jersey, middle market financing New Jersey"
     canonical: /financial-services/accounts-receivable-financing/new-jersey
@@ -1353,16 +1373,16 @@ pages:
           type: State
           name: New Jersey
     og:
-      title: "Accounts Receivable Financing in New Jersey | $3MM-$75MM+"
-      description: "Accounts receivable financing for New Jersey middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in New Jersey | $10MM–$500MM+"
+      description: "Accounts receivable financing for New Jersey middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/new-jersey
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in New Jersey | $3MM-$75MM+"
-      description: "Accounts receivable financing for New Jersey middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in New Jersey | $10MM–$500MM+"
+      description: "Accounts receivable financing for New Jersey middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/illinois:
-    title: "Accounts Receivable Financing in Illinois | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Illinois | $10MM–$500MM+"
     description: "We advise Illinois middle-market companies on accounts receivable financing, evaluating collateral eligibility, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Illinois, accounts receivable financing in Illinois, factoring companies in Illinois, AR financing Illinois, working capital financing Illinois, middle market financing Illinois"
     canonical: /financial-services/accounts-receivable-financing/illinois
@@ -1370,7 +1390,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What Size Accounts Receivable Financing Facility Can an Illinois Company Consider?"
-        a: "Facility size depends on eligible receivables, customer concentration, advance rates, reserves, and the company's overall financing profile. EPOCH Financial typically evaluates opportunities involving facilities of approximately $3 million to $75 million or more, subject to review and financing-source requirements."
+        a: "Facility size depends on eligible receivables, customer concentration, advance rates, reserves, and the company's overall financing profile. EPOCH Financial typically evaluates opportunities involving facilities of approximately $10 million to $500 million+ or more, subject to review and financing-source requirements."
       - q: "How Is Borrowing Capacity Determined for Accounts Receivable Financing?"
         a: "Potential borrowing capacity is generally assessed by applying an agreed advance rate to eligible receivables, then accounting for reserves, concentration limits, and other facility requirements. Gross receivables do not automatically translate into equivalent borrowing availability."
       - q: "Can Accounts Receivable Financing Support a Growing Illinois Business?"
@@ -1384,16 +1404,16 @@ pages:
           type: State
           name: Illinois
     og:
-      title: "Accounts Receivable Financing in Illinois | $3MM-$75MM+"
-      description: "Accounts receivable financing for Illinois middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Illinois | $10MM–$500MM+"
+      description: "Accounts receivable financing for Illinois middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/illinois
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Illinois | $3MM-$75MM+"
-      description: "Accounts receivable financing for Illinois middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Illinois | $10MM–$500MM+"
+      description: "Accounts receivable financing for Illinois middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/washington:
-    title: "Accounts Receivable Financing in Washington | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Washington | $10MM–$500MM+"
     description: "We advise Washington middle-market companies on accounts receivable financing, evaluating receivables eligibility, borrowing capacity, and liquidity needs."
     keywords: "accounts receivable financing Washington, accounts receivable financing in Washington, factoring companies in Washington, AR financing Washington, working capital financing Washington, middle market financing Washington"
     canonical: /financial-services/accounts-receivable-financing/washington
@@ -1401,7 +1421,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What size of company may qualify for accounts receivable financing in Washington?"
-        a: "We generally assess opportunities involving middle-market companies with annual revenue of $15MM or more and potential facility requirements of $3MM to $75MM+. Actual suitability depends on receivables quality, financial performance, existing debt, and transaction requirements."
+        a: "We generally assess opportunities with facility requirements of $10MM to $500MM+. Actual suitability depends on receivables quality, financial performance, existing debt, and transaction requirements."
       - q: "How is borrowing capacity assessed for Washington businesses?"
         a: "Borrowing capacity is generally assessed by applying the relevant advance rate to eligible receivables, then accounting for reserves, concentration limits, existing obligations, and other structural adjustments. Total accounts receivable does not equal available financing."
       - q: "Which receivables may be excluded from a financing assessment?"
@@ -1427,16 +1447,16 @@ pages:
           type: State
           name: Washington
     og:
-      title: "Accounts Receivable Financing in Washington | $3MM-$75MM+"
-      description: "Accounts receivable financing for Washington middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Washington | $10MM–$500MM+"
+      description: "Accounts receivable financing for Washington middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/washington
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Washington | $3MM-$75MM+"
-      description: "Accounts receivable financing for Washington middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Washington | $10MM–$500MM+"
+      description: "Accounts receivable financing for Washington middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/connecticut:
-    title: "Accounts Receivable Financing in Connecticut | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Connecticut | $10MM–$500MM+"
     description: "EPOCH Financial advises Connecticut companies on accounts receivable financing, assessing eligible receivables, borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Connecticut, accounts receivable financing in Connecticut, factoring companies in Connecticut, AR financing Connecticut, working capital financing Connecticut, middle market financing Connecticut"
     canonical: /financial-services/accounts-receivable-financing/connecticut
@@ -1460,16 +1480,16 @@ pages:
           type: State
           name: Connecticut
     og:
-      title: "Accounts Receivable Financing in Connecticut | $3MM-$75MM+"
-      description: "Accounts receivable financing for Connecticut middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Connecticut | $10MM–$500MM+"
+      description: "Accounts receivable financing for Connecticut middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/connecticut
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Connecticut | $3MM-$75MM+"
-      description: "Accounts receivable financing for Connecticut middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Connecticut | $10MM–$500MM+"
+      description: "Accounts receivable financing for Connecticut middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/nevada:
-    title: "Accounts Receivable Financing in Nevada | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Nevada | $10MM–$500MM+"
     description: "We advise Nevada middle-market companies on receivables financing, assessing collateral eligibility, available borrowing capacity, and working capital needs."
     keywords: "accounts receivable financing Nevada, accounts receivable financing in Nevada, factoring companies in Nevada, AR financing Nevada, working capital financing Nevada, middle market financing Nevada"
     canonical: /financial-services/accounts-receivable-financing/nevada
@@ -1485,7 +1505,7 @@ pages:
       - q: "What information is required to evaluate a receivables financing opportunity?"
         a: "Initial assessments typically involve company financial statements, accounts receivable aging reports, customer concentration details, existing debt information, and an overview of financing requirements. Additional documentation may be requested during due diligence."
       - q: "What size of Nevada company can qualify for accounts receivable financing?"
-        a: "EPOCH Financial generally evaluates middle-market companies with annual revenues of $15MM or more and financing requirements starting at $3MM. Eligibility depends on receivables quality, customer creditworthiness, and the company's financial position."
+        a: "EPOCH Financial generally evaluates financing requirements of $10MM to $500MM+. Eligibility depends on receivables quality, customer creditworthiness, and the company's financial position."
       service:
         name: Accounts Receivable Financing in Nevada
         serviceType: Accounts Receivable Financing
@@ -1493,16 +1513,16 @@ pages:
           type: State
           name: Nevada
     og:
-      title: "Accounts Receivable Financing in Nevada | $3MM-$75MM+"
-      description: "Accounts receivable financing for Nevada middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Nevada | $10MM–$500MM+"
+      description: "Accounts receivable financing for Nevada middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/nevada
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Nevada | $3MM-$75MM+"
-      description: "Accounts receivable financing for Nevada middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Nevada | $10MM–$500MM+"
+      description: "Accounts receivable financing for Nevada middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/new-hampshire:
-    title: "Accounts Receivable Financing in New Hampshire | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in New Hampshire | $10MM–$500MM+"
     description: "We assess New Hampshire companies' receivables portfolios, existing credit arrangements, and financing requirements to identify suitable facility structures."
     keywords: "accounts receivable financing New Hampshire, accounts receivable financing in New Hampshire, factoring companies in New Hampshire, AR financing New Hampshire, working capital financing New Hampshire, middle market financing New Hampshire"
     canonical: /financial-services/accounts-receivable-financing/new-hampshire
@@ -1510,7 +1530,7 @@ pages:
       breadcrumb: auto
       faq:
       - q: "What is the typical facility size for accounts receivable financing in New Hampshire?"
-        a: "Middle-market accounts receivable financing facilities generally range from $3MM to $75MM+, depending on eligible receivables, annual revenue, customer concentration, and overall collateral availability."
+        a: "Middle-market accounts receivable financing facilities generally range from $10MM to $500MM+, depending on eligible receivables, annual revenue, customer concentration, and overall collateral availability."
       - q: "How much can a New Hampshire company borrow against its accounts receivable?"
         a: "Eligible businesses may receive advance rates of up to 90% against qualifying receivables. Actual borrowing capacity depends on invoice eligibility, customer concentration, aging, dilution, reserves, and applicable financing terms."
       - q: "How does EPOCH Financial assist with accounts receivable financing?"
@@ -1522,17 +1542,17 @@ pages:
           type: State
           name: New Hampshire
     og:
-      title: "Accounts Receivable Financing in New Hampshire | $3MM-$75MM+"
-      description: "Accounts receivable financing for New Hampshire middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in New Hampshire | $10MM–$500MM+"
+      description: "Accounts receivable financing for New Hampshire middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/new-hampshire
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in New Hampshire | $3MM-$75MM+"
-      description: "Accounts receivable financing for New Hampshire middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in New Hampshire | $10MM–$500MM+"
+      description: "Accounts receivable financing for New Hampshire middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/arkansas:
-    title: "Accounts Receivable Financing in Arkansas | $3MM-$75MM+"
-    description: "Accounts receivable financing for Arkansas middle-market companies seeking $3MM–$75MM+ facilities to address working capital and refinancing requirements."
+    title: "Accounts Receivable Financing in Arkansas | $10MM–$500MM+"
+    description: "Accounts receivable financing for Arkansas middle-market companies seeking $10MM–$500MM+ facilities to address working capital and refinancing requirements."
     keywords: "accounts receivable financing Arkansas, accounts receivable financing in Arkansas, factoring companies in Arkansas, AR financing Arkansas, working capital financing Arkansas, middle market financing Arkansas"
     canonical: /financial-services/accounts-receivable-financing/arkansas
     schema:
@@ -1553,24 +1573,24 @@ pages:
           type: State
           name: Arkansas
     og:
-      title: "Accounts Receivable Financing in Arkansas | $3MM-$75MM+"
-      description: "Accounts receivable financing for Arkansas middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Arkansas | $10MM–$500MM+"
+      description: "Accounts receivable financing for Arkansas middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/arkansas
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Arkansas | $3MM-$75MM+"
-      description: "Accounts receivable financing for Arkansas middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Arkansas | $10MM–$500MM+"
+      description: "Accounts receivable financing for Arkansas middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/mississippi:
-    title: "Accounts Receivable Financing in Mississippi | $3MM-$75MM+"
-    description: "We advise Mississippi companies on accounts receivable financing, assessing receivables portfolios and $3MM-$75MM+ credit facility requirements."
+    title: "Accounts Receivable Financing in Mississippi | $10MM–$500MM+"
+    description: "We advise Mississippi companies on accounts receivable financing, assessing receivables portfolios and $10MM–$500MM+ credit facility requirements."
     keywords: "accounts receivable financing Mississippi, accounts receivable financing in Mississippi, factoring companies in Mississippi, AR financing Mississippi, working capital financing Mississippi, middle market financing Mississippi"
     canonical: /financial-services/accounts-receivable-financing/mississippi
     schema:
       breadcrumb: auto
       faq:
       - q: "How much financing can a Mississippi company obtain against its receivables?"
-        a: "Facility sizes typically range from $3MM to $75MM+, depending on eligible receivables, customer payment patterns, applicable advance rates, and overall collateral quality. Actual borrowing capacity is determined through a detailed receivables and credit assessment."
+        a: "Facility sizes typically range from $10MM to $500MM+, depending on eligible receivables, customer payment patterns, applicable advance rates, and overall collateral quality. Actual borrowing capacity is determined through a detailed receivables and credit assessment."
       - q: "What advance rates are available for accounts receivable financing?"
         a: "Advance rates can reach up to 90% of eligible accounts receivable. The applicable rate depends on invoice quality, customer creditworthiness, concentration exposure, dilution history, and other collateral considerations."
       - q: "Can a Mississippi company use accounts receivable financing if it already has an existing credit facility?"
@@ -1584,17 +1604,17 @@ pages:
           type: State
           name: Mississippi
     og:
-      title: "Accounts Receivable Financing in Mississippi | $3MM-$75MM+"
-      description: "Accounts receivable financing for Mississippi middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Mississippi | $10MM–$500MM+"
+      description: "Accounts receivable financing for Mississippi middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/mississippi
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Mississippi | $3MM-$75MM+"
-      description: "Accounts receivable financing for Mississippi middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Mississippi | $10MM–$500MM+"
+      description: "Accounts receivable financing for Mississippi middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/massachusetts:
-    title: "Accounts Receivable Financing in Massachusetts | $3MM-$75MM+"
-    description: "We advise Massachusetts middle-market companies on receivables financing, assessing collateral eligibility and borrowing capacity for $3MM-$75MM+ facilities."
+    title: "Accounts Receivable Financing in Massachusetts | $10MM–$500MM+"
+    description: "We advise Massachusetts middle-market companies on receivables financing, assessing collateral eligibility and borrowing capacity for $10MM–$500MM+ facilities."
     keywords: "accounts receivable financing Massachusetts, accounts receivable financing in Massachusetts, factoring companies in Massachusetts, AR financing Massachusetts, working capital financing Massachusetts, middle market financing Massachusetts"
     canonical: /financial-services/accounts-receivable-financing/massachusetts
     schema:
@@ -1613,16 +1633,16 @@ pages:
           type: State
           name: Massachusetts
     og:
-      title: "Accounts Receivable Financing in Massachusetts | $3MM-$75MM+"
-      description: "Accounts receivable financing for Massachusetts middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Massachusetts | $10MM–$500MM+"
+      description: "Accounts receivable financing for Massachusetts middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/massachusetts
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Massachusetts | $3MM-$75MM+"
-      description: "Accounts receivable financing for Massachusetts middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Massachusetts | $10MM–$500MM+"
+      description: "Accounts receivable financing for Massachusetts middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/montana:
-    title: "Accounts Receivable Financing in Montana | $3MM-$75MM+"
+    title: "Accounts Receivable Financing in Montana | $10MM–$500MM+"
     description: "We advise Montana middle-market companies on accounts receivable financing, assessing eligible receivables, borrowing capacity, and working capital requirements."
     keywords: "accounts receivable financing Montana, accounts receivable financing in Montana, factoring companies in Montana, AR financing Montana, working capital financing Montana, middle market financing Montana"
     canonical: /financial-services/accounts-receivable-financing/montana
@@ -1646,16 +1666,16 @@ pages:
           type: State
           name: Montana
     og:
-      title: "Accounts Receivable Financing in Montana | $3MM-$75MM+"
-      description: "Accounts receivable financing for Montana middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Montana | $10MM–$500MM+"
+      description: "Accounts receivable financing for Montana middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/montana
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Montana | $3MM-$75MM+"
-      description: "Accounts receivable financing for Montana middle-market companies. Facilities from $3M to $75M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
+      title: "Accounts Receivable Financing in Montana | $10MM–$500MM+"
+      description: "Accounts receivable financing for Montana middle-market companies. Facilities from $10M to $500M+, advance rates up to 90%, structured around eligible receivables and liquidity needs."
   /financial-services/accounts-receivable-financing/michigan:
-    title: "Accounts Receivable Financing in Michigan | $3M–$75M+"
+    title: "Accounts Receivable Financing in Michigan | $10M–$500M+"
     description: "Explore customized accounts receivable financing in Michigan with EPOCH Financial, aligned with receivable quality, liquidity needs, and capital goals."
     keywords: "accounts receivable financing Michigan, accounts receivable financing in Michigan, factoring companies in Michigan, AR financing Michigan, working capital financing Michigan, middle market financing Michigan"
     canonical: /financial-services/accounts-receivable-financing/michigan
@@ -1675,17 +1695,17 @@ pages:
           type: State
           name: Michigan
     og:
-      title: "Accounts Receivable Financing in Michigan | $3M–$75M+"
-      description: "Accounts receivable financing for Michigan middle-market companies. Facilities from $3M to $75M+, advance rates up to 85%–90%, pricing from 0.75%, aligned with receivable quality."
+      title: "Accounts Receivable Financing in Michigan | $10M–$500M+"
+      description: "Accounts receivable financing for Michigan middle-market companies. Facilities from $10M to $500M+, advance rates up to 85%–90%, pricing from 0.75%, aligned with receivable quality."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/michigan
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in Michigan | $3M–$75M+"
-      description: "Accounts receivable financing for Michigan middle-market companies. Facilities from $3M to $75M+, advance rates up to 85%–90%, pricing from 0.75%, aligned with receivable quality."
+      title: "Accounts Receivable Financing in Michigan | $10M–$500M+"
+      description: "Accounts receivable financing for Michigan middle-market companies. Facilities from $10M to $500M+, advance rates up to 85%–90%, pricing from 0.75%, aligned with receivable quality."
   /financial-services/accounts-receivable-financing/north-carolina:
-    title: "Accounts Receivable Financing in North Carolina | $3M–$75M+"
-    description: "Accounts receivable financing for North Carolina middle-market companies seeking $3M–$75M+ facilities. Evaluate borrowing capacity and financing structures."
+    title: "Accounts Receivable Financing in North Carolina | $10M–$500M+"
+    description: "Accounts receivable financing for North Carolina middle-market companies seeking $10M–$500M+ facilities. Evaluate borrowing capacity and financing structures."
     keywords: "accounts receivable financing North Carolina, accounts receivable financing in North Carolina, factoring companies in North Carolina, AR financing North Carolina, working capital financing North Carolina"
     canonical: /financial-services/accounts-receivable-financing/north-carolina
     schema:
@@ -1696,7 +1716,7 @@ pages:
       - q: Can North Carolina companies finance receivables from customers outside the state?
         a: Yes. We evaluate the underlying receivables based on obligor quality, payment performance, contractual terms, and eligibility criteria rather than customer location alone.
       - q: What facility size can North Carolina businesses consider through accounts receivable financing?
-        a: Financing requirements may range from approximately $3 million to $75 million+, depending on eligible receivables, borrowing capacity, liquidity needs, and the proposed facility structure.
+        a: Financing requirements may range from approximately $10 million to $500 million+, depending on eligible receivables, borrowing capacity, liquidity needs, and the proposed facility structure.
       - q: Can accounts receivable financing support seasonal working capital requirements?
         a: We help evaluate whether a receivables-based facility can align with seasonal fluctuations in invoicing, collections, and working capital requirements.
       service:
@@ -1706,14 +1726,14 @@ pages:
           type: State
           name: North Carolina
     og:
-      title: "Accounts Receivable Financing in North Carolina | $3M–$75M+"
-      description: "Accounts receivable financing for North Carolina middle-market companies seeking $3M–$75M+ facilities. Evaluate borrowing capacity and financing structures."
+      title: "Accounts Receivable Financing in North Carolina | $10M–$500M+"
+      description: "Accounts receivable financing for North Carolina middle-market companies seeking $10M–$500M+ facilities. Evaluate borrowing capacity and financing structures."
       url: https://www.epochfinancial.com/financial-services/accounts-receivable-financing/north-carolina
       type: website
     twitter:
       card: summary_large_image
-      title: "Accounts Receivable Financing in North Carolina | $3M–$75M+"
-      description: "Accounts receivable financing for North Carolina middle-market companies seeking $3M–$75M+ facilities. Evaluate borrowing capacity and financing structures."
+      title: "Accounts Receivable Financing in North Carolina | $10M–$500M+"
+      description: "Accounts receivable financing for North Carolina middle-market companies seeking $10M–$500M+ facilities. Evaluate borrowing capacity and financing structures."
   /privacy-policy:
     title: Privacy Policy | EPOCH Financial
     description: EPOCH Financial Group, Inc. is committed to protecting the privacy and confidentiality of nonpublic personal information provided by users of this website.
@@ -1730,18 +1750,18 @@ pages:
       title: Privacy Policy | EPOCH Financial
       description: EPOCH Financial Group, Inc. is committed to protecting the privacy and confidentiality of nonpublic personal information provided by users of this website.
   /contact:
-    title: Contact EPOCH Financial | Middle Market Credit
-    description: Talk to EPOCH Financial about accounts receivable financing, asset-based lending, and bridge capital for middle market companies. Atlanta based, nationwide.
+    title: Contact EPOCH Financial | Discuss a Financing Opportunity
+    description: Discuss a confidential financing opportunity with EPOCH Financial, covering institutional capital, structured credit and strategic financing solutions. Atlanta based, nationwide.
     keywords: contact EPOCH Financial, middle market financing contact, commercial finance advisory Atlanta
     canonical: /contact
     schema:
       breadcrumb: auto
     og:
-      title: Contact EPOCH Financial | Middle Market Credit
-      description: Talk to EPOCH Financial about accounts receivable financing, asset-based lending, and bridge capital for middle market companies. Atlanta based, nationwide.
+      title: Contact EPOCH Financial | Discuss a Financing Opportunity
+      description: Discuss a confidential financing opportunity with EPOCH Financial, covering institutional capital, structured credit and strategic financing solutions. Atlanta based, nationwide.
       url: https://www.epochfinancial.com/contact
       type: website
     twitter:
       card: summary_large_image
-      title: Contact EPOCH Financial | Middle Market Credit
-      description: Talk to EPOCH Financial about accounts receivable financing, asset-based lending, and bridge capital for middle market companies. Atlanta based, nationwide.
+      title: Contact EPOCH Financial | Discuss a Financing Opportunity
+      description: Discuss a confidential financing opportunity with EPOCH Financial, covering institutional capital, structured credit and strategic financing solutions. Atlanta based, nationwide.

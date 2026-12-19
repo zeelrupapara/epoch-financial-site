@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Details",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Receivables",
@@ -119,7 +115,7 @@ const data = {
       },
       {
         "title": "Support Larger Financing Requirements",
-        "description": "Evaluate opportunities ranging from $3MM to $75MM+, depending on receivables quality, collateral eligibility, and borrowing capacity."
+        "description": "Evaluate opportunities ranging from $10MM to $500MM+, depending on receivables quality, collateral eligibility, and borrowing capacity."
       },
       {
         "title": "Assess Receivables Quality",
@@ -200,14 +196,14 @@ const data = {
   },
   "cta": {
     "title": "Structuring an Accounts Receivable Financing Opportunity in Delaware",
-    "body": "Contact our team to evaluate your accounts receivable financing opportunity and discuss potential facility structures ranging from $3MM to $75MM+.",
+    "body": "Contact our team to evaluate your accounts receivable financing opportunity and discuss potential facility structures ranging from $10MM to $500MM+.",
     "button": "Discuss Your Delaware Financing Requirements"
   },
   "faqs": {
     "items": [
       {
         "question": "What is the typical facility size for accounts receivable financing in Delaware?",
-        "answer": "Accounts receivable financing opportunities generally range from $3MM to $75MM+ for middle-market companies. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, payment history, and overall borrowing requirements."
+        "answer": "Accounts receivable financing opportunities generally range from $10MM to $500MM+ for middle-market companies. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, payment history, and overall borrowing requirements."
       },
       {
         "question": "Which companies may qualify for accounts receivable financing in Delaware?",

@@ -10,7 +10,7 @@ const data = {
   "state": "Connecticut",
   "hero": {
     "title": "Accounts Receivable Financing in Connecticut",
-    "intro": "EPOCH Financial works with Connecticut middle-market companies to assess receivables-based financing opportunities. We review portfolio quality, financial obligations, and capital requirements to determine suitable facility structures for businesses seeking $3MM to $75MM+ in financing.",
+    "intro": "EPOCH Financial works with Connecticut middle-market companies to assess receivables-based financing opportunities. We review portfolio quality, financial obligations, and capital requirements to determine suitable facility structures for businesses seeking $10MM to $500MM+ in financing.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -18,12 +18,8 @@ const data = {
     "columnLabel": "Typical Considerations",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",

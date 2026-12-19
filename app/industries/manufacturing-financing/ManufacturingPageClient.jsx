@@ -146,20 +146,20 @@ const industriesSupported = [
 
 const financingStats = [
   {
-    label: "Loan Size",
-    value: "Up To $100M+",
+    label: "Financing Capabilities",
+    value: "$10M–$500M+",
     icon: "payments",
     desc: "Structured facilities sized to match your operational scale and capital requirements",
   },
   {
-    label: "Annual Revenue",
-    value: "$15M+",
+    label: "Geographic Coverage",
+    value: "Nationwide",
     icon: "trending_up",
     desc: "Middle market companies with consistent and measurable revenue generation",
   },
   {
-    label: "Focus",
-    value: "Middle Market",
+    label: "Established",
+    value: "1999",
     icon: "track_changes",
     desc: "",
   },

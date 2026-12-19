@@ -387,8 +387,8 @@ export default function EducationServicesPageClient() {
           </div>
           <FadeUp className="mt-8">
             <div className="inline-flex items-center gap-4 bg-primary/5 border border-primary/15 rounded-2xl px-7 py-5">
-              <span className="text-[32px] font-extrabold text-primary leading-none">$100M+</span>
-              <span className="text-[13px] text-body-gray font-medium uppercase tracking-wider">Max Facility Size</span>
+              <span className="text-[32px] font-extrabold text-primary leading-none">$10M–$500M+</span>
+              <span className="text-[13px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
             </div>
           </FadeUp>
         </div>
@@ -610,10 +610,10 @@ export default function EducationServicesPageClient() {
                 <div className="relative rounded-2xl border border-white/10 bg-white/5 p-8 overflow-hidden h-full">
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary to-primary/30" />
                   <p className="text-white/50 text-[11px] font-semibold uppercase tracking-widest mb-4">
-                    Loan Size
+                    Financing Capabilities
                   </p>
                   <p className="text-white 2xl:text-[32px] lg:text-[26px] text-[24px] font-extrabold leading-none">
-                    Up To $100M+
+                    $10M–$500M+
                   </p>
                 </div>
               </FadeUp>
@@ -621,10 +621,10 @@ export default function EducationServicesPageClient() {
                 <div className="relative rounded-2xl border border-white/10 bg-white/5 p-8 overflow-hidden h-full">
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary/60 to-primary/20" />
                   <p className="text-white/50 text-[11px] font-semibold uppercase tracking-widest mb-4">
-                    Annual Revenue
+                    Geographic Coverage
                   </p>
                   <p className="text-white 2xl:text-[32px] lg:text-[26px] text-[24px] font-extrabold leading-none">
-                    $15M+
+                    Nationwide
                   </p>
                 </div>
               </FadeUp>
@@ -632,10 +632,10 @@ export default function EducationServicesPageClient() {
                 <div className="relative rounded-2xl border border-white/10 bg-white/5 p-8 overflow-hidden h-full">
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary/40 to-primary/10" />
                   <p className="text-white/50 text-[11px] font-semibold uppercase tracking-widest mb-4">
-                    Focus
+                    Established
                   </p>
                   <p className="text-white 2xl:text-[32px] lg:text-[26px] text-[24px] font-extrabold leading-none">
-                    Middle Market
+                    1999
                   </p>
                 </div>
               </FadeUp>

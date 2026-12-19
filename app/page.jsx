@@ -25,7 +25,7 @@ const focusPlatformCards = [
   },
   {
     icon: "trending_up",
-    title: "Selective Revenue-Aligned Bridge Capital",
+    title: "Commercial Bridge Financing",
     image: "/assets/images/bridge-hero.jpg",
   },
 ];
@@ -36,9 +36,8 @@ const solutionsCards = [
     title: "Accounts Receivable Financing",
     image: "/assets/images/solution-ar-new.jpg",
     paragraphs: [
-      "We structure and facilitate senior secured revolving credit facilities supported by eligible receivables. These facilities form a key part of broader structured credit solutions, where capital availability is driven by asset quality.",
-      "Borrowing capacity is determined through disciplined analysis of receivable quality, concentration levels, and historical collection performance. This approach ensures that capital availability remains aligned with measurable asset strength.",
-      "Such solutions provide reliable liquidity solutions for middle market companies, supporting working capital needs while maintaining operational control.",
+      "EPOCH Financial facilitates institutional accounts receivable financing solutions designed to optimize corporate liquidity, enhance working capital and support strategic growth.",
+      "We work directly with corporate financial executives to structure scalable revolving credit facilities aligned with their operational requirements, receivables portfolios and strategic financial objectives.",
     ],
     href: "/financial-services/accounts-receivable-financing",
   },
@@ -47,9 +46,8 @@ const solutionsCards = [
     title: "AR-Anchored Asset-Based Lending",
     image: "/assets/images/solution-abl-new.jpg",
     paragraphs: [
-      "Asset-based lending facilities are structured around defined borrowing base frameworks, with receivables serving as the primary collateral component.",
-      "These structures are designed to scale alongside asset growth while maintaining disciplined credit parameters. Where appropriate, additional collateral support may be incorporated to strengthen structural integrity.",
-      "As part of broader capital solutions for operating companies, AR-anchored lending supports consistent liquidity access while reinforcing balance sheet flexibility.",
+      "EPOCH Financial specializes in structuring asset-based credit facilities anchored by accounts receivable and supported by other eligible corporate assets.",
+      "Our institutional funding relationships provide access to flexible financing structures supporting corporate growth, acquisitions, refinancing, liquidity requirements and complex capital needs.",
     ],
     href: "/financial-services/asset-based-lending",
   },
@@ -58,20 +56,18 @@ const solutionsCards = [
     title: "Strategic Capital Solutions",
     image: "/assets/images/businesscreditsolution.jfif",
     paragraphs: [
-      "We structure and facilitate strategic capital solutions for middle market companies facing acquisition, recapitalization, refinancing, ownership transition, or special situation financing needs.",
-      "Transactions typically start at $20 million and may exceed $200 million, with structures that may combine senior secured credit, asset-based lending, unitranche financing, subordinated debt, or bridge capital.",
-      "Our role is to evaluate the company, collateral base, cash flow profile, transaction objective, and repayment visibility, then structure a lender-ready financing package aligned with institutional credit standards.",
+      "EPOCH Financial advises corporations, private equity firms and their portfolio companies on accessing institutional capital for complex and strategic financing requirements.",
+      "Our financing capabilities support corporate acquisitions, platform and add-on acquisitions, debt refinancing, recapitalizations, corporate expansion, strategic working capital, transitional financing and special situations.",
     ],
     href: "/financial-services/strategic-capital-solutions",
   },
   {
     icon: "payments",
-    title: "Revenue-Aligned Bridge Capital",
+    title: "Commercial Bridge Financing",
     image: "/assets/images/solution-bridge-new.jpg",
     paragraphs: [
-      "We structure and facilitate selective bridge capital solutions to address defined transitional liquidity needs. These facilities are aligned with forward revenue visibility and clearly identifiable repayment sources.",
-      "Bridge capital solutions are typically structured for situations involving refinancing transitions, operational repositioning, or near-term liquidity events.",
-      "These solutions are delivered within a broader framework of structured capital solutions, ensuring alignment between capital deployment and business objectives.",
+      "EPOCH Financial facilitates commercial bridge financing for established corporations requiring timely access to capital for acquisitions, refinancing, liquidity requirements and transitional financing needs.",
+      "Our institutional funding relationships enable us to identify financing structures aligned with each company's capital requirements, collateral profile and anticipated repayment strategy.",
     ],
     href: "/financial-services/bridge-financing",
   },
@@ -137,13 +133,16 @@ export default function HomePage() {
                 COMMERCIAL FINANCE ADVISORY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Senior Secured Working Capital Solutions
+                Structured Credit &amp; Strategic Capital Solutions
               </h1>
-              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                We structure and execute senior secured credit solutions for middle market companies. Our focus is disciplined financing anchored by accounts receivable, designed to support dependable liquidity access and long-term operating stability.
+              <p className="text-white xl:text-[26px] lg:text-[22px] text-[18px] font-semibold leading-tight">
+                $10 Million to $500 Million+
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                We operate within a defined private credit framework centered on collateral performance, structural integrity, and institutional underwriting standards. Solutions are structured to align capital availability with asset quality, enabling businesses to operate with confidence and continuity.
+                Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.
+              </p>
+              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
+                We facilitate access to institutional capital for working capital, acquisitions, refinancing, corporate expansion and complex financing requirements.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-2">
                 <Link
@@ -172,10 +171,10 @@ export default function HomePage() {
               A Commercial Finance Advisory Firm Focused on Structured Credit Solutions
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-3 leading-relaxed">
-              Established 1999, EPOCH Financial is a commercial finance advisory firm dedicated to structured credit solutions for middle market companies. We structure and facilitate working capital solutions where accounts receivable represent a reliable and analyzable asset base.
+              We serve middle-market and large corporations, including multibillion-dollar enterprises, private equity firms and their portfolio companies nationwide.
             </p>
-            <p className="text-body-gray md:text-base text-sm mt-4 font-medium">
-              Our advisory practice is built on a clear strategic focus:
+            <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
+              We work directly with CEOs, CFOs, Corporate Treasurers and Private Equity Executives to facilitate access to institutional capital.
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -192,15 +191,8 @@ export default function HomePage() {
           </div>
           <FadeUp delay={300} className="text-center max-w-3xl mx-auto mt-6">
             <p className="text-body-gray md:text-base text-sm leading-relaxed">
-              We concentrate on a disciplined segment of private credit where collateral transparency, repayment visibility, and structural protections define risk management. This focused approach allows us to deliver consistent underwriting standards, clear credit structures, and dependable execution.
+              Our experience encompasses complex financing requirements across a broad range of industries, with an emphasis on transaction structuring, institutional capital access and execution.
             </p>
-            <Link
-              href="#"
-              className="inline-flex items-center gap-1 text-primary font-semibold text-[15px] mt-3 hover:underline"
-            >
-              Learn more
-              <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_forward</span>
-            </Link>
           </FadeUp>
         </div>
       </section>
@@ -248,16 +240,16 @@ export default function HomePage() {
         <div className="mx-auto max-w-[1600px] flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
           <FadeUp className="flex flex-col gap-5 lg:w-[55%]">
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Target Companies
+              Who We Serve
             </h2>
             <p className="text-primary md:text-base text-sm font-semibold -mt-2">
-              Serving the Middle Market Businesses
+              Middle-Market and Large Corporations, Private Equity Firms and Their Portfolio Companies
             </p>
             <p className="text-body-gray md:text-base text-sm leading-relaxed">
-              We work with middle market companies that demonstrate operational discipline and consistent business performance, and structure and coordinate tailored credit solutions to support their growth.
+              We work with management teams, private equity sponsors, operating partners and portfolio company executives seeking institutional capital, structured credit and strategic financing solutions.
             </p>
             <p className="text-body-gray md:text-base text-sm leading-relaxed">
-              We work with independent operators, management teams, private equity sponsors, and speciality finance platforms seeking structured corporate finance advisory support. Our focus is on businesses where asset quality and financial transparency support disciplined credit underwriting.
+              We facilitate financing structures aligned with the strategic, operational and financial objectives of each company and its stakeholders.
             </p>
           </FadeUp>
           <FadeUp delay={150} className="lg:w-[45%] w-full">
@@ -291,7 +283,7 @@ export default function HomePage() {
               Sectors with Durable Receivable Collateral
             </p>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              We focus on industries where receivables represent a consistent, measurable, and financeable asset base. Core sectors include:
+              We work across industries where receivables represent a consistent, measurable, and financeable asset base. Core sectors include:
             </p>
           </FadeUp>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
@@ -352,7 +344,7 @@ export default function HomePage() {
       {/* BOTTOM CTA */}
       <CTABanner
         title="Discuss a Financing Opportunity"
-        description="We engage with management teams and private equity sponsors seeking structured working capital solutions."
+        description="EPOCH Financial works directly with corporate executives and private equity professionals seeking institutional capital, structured credit and strategic financing solutions."
         description2="Financial information may be submitted for confidential review. Each opportunity is evaluated through a disciplined process designed to provide clarity and timely feedback."
         buttonText="Submit Financing Inquiry"
       />

@@ -162,18 +162,18 @@ const coreSegments = [
 const capitalStats = [
   {
     icon: "payments",
-    label: "Loan Size",
-    value: "Up To $100M+",
+    label: "Financing Capabilities",
+    value: "$10M–$500M+",
   },
   {
     icon: "trending_up",
-    label: "Annual Revenue",
-    value: "$15M+",
+    label: "Geographic Coverage",
+    value: "Nationwide",
   },
   {
     icon: "track_changes",
-    label: "Focus",
-    value: "Middle Market",
+    label: "Established",
+    value: "1999",
   },
 ];
 

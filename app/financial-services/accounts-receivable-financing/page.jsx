@@ -3,7 +3,7 @@ import FAQSection from "@/components/FAQSection";
 import ProcessSteps from "@/components/ProcessSteps";
 import IndustryCards from "@/components/IndustryCards";
 import FadeUp from "@/components/FadeUp";
-import ARFinancingContactForm from "@/components/ARFinancingContactForm";
+import FinancingInquiryForm from "@/components/FinancingInquiryForm";
 import { seoMetadata } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 
@@ -63,7 +63,7 @@ const qualifiesCards = [
   { icon: "diversity_3", title: "Diversified Customer Base", description: "Businesses that serve multiple customers across industries. Diversification strengthens receivable quality and reduces concentration risk." },
   { icon: "assessment", title: "Professional Financial Reporting", description: "Organizations with accurate accounting systems and timely financial reporting. Strong reporting enables efficient underwriting and scalable financing." },
   { icon: "rocket_launch", title: "Need for Additional Working Capital Capacity", description: "Companies that require capital beyond traditional bank limits. Receivables-based financing unlocks liquidity aligned with operational growth." },
-  { icon: "domain", title: "Private Equity-Backed or Privately Held Companies", description: "Suitable for sponsor-backed and independent middle market companies. The structure supports growth, acquisitions, and operational stability." },
+  { icon: "domain", title: "Private Equity-Backed or Privately Held Companies", description: "Suitable for sponsor-backed and independent companies. The structure supports growth, acquisitions, and operational stability." },
 ];
 
 const industries = [
@@ -102,7 +102,7 @@ const faqs = {
   intro: "Everything you need to know about our accounts receivable financing solutions. Can't find what you're looking for? Contact our team.",
   items: [
     { question: "What types of receivables qualify for financing?", answer: "Eligible receivables generally include invoices issued to creditworthy commercial or institutional customers with verifiable payment obligations. Qualification depends on obligor strength, payment history, invoice aging, and overall portfolio diversification." },
-    { question: "How much capital can companies access through receivable financing?", answer: "Facility size depends on receivable volume, obligor credit quality, and portfolio performance. Middle market companies typically access credit facilities ranging from several million to over $100 million. Borrowing capacity increases as receivable balances grow, creating scalable liquidity aligned with revenue generation." },
+    { question: "How much capital can companies access through receivable financing?", answer: "Facility size depends on receivable volume, obligor credit quality, and portfolio performance. Borrowing capacity increases as receivable balances grow, creating scalable liquidity aligned with revenue generation." },
     { question: "How is borrowing capacity determined?", answer: "Borrowing availability is calculated using a borrowing base formula applied to eligible receivables. Advance rates depend on customer credit quality, payment history, aging, and concentration. This structure ensures financing aligns directly with collateral performance and receivable stability." },
     { question: "How does receivable financing differ from traditional bank lending?", answer: "Receivable financing focuses primarily on collateral quality rather than enterprise valuation or cash flow alone. This allows companies to access larger and more flexible credit facilities, particularly when traditional bank capacity becomes constrained due to growth, acquisitions, or structural complexity." },
     { question: "How quickly can a receivable financing facility be implemented?", answer: "Implementation timelines depend on portfolio size, reporting quality, and transaction complexity. Middle market facilities typically close within several weeks once underwriting, collateral review, and documentation are completed." },
@@ -131,8 +131,10 @@ export default function ARFinancingPage() {
                 Accounts Receivable Financing Solutions
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Unlock committed working capital through structured accounts receivable financing solutions within broader private credit middle market strategies.
-                Strengthen liquidity, stabilize operations, and execute growth without equity dilution.
+                EPOCH Financial facilitates institutional accounts receivable financing solutions designed to optimize corporate liquidity, enhance working capital and support strategic growth.
+              </p>
+              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
+                We work directly with corporate financial executives to structure scalable revolving credit facilities aligned with their operational requirements, receivables portfolios and strategic financial objectives.
               </p>
               <Link
                 href="/contact"
@@ -275,13 +277,13 @@ export default function ARFinancingPage() {
                     Who Qualifies for Receivables-Based Working Capital Financing
                   </h2>
                   <p className="text-white/60 md:text-base text-sm leading-relaxed">
-                    This AR Financing solution is designed for established middle market companies with strong commercial
+                    This AR Financing solution is designed for established companies with strong commercial
                     receivables and consistent operating performance.
                   </p>
                 </div>
                 <div className="mt-10 pt-8 border-t border-white/10">
-                  <p className="text-white/40 text-xs uppercase tracking-widest mb-2">Facility Range</p>
-                  <p className="text-white text-2xl font-extrabold">Up To $100M+</p>
+                  <p className="text-white/40 text-xs uppercase tracking-widest mb-2">Financing Capabilities</p>
+                  <p className="text-white text-2xl font-extrabold">$10M–$500M+</p>
                   <p className="text-white/50 text-sm mt-1">Revolving credit secured by commercial receivables</p>
                 </div>
               </div>
@@ -404,7 +406,7 @@ export default function ARFinancingPage() {
                 Discuss Your Receivable Financing Opportunity
               </h2>
               <p className="text-body-gray md:text-base text-sm leading-relaxed mb-4">
-                EPOCH Financial partners with middle market companies that require institutional accounts receivable financing to strengthen liquidity and support operational growth.
+                EPOCH Financial partners with companies that require institutional accounts receivable financing to strengthen liquidity and support operational growth.
               </p>
               <p className="text-body-gray md:text-base text-sm leading-relaxed">
                 Connect with our team to structure a senior secured credit facility aligned with your receivable portfolio, collateral quality, and working capital requirements.
@@ -414,7 +416,7 @@ export default function ARFinancingPage() {
             {/* Right — form */}
             <FadeUp className="lg:w-[62%] w-full" delay={120}>
               <div className="bg-white rounded-2xl shadow-xl p-8 md:p-10">
-                <ARFinancingContactForm />
+                <FinancingInquiryForm subject="New Accounts Receivable Financing inquiry — EPOCH Financial" defaultType="Accounts Receivable Financing" />
               </div>
             </FadeUp>
           </div>

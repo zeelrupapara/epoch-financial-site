@@ -11,14 +11,13 @@ const data = {
   hero: {
     title: "Accounts Receivable Financing in Florida",
     intro:
-      "Florida middle-market companies can use $3M–$75M+ accounts receivable financing to support working capital, growth, and liquidity while maintaining established customer payment terms and receivables structures.",
+      "Florida middle-market companies can use $10M–$500M+ accounts receivable financing to support working capital, growth, and liquidity while maintaining established customer payment terms and receivables structures.",
     cta: "Discuss Your Financing Requirements",
   },
   profile: {
     title: "Key Financing Profile Features for Florida Businesses",
     rows: [
-      { label: "Annual Revenue", value: "Typically $15 Million+" },
-      { label: "Facility Size", value: "$3 Million to $75+ Million" },
+      { label: "Facility Size", value: "$10 million to $500 million+illion" },
       { label: "Eligible Receivables", value: "Commercial B2B invoices" },
       { label: "Advance Rate", value: "Up to 90%" },
       { label: "Funding Timeline", value: "Following due diligence" },
@@ -184,7 +183,7 @@ const data = {
       {
         question: "What size companies does EPOCH Financial work with?",
         answer:
-          "EPOCH Financial primarily works with middle-market businesses generating approximately $15 million to $1 billion+ in annual revenue. Financing opportunities are evaluated based on factors such as financial performance, collateral availability, industry dynamics, liquidity requirements, and transaction objectives.",
+          "EPOCH Financial serves middle-market and large corporations, private equity firms and their portfolio companies nationwide. Financing opportunities are evaluated based on factors such as financial performance, collateral availability, industry dynamics, liquidity requirements, and transaction objectives.",
       },
       {
         question: "How does accounts receivable financing support Florida businesses?",

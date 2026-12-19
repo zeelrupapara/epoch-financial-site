@@ -7,52 +7,28 @@ import FadeUp from "@/components/FadeUp";
 
 const approachCards = [
   {
-    icon: "architecture",
-    title: "Strategic Capital Structuring",
-    description:
-      "Each engagement is centered on building financing structures aligned with operational demands, financial strategy, and long-term business objectives.",
-  },
-  {
-    icon: "rocket_launch",
-    title: "Beyond Conventional Financing",
-    description:
-      "Middle market companies require more than capital access. Solutions are structured to support liquidity, improve capital efficiency, and align with broader business priorities.",
-  },
-  {
     icon: "query_stats",
-    title: "Comprehensive Financial Assessment",
+    title: "Strategic Financial Assessment",
     description:
-      "Each transaction begins with a detailed evaluation of capital structure, cash flow dynamics, and growth plans to ensure precise alignment with financing requirements.",
-  },
-  {
-    icon: "tune",
-    title: "Customized Credit Solutions",
-    description:
-      "Financing structures are tailored to enhance liquidity while maintaining balance sheet strength and operational flexibility.",
+      "Evaluate the company's capital structure, collateral, financing requirements and strategic objectives.",
   },
   {
     icon: "account_balance",
-    title: "Structured Credit Expertise",
+    title: "Institutional Capital Access",
     description:
-      "Experience spans receivable-anchored credit facilities, asset-based lending structures, and hybrid capital solutions designed for evolving business environments.",
+      "Identify appropriate institutional lenders and private credit funding sources aligned with the company's financing requirements.",
   },
   {
-    icon: "sync_alt",
-    title: "Cycle-Responsive Structures",
+    icon: "architecture",
+    title: "Transaction Structuring",
     description:
-      "Financing structures are developed to adapt to changing market conditions, fluctuating revenues, and operational demands without disrupting business continuity.",
+      "Facilitate financing structures aligned with corporate objectives, collateral profiles and lender requirements.",
   },
   {
     icon: "verified",
-    title: "Disciplined Execution",
+    title: "Transaction Execution",
     description:
-      "A strong focus on underwriting rigor, lender alignment, and execution efficiency ensures transactions move forward with speed and precision.",
-  },
-  {
-    icon: "handshake",
-    title: "Certainty and Execution Confidence",
-    description:
-      "In time-sensitive situations, disciplined processes and coordinated lender engagement ensure clarity and confidence at every stage of the transaction.",
+      "Coordinate lender engagement, due diligence, negotiations and closing.",
   },
 ];
 
@@ -66,7 +42,7 @@ export default function ApproachSwiperSection() {
       <div className="mx-auto max-w-[1600px]">
         <FadeUp className="flex items-end justify-between gap-4 mb-10">
           <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight max-w-xl">
-            A Disciplined Approach to Capital Deployment
+            Our Approach
           </h2>
           <div className="flex items-center gap-2 shrink-0">
             <button
@@ -104,8 +80,7 @@ export default function ApproachSwiperSection() {
                 480: { slidesPerView: 1.3, spaceBetween: 16 },
                 640: { slidesPerView: 1.8, spaceBetween: 20 },
                 900: { slidesPerView: 2.4, spaceBetween: 20 },
-                1200: { slidesPerView: 3, spaceBetween: 24 },
-                1440: { slidesPerView: 3.5, spaceBetween: 24 },
+                1200: { slidesPerView: 4, spaceBetween: 24 },
               }}
               style={{ paddingBottom: "8px" }}
               className="[&_.swiper-wrapper]:items-stretch"

@@ -10,7 +10,7 @@ const data = {
   "state": "Kentucky",
   "hero": {
     "title": "Accounts Receivable Financing in Kentucky",
-    "intro": "Kentucky companies can work with EPOCH Financial to assess receivables-backed financing requirements, evaluate existing debt and collateral, and structure $3MM-$75MM+ financing opportunities through a coordinated lender engagement process.",
+    "intro": "Kentucky companies can work with EPOCH Financial to assess receivables-backed financing requirements, evaluate existing debt and collateral, and structure $10MM–$500MM+ financing opportunities through a coordinated lender engagement process.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Typical Range or Requirement",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",
@@ -223,14 +219,14 @@ const data = {
   },
   "cta": {
     "title": "Explore Receivables-Backed Financing Options in Kentucky",
-    "body": "Contact our team to discuss Kentucky accounts receivable financing, assess borrowing capacity, and evaluate potential $3MM-$75MM+ financing structures.",
+    "body": "Contact our team to discuss Kentucky accounts receivable financing, assess borrowing capacity, and evaluate potential $10MM–$500MM+ financing structures.",
     "button": "Contact Our Team"
   },
   "faqs": {
     "items": [
       {
         "question": "What annual revenue is generally required for accounts receivable financing?",
-        "answer": "Our typical target profile includes companies with annual revenue of $15MM or more. Revenue is considered alongside receivables quality, financial performance, and overall borrowing requirements."
+        "answer": "Receivables quality, financial performance, and overall borrowing requirements are considered together."
       },
       {
         "question": "How much can a company borrow against its accounts receivable?",

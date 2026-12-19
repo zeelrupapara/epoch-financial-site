@@ -10,7 +10,7 @@ const data = {
   "state": "Tennessee",
   "hero": {
     "title": "Accounts Receivable Financing in Tennessee",
-    "intro": "We work with Tennessee middle-market companies to evaluate $3MM-$75MM+ accounts receivable financing opportunities, reviewing receivables quality, customer concentration, borrowing capacity, and capital requirements while coordinating financing structures and lender engagement.",
+    "intro": "We work with Tennessee middle-market companies to evaluate $10MM–$500MM+ accounts receivable financing opportunities, reviewing receivables quality, customer concentration, borrowing capacity, and capital requirements while coordinating financing structures and lender engagement.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Details",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Potential Facility Size",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",
@@ -228,7 +224,7 @@ const data = {
     "items": [
       {
         "question": "What is the potential facility size for accounts receivable financing in Tennessee?",
-        "answer": "Tennessee middle-market companies may evaluate accounts receivable financing facilities ranging from $3MM to $75MM+. Actual availability depends on eligible receivables, customer credit quality, concentration exposure, and other underwriting considerations."
+        "answer": "Tennessee middle-market companies may evaluate accounts receivable financing facilities ranging from $10MM to $500MM+. Actual availability depends on eligible receivables, customer credit quality, concentration exposure, and other underwriting considerations."
       },
       {
         "question": "How much borrowing capacity can a company obtain against its receivables?",

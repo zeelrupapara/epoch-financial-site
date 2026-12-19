@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$3MM–$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Advance Rate",

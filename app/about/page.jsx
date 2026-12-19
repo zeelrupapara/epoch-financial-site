@@ -27,7 +27,7 @@ export default function AboutPage() {
                 About EPOCH Financial
               </h1>
               <p className="text-white/70 md:text-lg text-base max-w-2xl leading-relaxed">
-                A commercial finance advisory firm focused on structured credit solutions for middle market companies.
+                An independent commercial finance advisory firm specializing in structured credit and strategic capital solutions.
               </p>
             </div>
           </div>
@@ -45,26 +45,26 @@ export default function AboutPage() {
                 <div>
                   <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-4">Who We Are</p>
                   <h2 className="text-white 2xl:text-[30px] lg:text-[24px] md:text-[22px] text-[20px] font-bold leading-snug">
-                    Commercial Finance Advisory for the Middle Market
+                    Independent Commercial Finance Advisory
                   </h2>
                   <div className="w-10 h-[2px] rounded-full mt-5" style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }} />
                 </div>
                 <div className="grid grid-cols-2 gap-x-6 gap-y-8 pt-8 mt-8 border-t border-white/10">
                   <div>
-                    <p className="text-white 2xl:text-[36px] text-[28px] font-extrabold leading-none mb-1">$15M+</p>
-                    <p className="text-white/50 text-[12px] leading-snug mt-1">Min. annual revenue</p>
+                    <p className="text-white 2xl:text-[36px] text-[28px] font-extrabold leading-none mb-1">1999</p>
+                    <p className="text-white/50 text-[12px] leading-snug mt-1">Established</p>
                   </div>
                   <div>
-                    <p className="text-white 2xl:text-[36px] text-[28px] font-extrabold leading-none mb-1">$1B+</p>
-                    <p className="text-white/50 text-[12px] leading-snug mt-1">Max. annual revenue</p>
+                    <p className="text-white 2xl:text-[30px] text-[24px] font-extrabold leading-none mb-1">$10M–$500M+</p>
+                    <p className="text-white/50 text-[12px] leading-snug mt-1">Financing Capabilities</p>
                   </div>
                   <div>
-                    <p className="text-primary 2xl:text-[36px] text-[28px] font-extrabold leading-none mb-1">3</p>
-                    <p className="text-white/50 text-[12px] leading-snug mt-1">Core credit solution types</p>
+                    <p className="text-primary 2xl:text-[30px] text-[24px] font-extrabold leading-none mb-1">Nationwide</p>
+                    <p className="text-white/50 text-[12px] leading-snug mt-1">Geographic Coverage</p>
                   </div>
                   <div>
-                    <p className="text-primary 2xl:text-[36px] text-[28px] font-extrabold leading-none mb-1">100%</p>
-                    <p className="text-white/50 text-[12px] leading-snug mt-1">Middle market focus</p>
+                    <p className="text-primary 2xl:text-[30px] text-[24px] font-extrabold leading-none mb-1">Independent</p>
+                    <p className="text-white/50 text-[12px] leading-snug mt-1">Commercial Finance Advisory</p>
                   </div>
                 </div>
               </div>
@@ -75,33 +75,29 @@ export default function AboutPage() {
               <div>
                 <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-4">Our Firm</p>
                 <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-2">
-                  Structured Financing for Middle Market Companies
+                  Structured Credit &amp; Strategic Capital Solutions
                 </h2>
                 <div className="w-10 h-[3px] rounded-full" style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }} />
               </div>
               <div className="divide-y divide-border-light">
                 <p className="text-body-gray md:text-base text-sm leading-relaxed pb-5">
-                  EPOCH Financial is a commercial finance advisory firm focused on
-                  delivering structured credit solutions for middle market
-                  companies. The firm works with businesses generating $15 million
-                  to $1 billion in annual revenue, providing financing solutions
-                  grounded in collateral performance, structural integrity, and
-                  institutional underwriting standards.
+                  Established in 1999, EPOCH Financial is an independent commercial
+                  finance advisory firm specializing in structured credit and
+                  strategic capital solutions.
                 </p>
                 <p className="text-body-gray md:text-base text-sm leading-relaxed py-5">
-                  Within the middle market, capital is a core component of
-                  operating strategy. EPOCH Financial partners with management
-                  teams and financial stakeholders to structure credit facilities
-                  that enhance liquidity, support operational execution, and
-                  maintain disciplined capital efficiency. Each engagement is
-                  approached with a focus on alignment between asset quality, cash
-                  flow visibility, and long-term business objectives.
+                  We serve middle-market and large corporations, including
+                  multibillion-dollar enterprises, private equity firms and their
+                  portfolio companies nationwide.
+                </p>
+                <p className="text-body-gray md:text-base text-sm leading-relaxed py-5">
+                  We work directly with CEOs, CFOs, Corporate Treasurers and Private
+                  Equity Executives to facilitate access to institutional capital.
                 </p>
                 <p className="text-body-gray md:text-base text-sm leading-relaxed pt-5">
-                  The firm&apos;s platform centers on receivable-anchored
-                  financing, asset-based lending, and selective structured capital
-                  solutions, designed to deliver dependable execution in situations
-                  where traditional lending frameworks are insufficient.
+                  Our experience encompasses complex financing requirements across a
+                  broad range of industries, with an emphasis on transaction
+                  structuring, institutional capital access and execution.
                 </p>
               </div>
             </FadeUp>

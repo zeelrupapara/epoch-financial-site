@@ -1,4 +1,4 @@
-import BridgeContactForm from "@/components/bridge/BridgeContactForm";
+import FinancingInquiryForm from "@/components/FinancingInquiryForm";
 import FAQSection from "@/components/FAQSection";
 import ProcessSteps from "@/components/ProcessSteps";
 import IndustryCards from "@/components/IndustryCards";
@@ -27,7 +27,7 @@ const valueProps = [
     icon: "trending_up",
     title: "Support Corporate Transactions and Transitional Liquidity Events",
     description:
-      "Bridge financings support middle market acquisitions, leveraged transactions, partner buyouts, refinancing events, and other time-sensitive corporate situations. Our process ensures companies can execute time-sensitive transactions without delays associated with traditional bank underwriting or capital markets timing gaps.",
+      "Bridge financings support corporate acquisitions, leveraged transactions, partner buyouts, refinancing events, and other time-sensitive corporate situations. Our process ensures companies can execute time-sensitive transactions without delays associated with traditional bank underwriting or capital markets timing gaps.",
   },
   {
     icon: "visibility",
@@ -49,7 +49,7 @@ const structuredSolutions = [
     num: 2,
     title: "Facilities Provide Committed Bridge Loan Capital",
     description:
-      "Bridge financing facilities are structured from $5 million to $100 million+ with terms ranging from 6 to 18 months, providing immediate access to capital for acquisitions, refinancing, recapitalizations, or working capital initiatives.",
+      "Bridge financing facilities provide access to capital for acquisitions, refinancing, recapitalizations, or working capital initiatives.",
   },
   {
     num: 3,
@@ -132,7 +132,7 @@ const benefits = [
 const qualifiesCards = [
   {
     icon: "history",
-    title: "Established Middle Market Companies",
+    title: "Established Corporations",
     description:
       "Companies with stable operations, predictable revenue, and defined capital requirements qualify for bridge loan financing.",
   },
@@ -254,7 +254,7 @@ const whyEpochItems = [
     icon: "shield",
     title: "Deep Experience in Bridge Loan Financing",
     description:
-      "We structure bridge loan financing for private and public middle market operating companies as well as commercial real estate investors, ensuring reliable capital access across corporate and property transactions.",
+      "We structure bridge loan financing for private and public operating companies as well as commercial real estate investors, ensuring reliable capital access across corporate and property transactions.",
     image: "/assets/images/bridge-why-1.jpg",
   },
   {
@@ -362,22 +362,22 @@ export default function BridgePage() {
                 >
                   trending_up
                 </span>
-                BRIDGE FINANCING
+                COMMERCIAL BRIDGE FINANCING
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Commercial Bridge Financing Solutions
+                Commercial Bridge Financing
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-3xl leading-relaxed">
-                We structure and execute non-dilutive bridge financings for
-                private and publicly traded middle market companies, supporting
-                acquisitions, refinancing events, recapitalizations, and
-                strategic liquidity requirements.
+                EPOCH Financial facilitates commercial bridge financing for
+                established corporations requiring timely access to capital for
+                acquisitions, refinancing, liquidity requirements and transitional
+                financing needs.
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-3xl leading-relaxed">
-                We advise public and private companies on accessing bridge
-                capital that preserves shareholder ownership and maintains
-                control across sponsor-backed and independently owned
-                businesses.
+                Our institutional funding relationships enable us to identify
+                financing structures aligned with each company&apos;s capital
+                requirements, collateral profile and anticipated repayment
+                strategy.
               </p>
               <Link
                 href="/contact"
@@ -627,11 +627,11 @@ export default function BridgePage() {
               Discuss Your Bridge Financing Opportunity
             </h2>
             <p className="text-body-gray text-sm md:text-base leading-relaxed mb-8 max-w-2xl text-center mx-auto">
-              EPOCH Financial provides structured, non-dilutive bridge loan facilities for private and public middle market companies. Connect with our team to secure short-term bridge capital aligned with your transaction objectives, revenue profile, and long-term financing strategy.
+              EPOCH Financial facilitates commercial bridge financing for established corporations. Connect with our team to secure short-term bridge capital aligned with your transaction objectives, revenue profile, and long-term financing strategy.
             </p>
           </FadeUp>
           <FadeUp delay={160} className="bg-white rounded-2xl border max-w-4xl mx-auto border-border-light shadow-sm p-8 md:p-10">
-            <BridgeContactForm />
+            <FinancingInquiryForm subject="New Commercial Bridge Financing inquiry — EPOCH Financial" defaultType="Commercial Bridge Financing" />
           </FadeUp>
         </div>
       </section>

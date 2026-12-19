@@ -10,7 +10,7 @@ const data = {
   "state": "Ohio",
   "hero": {
     "title": "Accounts Receivable Financing Services for Ohio Businesses",
-    "intro": "We help Ohio middle-market companies evaluate $3M–$75M+ accounts receivable financing, structure facilities around eligible receivables, and coordinate financing processes to improve working capital availability while aligning borrowing capacity with liquidity requirements and broader capital needs.",
+    "intro": "We help Ohio middle-market companies evaluate $10M–$500M+ accounts receivable financing, structure facilities around eligible receivables, and coordinate financing processes to improve working capital availability while aligning borrowing capacity with liquidity requirements and broader capital needs.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -24,7 +24,7 @@ const data = {
       },
       {
         "label": "Financing Range",
-        "value": "$3MM–$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Assets",
@@ -169,7 +169,7 @@ const data = {
   "comparison": {
     "eyebrow": "Why EPOCH Financial",
     "title": "Why Ohio Companies Consider Receivables Financing from EPOCH Financial",
-    "intro": "Ohio middle-market companies can have substantial value tied up in commercial receivables while customer payment cycles limit available liquidity. Receivables financing can help convert eligible invoices into a more flexible source of working capital without relying solely on traditional cash flow metrics. We help companies evaluate whether their receivables can support a $3M–$75M+ financing requirement and determine how the structure could fit within their broader capital strategy.",
+    "intro": "Ohio middle-market companies can have substantial value tied up in commercial receivables while customer payment cycles limit available liquidity. Receivables financing can help convert eligible invoices into a more flexible source of working capital without relying solely on traditional cash flow metrics. We help companies evaluate whether their receivables can support a $10M–$500M+ financing requirement and determine how the structure could fit within their broader capital strategy.",
     "points": [
       {
         "title": "Unlock Working Capital",
@@ -181,7 +181,7 @@ const data = {
       },
       {
         "title": "Support Larger Financing Requirements",
-        "description": "Structure the financing process around requirements ranging from $3M to $75M+, depending on receivable quality and borrowing capacity."
+        "description": "Structure the financing process around requirements ranging from $10M to $500M+, depending on receivable quality and borrowing capacity."
       },
       {
         "title": "Evaluate Collateral Quality",

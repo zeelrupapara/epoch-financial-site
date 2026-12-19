@@ -123,7 +123,7 @@ const qualifiesCards = [
   { icon: "assessment", title: "Professional Financial Reporting and Controls", description: "Companies with accurate financial reporting, reliable accounting systems, and timely financial visibility. Strong reporting enables efficient underwriting, collateral monitoring, and ongoing facility management." },
   { icon: "attach_money", title: "Middle Market Capital Requirements", description: "Businesses requiring structured liquidity solutions, typically $10 million or more, to support operations, acquisitions, or growth initiatives. Asset-based lending aligns with larger capital needs and operational scale." },
   { icon: "precision_manufacturing", title: "Asset-Intensive Business Model", description: "Companies operating in sectors such as manufacturing, distribution, logistics, staffing, and industrial services. Asset-intensive operations provide the collateral foundation necessary for structured credit facilities." },
-  { icon: "domain", title: "Private Equity\u2013Backed or Privately Held Companies", description: "Suitable for sponsor-backed and independently owned middle market companies. These facilities support acquisitions, recapitalizations, refinancing, and long-term operational expansion." },
+  { icon: "domain", title: "Private Equity\u2013Backed or Privately Held Companies", description: "Suitable for sponsor-backed and independently owned companies. These facilities support acquisitions, recapitalizations, refinancing, and long-term operational expansion." },
 ];
 
 const industries = [
@@ -185,9 +185,10 @@ export default function ABLPage() {
                 Asset-Based Lending Services
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Leverage eligible receivables, inventory, and equipment to establish committed borrowing capacity,
-                enhance liquidity coverage, support acquisitions, and strengthen overall balance sheet efficiency and
-                flexibility.
+                EPOCH Financial specializes in structuring asset-based credit facilities anchored by accounts receivable and supported by other eligible corporate assets.
+              </p>
+              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
+                Our institutional funding relationships provide access to flexible financing structures supporting corporate growth, acquisitions, refinancing, liquidity requirements and complex capital needs.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-4">
                 <Link
@@ -311,7 +312,7 @@ export default function ABLPage() {
           <FadeUp className="mb-12">
             <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Key Benefits</p>
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-              Strategic Advantages for<br />Middle Market Companies
+              Strategic Advantages for<br />Middle Market and Large Corporations
             </h2>
             <p className="text-body-gray md:text-[15px] text-sm max-w-2xl leading-relaxed">
               ABL facilities provide flexible, asset-driven capital that grows alongside your business.
@@ -354,12 +355,12 @@ export default function ABLPage() {
                   Who Qualifies for Asset-Based Working Capital Financing
                 </h2>
                 <p className="text-white/60 md:text-base text-sm leading-relaxed">
-                  Designed for established middle market companies with significant asset bases, strong financial controls, and ongoing liquidity requirements.
+                  Designed for established companies with significant asset bases, strong financial controls, and ongoing liquidity requirements.
                 </p>
               </div>
               <div className="mt-10 pt-8 border-t border-white/10">
-                <p className="text-white/40 text-xs uppercase tracking-widest mb-2">Facility Range</p>
-                <p className="text-white text-2xl font-extrabold">Up To $100M+</p>
+                <p className="text-white/40 text-xs uppercase tracking-widest mb-2">Financing Capabilities</p>
+                <p className="text-white text-2xl font-extrabold">$10M–$500M+</p>
                 <p className="text-white/50 text-sm mt-1">Asset Based Structures</p>
               </div>
             </FadeUp>

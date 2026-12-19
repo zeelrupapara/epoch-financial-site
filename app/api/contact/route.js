@@ -5,7 +5,10 @@ import { rateLimited, looksAutomated, contentLooksSpammy } from "@/lib/spamGuard
 
 export const runtime = "nodejs";
 
-const CONTACT_TO = process.env.CONTACT_TO_EMAIL || "tatenhan@epochfinancial.com";
+const CONTACT_TO = (process.env.CONTACT_TO_EMAIL || "tatenhan@epochfinancial.com")
+  .split(",")
+  .map((s) => s.trim())
+  .filter(Boolean);
 const CONTACT_FROM =
   process.env.CONTACT_FROM_EMAIL || "EPOCH Financial <noreply@epochfinancial.com>";
 
@@ -131,7 +134,7 @@ export async function POST(request) {
   try {
     const notify = await resend.emails.send({
       from: CONTACT_FROM,
-      to: [CONTACT_TO],
+      to: CONTACT_TO,
       subject: finalSubject,
       html: notificationHtml({ subject: finalSubject, payload }),
       replyTo: replyTo || payload.email,

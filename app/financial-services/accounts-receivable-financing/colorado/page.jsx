@@ -10,7 +10,7 @@ const data = {
   "state": "Colorado",
   "hero": {
     "title": "Accounts Receivable Financing in Colorado for Middle-Market Companies",
-    "intro": "We advise Colorado middle-market companies on accounts receivable financing opportunities ranging from $3 million to $75 million+. We assess receivables quality, customer payment patterns, borrowing capacity, and existing debt to help align financing structures with working capital requirements, liquidity needs, and broader corporate objectives.",
+    "intro": "We advise Colorado middle-market companies on accounts receivable financing opportunities ranging from $10 million to $500 million+. We assess receivables quality, customer payment patterns, borrowing capacity, and existing debt to help align financing structures with working capital requirements, liquidity needs, and broader corporate objectives.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Typical Range or Requirement",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM–$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",

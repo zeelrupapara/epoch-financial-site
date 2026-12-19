@@ -134,20 +134,20 @@ const sectorsSupported = [
 
 const financingStats = [
   {
-    label: "Loan Size",
-    value: "Up To $100M+",
+    label: "Financing Capabilities",
+    value: "$10M–$500M+",
     icon: "payments",
     desc: "",
   },
   {
-    label: "Annual Revenue",
-    value: "$15M+",
+    label: "Geographic Coverage",
+    value: "Nationwide",
     icon: "trending_up",
     desc: "",
   },
   {
-    label: "Focus",
-    value: "Middle Market",
+    label: "Established",
+    value: "1999",
     icon: "track_changes",
     desc: "",
   },

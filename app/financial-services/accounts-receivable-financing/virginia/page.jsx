@@ -10,7 +10,7 @@ const data = {
   "state": "Virginia",
   "hero": {
     "title": "Accounts Receivable Financing in Virginia for Middle-Market Companies",
-    "intro": "EPOCH Financial advises Virginia middle-market companies seeking $3M–$75M+ in accounts receivable financing, assessing receivables quality, collateral eligibility, and borrowing capacity. We structure competitive financing processes around working capital demands, liquidity requirements, existing debt obligations, and refinancing objectives.",
+    "intro": "EPOCH Financial advises Virginia middle-market companies seeking $10M–$500M+ in accounts receivable financing, assessing receivables quality, collateral eligibility, and borrowing capacity. We structure competitive financing processes around working capital demands, liquidity requirements, existing debt obligations, and refinancing objectives.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Typical Criteria",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM–$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",

@@ -35,12 +35,8 @@ const solutions = [
 
 const guidelines = [
   {
-    "label": "Annual Business Revenue",
-    "value": "$15 million to $1 billion+"
-  },
-  {
     "label": "Financing Requirement",
-    "value": "$3 million to $75 million+"
+    "value": "$10 million to $500 million+"
   },
   {
     "label": "Advance Rate",

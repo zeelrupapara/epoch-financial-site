@@ -37,15 +37,11 @@ export default function OurApproachPage() {
                 Our Approach to Structured Credit
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
-                 EPOCH Financial works with middle market companies to structure
-                and execute credit solutions within complex, capital-intensive
-                environments. Each engagement is centered on aligning capital
-                structure, cash flow dynamics, and strategic objectives. The firm
-                evaluates collateral, develops lender-ready financing structures,
-                and manages a disciplined process across private credit and
-                asset-based lenders to deliver solutions that support operational
-                execution and maintain flexibility across evolving business
-                conditions.
+                EPOCH Financial works with corporations, private equity firms and
+                their portfolio companies to structure and execute credit solutions
+                within complex, capital-intensive environments. Each engagement is
+                centered on aligning capital structure, cash flow dynamics, and
+                strategic objectives.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-2">
                 <Link
@@ -70,7 +66,7 @@ export default function OurApproachPage() {
 
       {/* PARTNER CTA */}
       <CTABanner
-        title="Partner with a Capital Advisor Focused on the Middle Market."
+        title="Discuss a Financing Opportunity"
         description="EPOCH Financial works alongside management teams and financial stakeholders to structure and execute credit solutions aligned with complex business needs."
         buttonText="Explore Structured Credit Solutions"
         bgImage="/assets/images/cta-bg-new.jpg"

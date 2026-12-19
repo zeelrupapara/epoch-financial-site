@@ -45,17 +45,14 @@ const capitalStructures = [
 ];
 
 const useCases = [
-  "Business acquisitions",
-  "Management buyouts",
-  "Partner or shareholder buyouts",
-  "Refinancing existing debt",
+  "Corporate acquisitions",
+  "Platform and add-on acquisitions",
+  "Debt refinancing",
   "Recapitalizations",
-  "Growth initiatives",
-  "Turnaround or transition situations",
-  "Bank replacement financing",
-  "Covenant pressure or maturity deadlines",
-  "Complex collateral or non-traditional structures",
-  "Sponsor-backed or independent company transactions",
+  "Corporate expansion",
+  "Strategic working capital",
+  "Transitional financing",
+  "Special situations",
 ];
 
 const approachItems = [
@@ -90,7 +87,7 @@ export default function StrategicCapitalSolutionsPage() {
                 Strategic Capital Solutions for Acquisitions, Recapitalizations &amp; Special Situations
               </h1>
               <p className="text-white/80 md:text-base text-sm leading-relaxed">
-                EPOCH Financial structures and facilitates strategic capital solutions for middle market companies facing acquisition, recapitalization, refinancing, ownership transition, or special situation financing needs. Transactions typically start at $20 million and may exceed $200 million.
+                EPOCH Financial advises corporations, private equity firms and their portfolio companies on accessing institutional capital for complex and strategic financing requirements.
               </p>
               <Link
                 href="/contact"
@@ -111,14 +108,14 @@ export default function StrategicCapitalSolutionsPage() {
               <FadeUp delay={80}>
                 <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Overview</p>
                 <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight">
-                  Strategic Capital Solutions for Middle Market Companies
+                  Strategic Capital Solutions
                 </h2>
               </FadeUp>
             </div>
             <div className="lg:col-span-7 flex flex-col gap-5">
               <FadeUp delay={120}>
                 <p className="text-body-gray text-sm md:text-base leading-relaxed">
-                  Middle market companies often require financing for transactions that extend beyond traditional working capital needs. Acquisitions, recapitalizations, ownership transitions, strategic refinancing, and other complex situations demand capital structures tailored to the company&apos;s financial profile, transaction objectives, and long-term growth plans. EPOCH Financial structures financing solutions for transactions generally ranging from $20 million to $200 million+.
+                  Acquisitions, recapitalizations, ownership transitions, strategic refinancing, and other complex situations demand capital structures tailored to the company&apos;s financial profile, transaction objectives, and long-term growth plans.
                 </p>
               </FadeUp>
               <FadeUp delay={160}>
@@ -145,7 +142,7 @@ export default function StrategicCapitalSolutionsPage() {
               Financing Solutions for Complex Transactions
             </h2>
             <p className="text-body-gray text-sm md:text-base leading-relaxed max-w-3xl mb-12">
-              Middle market companies often need capital for events that do not fit neatly into traditional bank lending. EPOCH helps companies and sponsors evaluate financing alternatives for transactions involving growth, transition, restructuring, or ownership change.
+              EPOCH helps companies and sponsors evaluate financing alternatives for transactions involving growth, transition, restructuring, or ownership change.
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -195,13 +192,10 @@ export default function StrategicCapitalSolutionsPage() {
       <section className="bg-bg-alt 2xl:py-20 xl:py-16 md:py-14 py-12 2xl:px-6 lg:px-16 md:px-12 px-4">
         <div className="mx-auto max-w-[1600px]">
           <FadeUp delay={80}>
-            <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Use Cases</p>
-            <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-              When Strategic Capital May Be Appropriate
+            <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Financing Capabilities</p>
+            <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight mb-12">
+              Our Financing Capabilities Support
             </h2>
-            <p className="text-body-gray text-sm md:text-base leading-relaxed max-w-3xl mb-12">
-              Strategic capital solutions may be suitable for companies seeking financing for any of the following situations.
-            </p>
           </FadeUp>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {useCases.map((item, i) => (
@@ -227,7 +221,7 @@ export default function StrategicCapitalSolutionsPage() {
                   Lender-Ready, Credit-Focused Execution
                 </h2>
                 <p className="text-body-gray text-sm md:text-base leading-relaxed">
-                  EPOCH begins with a detailed review of the company&apos;s financial statements, accounts receivable, collateral base, debt structure, operating performance, and transaction objective. The goal is to present the opportunity clearly, professionally, and credibly to lenders capable of understanding middle market complexity.
+                  EPOCH begins with a detailed review of the company&apos;s financial statements, accounts receivable, collateral base, debt structure, operating performance, and transaction objective. The goal is to present the opportunity clearly, professionally, and credibly to lenders capable of understanding transaction complexity.
                 </p>
               </FadeUp>
             </div>
@@ -255,14 +249,14 @@ export default function StrategicCapitalSolutionsPage() {
         <div className="mx-auto max-w-[1600px]">
           <div className="max-w-4xl">
             <FadeUp delay={80}>
-              <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Focus</p>
+              <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Capabilities</p>
               <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight mb-6">
-                Built for Middle Market Execution
+                Built for Complex Transaction Execution
               </h2>
             </FadeUp>
             <FadeUp delay={120}>
               <p className="text-body-gray text-sm md:text-base leading-relaxed mb-4">
-                EPOCH focuses on established middle market companies and transaction opportunities generally ranging from <strong className="text-secondary">$20 million to $200 million+</strong>, with an emphasis on structured credit, private credit, and lender-ready execution. Our focus is on businesses with meaningful revenue, commercial receivables, operating history, and a defined capital need.
+                EPOCH serves middle-market and large corporations, private equity firms and their portfolio companies, with financing capabilities of <strong className="text-secondary">$10 million to $500 million+</strong> and an emphasis on structured credit, private credit, and lender-ready execution.
               </p>
             </FadeUp>
             <FadeUp delay={160}>

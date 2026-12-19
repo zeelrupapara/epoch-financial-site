@@ -10,7 +10,7 @@ const data = {
   "state": "Vermont",
   "hero": {
     "title": "Accounts Receivable Financing in Vermont",
-    "intro": "Vermont middle-market companies managing growing receivables, extended payment cycles, or restricted credit availability may need a more flexible approach to working capital. We evaluate accounts receivable financing opportunities ranging from $3MM to $75MM+, assessing receivables quality, customer payment patterns, and borrowing capacity.",
+    "intro": "Vermont middle-market companies managing growing receivables, extended payment cycles, or restricted credit availability may need a more flexible approach to working capital. We evaluate accounts receivable financing opportunities ranging from $10MM to $500MM+, assessing receivables quality, customer payment patterns, and borrowing capacity.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Details",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Financing Facility",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Eligible Collateral",
@@ -211,7 +207,7 @@ const data = {
     "items": [
       {
         "question": "Which Vermont businesses may qualify for accounts receivable financing?",
-        "answer": "Middle-market companies with annual revenue of $15MM+ and eligible commercial B2B receivables may be considered. Manufacturing, food processing, wholesale distribution, transportation, and business services are among the sectors where receivables-backed structures may be evaluated."
+        "answer": "Companies with eligible commercial B2B receivables may be considered. Manufacturing, food processing, wholesale distribution, transportation, and business services are among the sectors where receivables-backed structures may be evaluated."
       },
       {
         "question": "How much financing can a Vermont company obtain against its receivables?",

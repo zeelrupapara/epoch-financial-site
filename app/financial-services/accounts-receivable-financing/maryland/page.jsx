@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Details",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM–$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Advance Rate",

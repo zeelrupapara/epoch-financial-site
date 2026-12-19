@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "General Criteria",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "$15MM+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3MM-$75MM+"
+        "value": "$10MM–$500MM+"
       },
       {
         "label": "Primary Collateral",
@@ -157,7 +153,7 @@ const data = {
     "items": [
       {
         "question": "What is the typical facility size for accounts receivable financing in New Hampshire?",
-        "answer": "Middle-market accounts receivable financing facilities generally range from $3MM to $75MM+, depending on eligible receivables, annual revenue, customer concentration, and overall collateral availability."
+        "answer": "Middle-market accounts receivable financing facilities generally range from $10MM to $500MM+, depending on eligible receivables, annual revenue, customer concentration, and overall collateral availability."
       },
       {
         "question": "How much can a New Hampshire company borrow against its accounts receivable?",

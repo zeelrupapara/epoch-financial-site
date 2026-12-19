@@ -162,9 +162,9 @@ const alternativeAssets = [
 ];
 
 const financingRange = [
-  { label: "Loan Size", value: "Up To $100M+", icon: "payments" },
-  { label: "Annual Revenue", value: "$15M+", icon: "trending_up" },
-  { label: "Focus", value: "Middle Market", icon: "track_changes" },
+  { label: "Financing Capabilities", value: "$10M–$500M+", icon: "payments" },
+  { label: "Geographic Coverage", value: "Nationwide", icon: "trending_up" },
+  { label: "Established", value: "1999", icon: "track_changes" },
 ];
 
 const strategicAdvantages = [

@@ -357,8 +357,8 @@ export default function MediaTelecomPageClient() {
                 </h2>
               </FadeUp>
               <div className="shrink-0 bg-primary/5 border border-primary/20 rounded-2xl px-6 py-5 flex flex-col gap-1">
-                <span className="text-[28px] font-extrabold text-primary leading-none">Up To $100M+</span>
-                <span className="text-[11px] text-body-gray font-medium uppercase tracking-wider">Loan Size</span>
+                <span className="text-[28px] font-extrabold text-primary leading-none">$10M–$500M+</span>
+                <span className="text-[11px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
             </div>
 
@@ -658,20 +658,20 @@ export default function MediaTelecomPageClient() {
             {[
               {
                 icon: "payments",
-                label: "Loan Size",
-                value: "Up To $100M+",
+                label: "Financing Capabilities",
+                value: "$10M–$500M+",
                 sub: "Scalable capital for middle market operators",
               },
               {
                 icon: "bar_chart",
-                label: "Annual Revenue",
-                value: "$15M+",
-                sub: "Revenue range for qualified companies",
+                label: "Geographic Coverage",
+                value: "Nationwide",
+                sub: "Nationwide institutional capital access",
               },
               {
                 icon: "track_changes",
-                label: "Focus",
-                value: "Middle Market",
+                label: "Established",
+                value: "1999",
                 sub: "",
               },
             ].map((param, i) => (

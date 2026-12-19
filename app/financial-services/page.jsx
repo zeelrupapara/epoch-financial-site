@@ -24,14 +24,21 @@ const services = [
     title: "Strategic Capital Solutions",
     href: "/financial-services/strategic-capital-solutions",
     description:
-      "Acquisition financing, recapitalizations, partner buyouts, and special situation credit for middle market transactions starting at $20MM to $200MM+.",
+      "Acquisition financing, recapitalizations, partner buyouts, and special situation credit for corporations, private equity firms and their portfolio companies.",
   },
   {
     icon: "trending_up",
-    title: "Transitional Bridge Credit Solutions",
+    title: "Commercial Bridge Financing",
     href: "/financial-services/bridge-financing",
     description:
       "Structured short-term capital solutions aligned with refinancing visibility, operational transitions, and defined repayment pathways.",
+  },
+  {
+    icon: "domain",
+    title: "Private Equity",
+    href: "/financial-services/private-equity",
+    description:
+      "Institutional credit solutions for private equity sponsors, operating partners and portfolio company executives supporting acquisitions, refinancing, recapitalizations and strategic growth initiatives.",
   },
 ];
 
@@ -40,13 +47,13 @@ const pillars = [
     icon: "verified",
     title: "Structured Credit Focus",
     description:
-      "EPOCH Financial focuses on disciplined working capital advisory solutions structured around receivable quality, collateral transparency, and senior secured credit frameworks for middle market companies.",
+      "EPOCH Financial focuses on disciplined working capital advisory solutions structured around receivable quality, collateral transparency, and senior secured credit frameworks.",
   },
   {
     icon: "history",
-    title: "Middle Market Experience",
+    title: "Established in 1999",
     description:
-      "Since 1999, EPOCH Financial has supported middle market businesses, management teams, and private equity sponsors requiring tailored financing strategies aligned with operational objectives.",
+      "Since 1999, EPOCH Financial has supported middle-market and large corporations, management teams, and private equity sponsors requiring tailored financing strategies aligned with operational objectives.",
   },
   {
     icon: "fact_check",
@@ -105,14 +112,14 @@ export default function FinancialServicesPage() {
               <FadeUp delay={80}>
                 <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">About EPOCH Financial</p>
                 <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight">
-                  Structured Credit Advisory for Middle Market Companies
+                  Structured Credit Advisory for Middle Market and Large Corporations
                 </h2>
               </FadeUp>
             </div>
             <div className="lg:col-span-7 flex flex-col gap-5">
               <FadeUp delay={120}>
                 <p className="text-body-gray text-sm md:text-base leading-relaxed">
-                  EPOCH Financial is a commercial finance advisory platform focused on structured credit solutions for middle-market companies. Our platform is built around disciplined working capital strategies where accounts receivable serve as a transparent and analyzable foundation for senior secured credit structures.
+                  Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide. Our platform is built around disciplined working capital strategies where accounts receivable serve as a transparent and analyzable foundation for senior secured credit structures.
                 </p>
               </FadeUp>
               <FadeUp delay={160}>

@@ -19,12 +19,8 @@ const data = {
     "columnLabel": "Typical Criteria",
     "rows": [
       {
-        "label": "Annual Revenue",
-        "value": "Typically $15 million+"
-      },
-      {
         "label": "Facility Size",
-        "value": "$3 million to $75 million+"
+        "value": "$10 million to $500 million+"
       },
       {
         "label": "Eligible Receivables",

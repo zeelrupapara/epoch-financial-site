@@ -11,7 +11,7 @@ const data = {
   hero: {
     title: "Accounts Receivable Financing Services in Texas",
     intro:
-      "EPOCH Financial works with Texas middle-market companies evaluating $3MM to $75MM+ in receivables-backed financing. We assess A/R quality, borrowing capacity, existing obligations, liquidity needs, and capital structure to develop an appropriate financing approach.",
+      "EPOCH Financial works with Texas middle-market companies evaluating $10MM to $500MM+ in receivables-backed financing. We assess A/R quality, borrowing capacity, existing obligations, liquidity needs, and capital structure to develop an appropriate financing approach.",
     cta: "Request a Financing Review",
   },
   profile: {
@@ -20,8 +20,7 @@ const data = {
       "A Texas company's receivables financing profile depends on the quality of its A/R, customer concentration, borrowing needs, existing debt, and overall liquidity position.",
     columnLabel: "Typical Considerations",
     rows: [
-      { label: "Annual Revenue", value: "$15MM+" },
-      { label: "Facility Size", value: "$3MM–$75MM+" },
+      { label: "Facility Size", value: "$10MM–$500MM+" },
       { label: "Eligible Receivables", value: "Commercial B2B receivables" },
       { label: "Advance Rate", value: "Up to 90%" },
       { label: "Funding Timeline", value: "Based on diligence and transaction structure" },
@@ -192,7 +191,7 @@ const data = {
       {
         question: "Which Texas companies typically consider accounts receivable financing?",
         answer:
-          "We advise established Texas middle-market companies with $15 million to $1 billion+ in annual revenue that are evaluating $3 million to $75 million+ in receivables-backed financing. We help companies evaluate financing structures aligned with their liquidity requirements, capital position, and growth objectives.",
+          "We advise established Texas companies evaluating $10 million to $500 million+ in receivables-backed financing. We help companies evaluate financing structures aligned with their liquidity requirements, capital position, and growth objectives.",
       },
       {
         question: "What factors influence advance rates?",

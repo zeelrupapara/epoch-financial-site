@@ -7,7 +7,8 @@ const businessLoans = [
   { label: "Accounts Receivable Financing", href: "/financial-services/accounts-receivable-financing" },
   { label: "Asset Based Lending", href: "/financial-services/asset-based-lending" },
   { label: "Strategic Capital Solutions", href: "/financial-services/strategic-capital-solutions" },
-  { label: "Bridge Loans", href: "/financial-services/bridge-financing" },
+  { label: "Commercial Bridge Financing", href: "/financial-services/bridge-financing" },
+  { label: "Private Equity", href: "/financial-services/private-equity" },
 ];
 
 const industriesCol1 = [
@@ -62,14 +63,14 @@ export default function Footer() {
               />
             </ScrollLink>
             <p className="text-slate-500 text-[13px] leading-relaxed">
-              Specialty finance firm dedicated to receivable-anchored credit strategies.
+              Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.
             </p>
           </div>
 
-          {/* Col 2: Business Loans */}
+          {/* Col 2: Credit Solutions */}
           <div>
             <h4 className="font-semibold md:text-lg text-base mb-4 text-slate-400 uppercase tracking-widest">
-              Business Loans
+              Credit Solutions
             </h4>
             <ul className="flex flex-col gap-2.5">
               {businessLoans.map((item) => (

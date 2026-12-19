@@ -2,7 +2,7 @@ import Link from "next/link";
 import FadeUp from "@/components/FadeUp";
 import FAQSection from "@/components/FAQSection";
 import JsonLd from "@/components/JsonLd";
-import ServiceAreaLeadForm from "@/components/ServiceAreaLeadForm";
+import FinancingInquiryForm from "@/components/FinancingInquiryForm";
 
 const HERO_BG =
   'linear-gradient(rgb(11 35 65 / 72%), rgb(11 35 65 / 88%)), url("/assets/images/businesscreditsolution.jfif")';
@@ -85,7 +85,7 @@ export default function StateARFinancingPage({ data }) {
                 <div className="rounded-2xl bg-white shadow-2xl p-6 md:p-7">
                   <h2 className="text-secondary text-lg font-bold mb-1">Request {state} Financing</h2>
                   <p className="text-body-gray text-[13px] mb-4">Tell us about your capital need — our team responds promptly.</p>
-                  <ServiceAreaLeadForm state={state} />
+                  <FinancingInquiryForm compact subject={`New ${state} financing inquiry — EPOCH Financial`} defaultType="Accounts Receivable Financing" extra={{ serviceArea: state }} />
                 </div>
               </div>
             </div>

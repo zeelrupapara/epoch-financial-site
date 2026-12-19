@@ -14,8 +14,6 @@ const engagements = [
   { amount: "$15M", industry: "Food & Beverage / Agriculture Processing", type: "Line of Credit" },
   { amount: "$15M", industry: "Medical Devices and Healthcare Technology", type: "Equipment" },
   { amount: "$10M", industry: "Aerospace, Satellite Communications, and Telecommunications Technology", type: "ABL" },
-  { amount: "$9M", industry: "Staffing and Recruiting", type: "Bridge Financing" },
-  { amount: "$7M", industry: "Transportation and Logistics", type: "Line of Credit" },
 ];
 
 // Duplicate the list so the marquee can loop seamlessly without a visible jump.
@@ -57,10 +55,10 @@ export default function RecentEngagements() {
         <FadeUp delay={80}>
           <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3 text-center">Representative Transactions</p>
           <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold text-center mb-4 leading-tight">
-            Recent Middle Market Financing Engagements
+            Recent Financing Engagements
           </h2>
           <p className="text-body-gray text-sm md:text-base leading-relaxed max-w-3xl mx-auto text-center mb-12">
-            Representative middle market financing engagements facilitated by EPOCH Financial across asset-based lending, lines of credit, equipment financing, and bridge capital.
+            Representative financing engagements facilitated by EPOCH Financial across asset-based lending, lines of credit, equipment financing, and bridge capital.
           </p>
         </FadeUp>
       </div>

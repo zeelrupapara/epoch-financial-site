@@ -178,9 +178,9 @@ const operatingSegments = [
 ];
 
 const financingParams = [
-  { icon: "payments", label: "Loan Size", value: "Up To $100M+" },
-  { icon: "trending_up", label: "Annual Revenue", value: "$15M+" },
-  { icon: "track_changes", label: "Focus", value: "Middle Market" },
+  { icon: "payments", label: "Financing Capabilities", value: "$10M–$500M+" },
+  { icon: "trending_up", label: "Geographic Coverage", value: "Nationwide" },
+  { icon: "track_changes", label: "Established", value: "1999" },
 ];
 
 const strategicBenefits = [
