@@ -2,19 +2,8 @@
 
 import Link from "next/link";
 import FadeUp from "./FadeUp";
+import { engagements } from "@/lib/engagements";
 
-const engagements = [
-  { amount: "$175M", industry: "Heavy Equipment Rental and Construction Services", type: "ABL" },
-  { amount: "$55M", industry: "Consumer Retail / E-commerce", type: "ABL" },
-  { amount: "$50M", industry: "Foodservice Distribution and Wholesale Supply", type: "ABL" },
-  { amount: "$25M", industry: "Clean Energy and Sustainable Aviation Fuel", type: "ABL" },
-  { amount: "$22M", industry: "Construction and Heavy Industrial Services", type: "ABL" },
-  { amount: "$20M", industry: "Environmental Services / CleanTech / Sustainability Consulting", type: "ABL" },
-  { amount: "$17M", industry: "Transportation and Logistics", type: "Line of Credit" },
-  { amount: "$15M", industry: "Food & Beverage / Agriculture Processing", type: "Line of Credit" },
-  { amount: "$15M", industry: "Medical Devices and Healthcare Technology", type: "Equipment" },
-  { amount: "$10M", industry: "Aerospace, Satellite Communications, and Telecommunications Technology", type: "ABL" },
-];
 
 // Duplicate the list so the marquee can loop seamlessly without a visible jump.
 const looped = [...engagements, ...engagements];
@@ -74,6 +63,13 @@ export default function RecentEngagements() {
             <Card key={i} deal={deal} />
           ))}
         </div>
+      </div>
+
+      <div className="text-center mt-8">
+        <Link href="/transactions" className="inline-flex items-center gap-2 text-primary font-semibold text-[15px] hover:gap-3 transition-all">
+          View all transactions
+          <span className="material-symbols-outlined" style={{ fontSize: 18 }}>arrow_forward</span>
+        </Link>
       </div>
 
       <style>{`

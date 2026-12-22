@@ -256,7 +256,7 @@ export default function StrategicCapitalSolutionsPage() {
             </FadeUp>
             <FadeUp delay={120}>
               <p className="text-body-gray text-sm md:text-base leading-relaxed mb-4">
-                EPOCH serves middle-market and large corporations, private equity firms and their portfolio companies, with financing capabilities of <strong className="text-secondary">$10 million to $500 million+</strong> and an emphasis on structured credit, private credit, and lender-ready execution.
+                EPOCH serves middle-market and large corporations, private equity firms and their portfolio companies, with financing capabilities of <strong className="text-secondary">$10 million to $1 billion</strong> and an emphasis on structured credit, private credit, and lender-ready execution.
               </p>
             </FadeUp>
             <FadeUp delay={160}>

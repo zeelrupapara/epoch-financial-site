@@ -27,7 +27,7 @@ export default function AboutPage() {
                 About EPOCH Financial
               </h1>
               <p className="text-white/70 md:text-lg text-base max-w-2xl leading-relaxed">
-                An independent commercial finance advisory firm specializing in structured credit and strategic capital solutions.
+                An independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.
               </p>
             </div>
           </div>
@@ -55,7 +55,7 @@ export default function AboutPage() {
                     <p className="text-white/50 text-[12px] leading-snug mt-1">Established</p>
                   </div>
                   <div>
-                    <p className="text-white 2xl:text-[30px] text-[24px] font-extrabold leading-none mb-1">$10M–$500M+</p>
+                    <p className="text-white 2xl:text-[30px] text-[24px] font-extrabold leading-none mb-1">$10M–$1B</p>
                     <p className="text-white/50 text-[12px] leading-snug mt-1">Financing Capabilities</p>
                   </div>
                   <div>
@@ -75,15 +75,16 @@ export default function AboutPage() {
               <div>
                 <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-4">Our Firm</p>
                 <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-2">
-                  Structured Credit &amp; Strategic Capital Solutions
+                  Custom-Structured, Collateral-Backed Lending Advisory
                 </h2>
                 <div className="w-10 h-[3px] rounded-full" style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }} />
               </div>
               <div className="divide-y divide-border-light">
                 <p className="text-body-gray md:text-base text-sm leading-relaxed pb-5">
                   Established in 1999, EPOCH Financial is an independent commercial
-                  finance advisory firm specializing in structured credit and
-                  strategic capital solutions.
+                  finance advisory firm. We arrange custom-structured,
+                  collateral-backed credit facilities for corporations, private
+                  equity firms, and their portfolio companies nationwide.
                 </p>
                 <p className="text-body-gray md:text-base text-sm leading-relaxed py-5">
                   We serve middle-market and large corporations, including

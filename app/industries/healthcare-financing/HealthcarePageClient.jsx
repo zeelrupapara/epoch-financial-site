@@ -178,7 +178,7 @@ const operatingSegments = [
 ];
 
 const financingParams = [
-  { icon: "payments", label: "Financing Capabilities", value: "$10M–$500M+" },
+  { icon: "payments", label: "Financing Capabilities", value: "$10M–$1B" },
   { icon: "trending_up", label: "Geographic Coverage", value: "Nationwide" },
   { icon: "track_changes", label: "Established", value: "1999" },
 ];

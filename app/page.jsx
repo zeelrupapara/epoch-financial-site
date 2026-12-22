@@ -133,16 +133,16 @@ export default function HomePage() {
                 COMMERCIAL FINANCE ADVISORY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Structured Credit &amp; Strategic Capital Solutions
+                Custom-Structured, Collateral-Backed Lending Advisory
               </h1>
               <p className="text-white xl:text-[26px] lg:text-[22px] text-[18px] font-semibold leading-tight">
-                $10 Million to $500 Million+
+                $10 Million to $1 billion
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.
+                Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                We facilitate access to institutional capital for working capital, acquisitions, refinancing, corporate expansion and complex financing requirements.
+                We facilitate access to institutional capital, including receivables-based and asset-based facilities, for working capital, acquisitions, refinancing, corporate expansion, and complex financing requirements.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-2">
                 <Link

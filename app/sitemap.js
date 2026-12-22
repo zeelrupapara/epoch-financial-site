@@ -8,6 +8,7 @@ const STATIC_ROUTES = [
   { path: "/", priority: 1.0, changeFrequency: "weekly" },
   { path: "/about", priority: 0.8, changeFrequency: "monthly" },
   { path: "/about/our-approach", priority: 0.7, changeFrequency: "monthly" },
+  { path: "/transactions", priority: 0.8, changeFrequency: "monthly" },
   { path: "/financial-services", priority: 0.8, changeFrequency: "monthly" },
   { path: "/financial-services/accounts-receivable-financing", priority: 0.9, changeFrequency: "monthly" },
   { path: "/financial-services/asset-based-lending", priority: 0.9, changeFrequency: "monthly" },

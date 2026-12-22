@@ -166,7 +166,7 @@ const financingParams = [
   {
     icon: "payments",
     label: "Financing Capabilities",
-    value: "$10M–$500M+",
+    value: "$10M–$1B",
   },
   {
     icon: "trending_up",

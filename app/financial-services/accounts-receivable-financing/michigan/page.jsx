@@ -11,7 +11,7 @@ const data = {
   hero: {
     title: "Accounts Receivable Financing Services in Michigan",
     intro:
-      "Michigan's industrial and commercial companies often carry substantial receivables tied to ongoing customer relationships. EPOCH Financial helps middle-market businesses evaluate $10M–$500M+ AR financing around liquidity needs, collateral quality, and capital requirements.",
+      "Michigan's industrial and commercial companies often carry substantial receivables tied to ongoing customer relationships. EPOCH Financial helps middle-market businesses evaluate $10M–$1B AR financing around liquidity needs, collateral quality, and capital requirements.",
     cta: "Discuss Your Financing Requirements",
   },
   profile: {

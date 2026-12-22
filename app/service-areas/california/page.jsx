@@ -36,7 +36,7 @@ const solutions = [
 const guidelines = [
   {
     "label": "Financing Requirement",
-    "value": "$10 million to $500 million+"
+    "value": "$10 million to $1 billion"
   },
   {
     "label": "Advance Rate",

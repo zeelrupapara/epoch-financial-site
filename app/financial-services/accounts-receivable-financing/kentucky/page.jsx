@@ -10,7 +10,7 @@ const data = {
   "state": "Kentucky",
   "hero": {
     "title": "Accounts Receivable Financing in Kentucky",
-    "intro": "Kentucky companies can work with EPOCH Financial to assess receivables-backed financing requirements, evaluate existing debt and collateral, and structure $10MM–$500MM+ financing opportunities through a coordinated lender engagement process.",
+    "intro": "Kentucky companies can work with EPOCH Financial to assess receivables-backed financing requirements, evaluate existing debt and collateral, and structure $10MM–$1B financing opportunities through a coordinated lender engagement process.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",
@@ -219,7 +219,7 @@ const data = {
   },
   "cta": {
     "title": "Explore Receivables-Backed Financing Options in Kentucky",
-    "body": "Contact our team to discuss Kentucky accounts receivable financing, assess borrowing capacity, and evaluate potential $10MM–$500MM+ financing structures.",
+    "body": "Contact our team to discuss Kentucky accounts receivable financing, assess borrowing capacity, and evaluate potential $10MM–$1B financing structures.",
     "button": "Contact Our Team"
   },
   "faqs": {

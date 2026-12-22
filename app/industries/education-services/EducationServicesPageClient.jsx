@@ -387,7 +387,7 @@ export default function EducationServicesPageClient() {
           </div>
           <FadeUp className="mt-8">
             <div className="inline-flex items-center gap-4 bg-primary/5 border border-primary/15 rounded-2xl px-7 py-5">
-              <span className="text-[32px] font-extrabold text-primary leading-none">$10M–$500M+</span>
+              <span className="text-[32px] font-extrabold text-primary leading-none">$10M–$1B</span>
               <span className="text-[13px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
             </div>
           </FadeUp>
@@ -613,7 +613,7 @@ export default function EducationServicesPageClient() {
                     Financing Capabilities
                   </p>
                   <p className="text-white 2xl:text-[32px] lg:text-[26px] text-[24px] font-extrabold leading-none">
-                    $10M–$500M+
+                    $10M–$1B
                   </p>
                 </div>
               </FadeUp>

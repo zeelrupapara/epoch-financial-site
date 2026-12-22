@@ -119,7 +119,7 @@ export default function FinancialServicesPage() {
             <div className="lg:col-span-7 flex flex-col gap-5">
               <FadeUp delay={120}>
                 <p className="text-body-gray text-sm md:text-base leading-relaxed">
-                  Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide. Our platform is built around disciplined working capital strategies where accounts receivable serve as a transparent and analyzable foundation for senior secured credit structures.
+                  Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide. Our platform is built around disciplined working capital strategies where accounts receivable serve as a transparent and analyzable foundation for senior secured credit structures.
                 </p>
               </FadeUp>
               <FadeUp delay={160}>

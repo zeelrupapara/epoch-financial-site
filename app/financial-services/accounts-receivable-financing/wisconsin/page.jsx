@@ -10,7 +10,7 @@ const data = {
   "state": "Wisconsin",
   "hero": {
     "title": "Accounts Receivable Financing in Wisconsin",
-    "intro": "EPOCH Financial advises Wisconsin middle-market companies on accounts receivable financing, assessing collateral eligibility, borrowing capacity, and capital structure while coordinating competitive lender processes for $10MM–$500MM+ revolving credit facilities.",
+    "intro": "EPOCH Financial advises Wisconsin middle-market companies on accounts receivable financing, assessing collateral eligibility, borrowing capacity, and capital structure while coordinating competitive lender processes for $10MM–$1B revolving credit facilities.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",

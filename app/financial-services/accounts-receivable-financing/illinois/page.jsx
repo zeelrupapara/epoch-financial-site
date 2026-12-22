@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",
@@ -226,7 +226,7 @@ const data = {
     "items": [
       {
         "question": "What Size Accounts Receivable Financing Facility Can an Illinois Company Consider?",
-        "answer": "Facility size depends on eligible receivables, customer concentration, advance rates, reserves, and the company's overall financing profile. EPOCH Financial typically evaluates opportunities involving facilities of approximately $10 million to $500 million+ or more, subject to review and financing-source requirements."
+        "answer": "Facility size depends on eligible receivables, customer concentration, advance rates, reserves, and the company's overall financing profile. EPOCH Financial typically evaluates opportunities involving facilities of approximately $10 million to $1 billion or more, subject to review and financing-source requirements."
       },
       {
         "question": "How Is Borrowing Capacity Determined for Accounts Receivable Financing?",

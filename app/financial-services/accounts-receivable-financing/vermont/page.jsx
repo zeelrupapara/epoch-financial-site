@@ -10,7 +10,7 @@ const data = {
   "state": "Vermont",
   "hero": {
     "title": "Accounts Receivable Financing in Vermont",
-    "intro": "Vermont middle-market companies managing growing receivables, extended payment cycles, or restricted credit availability may need a more flexible approach to working capital. We evaluate accounts receivable financing opportunities ranging from $10MM to $500MM+, assessing receivables quality, customer payment patterns, and borrowing capacity.",
+    "intro": "Vermont middle-market companies managing growing receivables, extended payment cycles, or restricted credit availability may need a more flexible approach to working capital. We evaluate accounts receivable financing opportunities ranging from $10MM to $1B, assessing receivables quality, customer payment patterns, and borrowing capacity.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Financing Facility",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",

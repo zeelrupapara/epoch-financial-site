@@ -10,7 +10,7 @@ const data = {
   "state": "Utah",
   "hero": {
     "title": "Accounts Receivable Financing for Utah Businesses",
-    "intro": "Utah companies with substantial business-to-business receivables may have significant working capital tied up in customer payment cycles. We advise middle-market businesses on accounts receivable financing opportunities, evaluating receivables quality, existing debt obligations, and capital requirements. We work with companies seeking approximately $10MM to $500MM+ in receivables financing to assess their borrowing capacity and prepare financing opportunities for a competitive capital process.",
+    "intro": "Utah companies with substantial business-to-business receivables may have significant working capital tied up in customer payment cycles. We advise middle-market businesses on accounts receivable financing opportunities, evaluating receivables quality, existing debt obligations, and capital requirements. We work with companies seeking approximately $10MM to $1B in receivables financing to assess their borrowing capacity and prepare financing opportunities for a competitive capital process.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",

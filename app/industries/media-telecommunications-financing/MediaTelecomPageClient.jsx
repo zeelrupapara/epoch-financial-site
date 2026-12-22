@@ -357,7 +357,7 @@ export default function MediaTelecomPageClient() {
                 </h2>
               </FadeUp>
               <div className="shrink-0 bg-primary/5 border border-primary/20 rounded-2xl px-6 py-5 flex flex-col gap-1">
-                <span className="text-[28px] font-extrabold text-primary leading-none">$10M–$500M+</span>
+                <span className="text-[28px] font-extrabold text-primary leading-none">$10M–$1B</span>
                 <span className="text-[11px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
             </div>
@@ -659,7 +659,7 @@ export default function MediaTelecomPageClient() {
               {
                 icon: "payments",
                 label: "Financing Capabilities",
-                value: "$10M–$500M+",
+                value: "$10M–$1B",
                 sub: "Scalable capital for middle market operators",
               },
               {

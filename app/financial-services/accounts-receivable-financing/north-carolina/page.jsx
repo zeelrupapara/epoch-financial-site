@@ -11,7 +11,7 @@ const data = {
   hero: {
     title: "Accounts Receivable Financing in North Carolina",
     intro:
-      "EPOCH Financial advises North Carolina middle-market companies seeking $10MM to $500MM+ in accounts receivable financing. We evaluate eligible receivables, borrowing capacity, existing debt, liquidity requirements, and overall capital structure.",
+      "EPOCH Financial advises North Carolina middle-market companies seeking $10MM to $1B in accounts receivable financing. We evaluate eligible receivables, borrowing capacity, existing debt, liquidity requirements, and overall capital structure.",
     cta: "Discuss Your Financing Requirements",
   },
   profile: {
@@ -20,7 +20,7 @@ const data = {
       "We evaluate North Carolina receivables financing requirements based on eligible collateral, borrowing capacity, liquidity needs, and facility objectives.",
     columnLabel: "North Carolina Considerations",
     rows: [
-      { label: "Facility Size", value: "$10MM to $500MM+" },
+      { label: "Facility Size", value: "$10MM to $1B" },
       { label: "Collateral", value: "Eligible commercial B2B receivables" },
       { label: "Advance Rate", value: "Up to 90%" },
       { label: "Borrowing Capacity", value: "Based on eligible receivables, aging, concentration, dilution, and applicable reserves" },
@@ -164,7 +164,7 @@ const data = {
       {
         question: "What facility size can North Carolina businesses consider through accounts receivable financing?",
         answer:
-          "Financing requirements may range from approximately $10 million to $500 million+, depending on eligible receivables, borrowing capacity, liquidity needs, and the proposed facility structure.",
+          "Financing requirements may range from approximately $10 million to $1 billion, depending on eligible receivables, borrowing capacity, liquidity needs, and the proposed facility structure.",
       },
       {
         question: "Can accounts receivable financing support seasonal working capital requirements?",

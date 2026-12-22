@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",
@@ -191,7 +191,7 @@ const data = {
     "items": [
       {
         "question": "How much financing can a Mississippi company obtain against its receivables?",
-        "answer": "Facility sizes typically range from $10MM to $500MM+, depending on eligible receivables, customer payment patterns, applicable advance rates, and overall collateral quality. Actual borrowing capacity is determined through a detailed receivables and credit assessment."
+        "answer": "Facility sizes typically range from $10MM to $1B, depending on eligible receivables, customer payment patterns, applicable advance rates, and overall collateral quality. Actual borrowing capacity is determined through a detailed receivables and credit assessment."
       },
       {
         "question": "What advance rates are available for accounts receivable financing?",

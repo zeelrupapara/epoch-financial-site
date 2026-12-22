@@ -147,7 +147,7 @@ const industriesSupported = [
 const financingStats = [
   {
     label: "Financing Capabilities",
-    value: "$10M–$500M+",
+    value: "$10M–$1B",
     icon: "payments",
     desc: "Structured facilities sized to match your operational scale and capital requirements",
   },

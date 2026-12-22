@@ -9,6 +9,7 @@ const businessLoans = [
   { label: "Strategic Capital Solutions", href: "/financial-services/strategic-capital-solutions" },
   { label: "Commercial Bridge Financing", href: "/financial-services/bridge-financing" },
   { label: "Private Equity", href: "/financial-services/private-equity" },
+  { label: "Transactions", href: "/transactions" },
 ];
 
 const industriesCol1 = [
@@ -63,7 +64,7 @@ export default function Footer() {
               />
             </ScrollLink>
             <p className="text-slate-500 text-[13px] leading-relaxed">
-              Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.
+              Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.
             </p>
           </div>
 

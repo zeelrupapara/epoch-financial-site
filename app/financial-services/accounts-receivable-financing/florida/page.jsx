@@ -11,13 +11,13 @@ const data = {
   hero: {
     title: "Accounts Receivable Financing in Florida",
     intro:
-      "Florida middle-market companies can use $10M–$500M+ accounts receivable financing to support working capital, growth, and liquidity while maintaining established customer payment terms and receivables structures.",
+      "Florida middle-market companies can use $10M–$1B accounts receivable financing to support working capital, growth, and liquidity while maintaining established customer payment terms and receivables structures.",
     cta: "Discuss Your Financing Requirements",
   },
   profile: {
     title: "Key Financing Profile Features for Florida Businesses",
     rows: [
-      { label: "Facility Size", value: "$10 million to $500 million+illion" },
+      { label: "Facility Size", value: "$10 million to $1 billion" },
       { label: "Eligible Receivables", value: "Commercial B2B invoices" },
       { label: "Advance Rate", value: "Up to 90%" },
       { label: "Funding Timeline", value: "Following due diligence" },

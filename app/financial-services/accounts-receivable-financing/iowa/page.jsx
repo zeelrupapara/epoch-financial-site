@@ -10,7 +10,7 @@ const data = {
   "state": "Iowa",
   "hero": {
     "title": "Accounts Receivable Financing in Iowa",
-    "intro": "We work with Iowa middle-market companies to assess receivables portfolios, evaluate borrowing capacity, and coordinate lender engagement for potential $10MM–$500MM+ financing facilities.",
+    "intro": "We work with Iowa middle-market companies to assess receivables portfolios, evaluate borrowing capacity, and coordinate lender engagement for potential $10MM–$1B financing facilities.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Eligible Collateral",
@@ -191,7 +191,7 @@ const data = {
     "items": [
       {
         "question": "What is the typical facility size for accounts receivable financing in Iowa?",
-        "answer": "Facilities generally range from $10MM to $500MM+, depending on eligible receivables, annual revenue, customer concentration, and the company's overall financial position."
+        "answer": "Facilities generally range from $10MM to $1B, depending on eligible receivables, annual revenue, customer concentration, and the company's overall financial position."
       },
       {
         "question": "Which Iowa businesses may qualify for accounts receivable financing?",

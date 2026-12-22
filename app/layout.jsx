@@ -11,7 +11,7 @@ export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: "EPOCH Financial | Commercial Finance Advisory",
   description:
-    "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.",
+    "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.",
   keywords:
     "asset based lending, accounts receivable financing, commercial bridge financing, strategic capital solutions, private credit, private equity financing",
   alternates: {
@@ -24,13 +24,13 @@ export const metadata = {
     url: SITE_URL,
     title: "EPOCH Financial | Commercial Finance Advisory",
     description:
-      "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.",
+      "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.",
   },
   twitter: {
     card: "summary_large_image",
     title: "EPOCH Financial | Commercial Finance Advisory",
     description:
-      "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm specializing in structured credit and strategic capital solutions for corporations, private equity firms and their portfolio companies nationwide.",
+      "Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.",
   },
   robots: {
     index: true,

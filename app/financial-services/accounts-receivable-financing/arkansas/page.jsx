@@ -10,7 +10,7 @@ const data = {
   "state": "Arkansas",
   "hero": {
     "title": "Accounts Receivable Financing in Arkansas",
-    "intro": "Accounts receivable financing provides Arkansas middle-market companies with an option to address working capital requirements, increase borrowing capacity, and restructure existing credit arrangements. Financing assessments consider eligible receivables, customer concentration, borrowing capacity, and business performance for potential facilities ranging from $10MM to $500MM+.",
+    "intro": "Accounts receivable financing provides Arkansas middle-market companies with an option to address working capital requirements, increase borrowing capacity, and restructure existing credit arrangements. Financing assessments consider eligible receivables, customer concentration, borrowing capacity, and business performance for potential facilities ranging from $10MM to $1B.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$500MM+"
+        "value": "$10MM–$1B"
       },
       {
         "label": "Primary Collateral",

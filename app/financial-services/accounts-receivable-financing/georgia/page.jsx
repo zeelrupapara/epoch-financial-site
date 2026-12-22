@@ -19,7 +19,7 @@ const data = {
     intro: "Georgia companies evaluating accounts receivable financing can consider the following key facility parameters:",
     columnLabel: "Georgia Considerations",
     rows: [
-      { label: "Facility Size", value: "$10M to $500M+" },
+      { label: "Facility Size", value: "$10M to $1B" },
       { label: "Eligible Receivables", value: "Commercial B2B invoices" },
       { label: "Advance Rate", value: "Up to 90%" },
       { label: "Transaction Timing", value: "Based on diligence, structure, and lender requirements" },

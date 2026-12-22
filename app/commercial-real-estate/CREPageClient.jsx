@@ -162,7 +162,7 @@ const alternativeAssets = [
 ];
 
 const financingRange = [
-  { label: "Financing Capabilities", value: "$10M–$500M+", icon: "payments" },
+  { label: "Financing Capabilities", value: "$10M–$1B", icon: "payments" },
   { label: "Geographic Coverage", value: "Nationwide", icon: "trending_up" },
   { label: "Established", value: "1999", icon: "track_changes" },
 ];

@@ -32,6 +32,7 @@ const industries = [
 const aboutLinks = [
   { label: "About EPOCH Financial", href: "/about", icon: "info" },
   { label: "Our Approach", href: "/about/our-approach", icon: "tune" },
+  { label: "Transactions", href: "/transactions", icon: "handshake" },
 ];
 
 export default function Header() {
