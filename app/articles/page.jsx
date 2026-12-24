@@ -46,8 +46,7 @@ export default function ArticlesPage() {
                 Insights &amp; Perspectives
               </h1>
               <p className="text-white/70 md:text-lg text-base max-w-2xl">
-                Expert analysis on middle market capital, receivable financing,
-                and structured credit solutions for growing businesses.
+                Expert analysis and strategic perspectives on corporate finance, private credit, receivables financing, and complex capital transactions for corporations, private equity firms, and institutional clients.
               </p>
             </div>
           </div>

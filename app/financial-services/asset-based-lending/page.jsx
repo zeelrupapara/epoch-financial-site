@@ -10,109 +10,32 @@ import JsonLd from "@/components/JsonLd";
 export const metadata = seoMetadata("/financial-services/asset-based-lending");
 
 const valueProps = [
-  {
-    icon: "account_balance_wallet",
-    title: "Leverage Eligible Assets to Support Credit Availability",
-    description:
-      "Accounts receivable, inventory, and equipment form a reliable collateral base supporting structured borrowing aligned with liquidity requirements. In select structures, real estate assets may also be incorporated to enhance collateral coverage and expand borrowing capacity.",
-  },
-  {
-    icon: "verified_user",
-    title: "Establish Senior Secured Revolving Credit Capacity",
-    description:
-      "Asset-based loan facilities provide committed revolving credit availability secured by defined borrowing bases. This ensures liquidity availability aligned with collateral performance and enterprise scale.",
-  },
-  {
-    icon: "trending_up",
-    title: "Increase Borrowing Capacity as Asset Levels Grow",
-    description:
-      "Credit availability adjusts dynamically based on receivable balances, inventory levels, and asset expansion. This ensures asset-based loan financing capacity scales alongside business growth.",
-  },
-  {
-    icon: "visibility",
-    title: "Enhance Working Capital Efficiency and Institutional Liquidity Planning",
-    description:
-      "Asset-based finance improves balance sheet efficiency by converting asset value into accessible capital. These asset-based financial services strengthen liquidity forecasting and treasury planning.",
-  },
-  {
-    icon: "rocket_launch",
-    title: "Support Strategic Growth and Capital Deployment",
-    description:
-      "ABL facilities provide dependable liquidity to support acquisitions, refinancing, inventory investment, operational expansion, and, in certain cases, real estate-backed capital deployment.",
-  },
+  { icon: "autorenew", title: "Asset-Based Revolving Credit Facilities" },
+  { icon: "verified_user", title: "Senior Secured Credit Facilities" },
+  { icon: "receipt_long", title: "Accounts Receivable and Inventory Financing" },
+  { icon: "precision_manufacturing", title: "Equipment-Backed Financing" },
+  { icon: "layers", title: "Multi-Asset Collateral Financing" },
+  { icon: "handshake", title: "Acquisition Financing" },
+  { icon: "sync_alt", title: "Refinancing and Recapitalization" },
+  { icon: "restart_alt", title: "Turnaround and Restructuring Financing" },
 ];
 
-const structuringCards = [
-  {
-    num: 1,
-    title: "Collateral Analysis and Borrowing Base Design",
-    description:
-      "Facilities are structured around eligible receivables, inventory, equipment, and other business assets. A defined borrowing base establishes advance availability and ensures ongoing liquidity aligned with operational asset levels.",
-  },
-  {
-    num: 2,
-    title: "Advance Rates Based on Asset Quality",
-    description:
-      "Advance rates reflect asset characteristics, customer credit profile, asset liquidity, and historical performance. Higher-quality collateral supports increased borrowing availability and enhanced capital efficiency.",
-  },
-  {
-    num: 3,
-    title: "Integration of Real Estate Within Asset-Based Structures",
-    description:
-      "In more complex or larger-scale transactions, real estate assets can be integrated alongside working capital collateral to strengthen overall credit structure. These structures may include term loan components secured by owned property, complementing revolving facilities and supporting longer-duration capital requirements tied to acquisitions, recapitalizations, or expansion initiatives.",
-  },
-  {
-    num: 4,
-    title: "Facility Scalability and Availability",
-    description:
-      "Asset-based lending facilities expand in parallel with asset growth. As receivables increase or inventory levels expand, borrowing capacity adjusts accordingly, ensuring liquidity scales with business operations.",
-  },
-  {
-    num: 5,
-    title: "Covenant Structures Aligned with Operational Stability",
-    description:
-      "Facilities are structured with performance-based covenants designed to support operational continuity while maintaining appropriate financial discipline. Compared to traditional cash flow loans, ABL facilities often provide greater flexibility during periods of earnings volatility.",
-  },
-  {
-    num: 6,
-    title: "Ongoing Collateral Monitoring and Risk Management",
-    description:
-      "Structured collateral monitoring processes are maintained, including borrowing base reporting and periodic field examinations. These measures ensure facility integrity while preserving consistent capital access.",
-  },
+const eligibleAssets = [
+  { icon: "receipt_long", title: "Accounts Receivable" },
+  { icon: "inventory_2", title: "Inventory" },
+  { icon: "precision_manufacturing", title: "Machinery and Equipment" },
+  { icon: "apartment", title: "Commercial Real Estate" },
+  { icon: "account_balance_wallet", title: "Other Eligible Corporate Assets" },
 ];
 
 const advantages = [
-  {
-    num: 1,
-    title: "Convert Balance Sheet Assets into Immediate Liquidity",
-    description:
-      "ABL facilities unlock liquidity embedded in receivables, inventory, and equipment. This allows companies to deploy capital without divesting equity or disrupting ownership structure.",
-  },
-  {
-    num: 2,
-    title: "Increase Liquidity Without Equity Dilution",
-    description:
-      "Asset-based lending enables access to growth capital while preserving shareholder ownership. Companies maintain strategic control while strengthening balance sheet liquidity.",
-  },
-  {
-    num: 3,
-    title: "Enhance Financial Flexibility During Growth or Transition",
-    description:
-      "ABL structures provide consistent liquidity access during acquisitions, restructurings, rapid growth phases, or cyclical revenue periods.",
-  },
-  {
-    num: 4,
-    title: "Scale Capital Availability with Operational Expansion",
-    description:
-      "As asset levels increase, borrowing capacity expands proportionally. This ensures capital availability remains aligned with business growth.",
-  },
-  {
-    num: 5,
-    title: "Reduce Reliance on Cash Flow\u2013Based Lending Constraints",
-    description:
-      "ABL facilities prioritize asset value and collateral strength, allowing companies to access capital even during earnings volatility or transitional periods.",
-    colSpan: true,
-  },
+  { num: 1, title: "Unlock liquidity from existing corporate assets." },
+  { num: 2, title: "Enhance working capital and financial flexibility." },
+  { num: 3, title: "Support acquisitions and strategic expansion." },
+  { num: 4, title: "Refinance existing debt obligations." },
+  { num: 5, title: "Increase borrowing availability as eligible collateral grows." },
+  { num: 6, title: "Preserve existing equity ownership." },
+  { num: 7, title: "Reduce reliance on traditional bank financing.", colSpan: true },
 ];
 
 const qualifiesCards = [
@@ -121,7 +44,7 @@ const qualifiesCards = [
   { icon: "receipt_long", title: "Consistent Working Capital Asset Levels", description: "Companies that generate recurring receivables and maintain operational inventory or equipment. Consistent asset levels ensure predictable borrowing availability and continuous working capital support." },
   { icon: "diversity_3", title: "Diversified Customer and Revenue Profile", description: "Organizations serving multiple commercial customers across industries. Revenue diversification improves collateral quality and reduces exposure to individual customer concentration risk." },
   { icon: "assessment", title: "Professional Financial Reporting and Controls", description: "Companies with accurate financial reporting, reliable accounting systems, and timely financial visibility. Strong reporting enables efficient underwriting, collateral monitoring, and ongoing facility management." },
-  { icon: "attach_money", title: "Middle Market Capital Requirements", description: "Businesses requiring structured liquidity solutions, typically $10 million or more, to support operations, acquisitions, or growth initiatives. Asset-based lending aligns with larger capital needs and operational scale." },
+  { icon: "attach_money", title: "Institutional Capital Requirements", description: "Corporations requiring structured liquidity solutions of $10 million or more, to support operations, acquisitions, or growth initiatives. Asset-based lending aligns with larger capital needs and operational scale." },
   { icon: "precision_manufacturing", title: "Asset-Intensive Business Model", description: "Companies operating in sectors such as manufacturing, distribution, logistics, staffing, and industrial services. Asset-intensive operations provide the collateral foundation necessary for structured credit facilities." },
   { icon: "domain", title: "Private Equity\u2013Backed or Privately Held Companies", description: "Suitable for sponsor-backed and independently owned companies. These facilities support acquisitions, recapitalizations, refinancing, and long-term operational expansion." },
 ];
@@ -155,8 +78,8 @@ const whyEpochItems = [
 const faqs = {
   intro: "Everything you need to know about our asset-based lending solutions. Can't find what you're looking for? Contact our team.",
   items: [
-    { question: "How are asset-based lending facilities structured for middle market companies?", answer: "Facilities are structured around a defined borrowing base supported by eligible collateral such as receivables, inventory, and equipment. Borrowing availability adjusts dynamically based on asset levels, ensuring liquidity scales with operational activity and balance sheet strength. This structure allows companies to maintain consistent access to capital while aligning facility capacity with enterprise growth." },
-    { question: "What is the typical facility size?", answer: "Asset-based lending facilities typically begin at $10 million and scale to $100 million or more depending on collateral value and business size. Facility capacity can increase as the company expands its receivables, inventory, or asset base. This scalability ensures the credit structure continues to support acquisitions, expansion initiatives, and evolving liquidity requirements." },
+    { question: "How are asset-based lending facilities structured?", answer: "Facilities are structured around a defined borrowing base supported by eligible collateral such as receivables, inventory, and equipment. Borrowing availability adjusts dynamically based on asset levels, ensuring liquidity scales with operational activity and balance sheet strength. This structure allows companies to maintain consistent access to capital while aligning facility capacity with enterprise growth." },
+    { question: "What is the typical facility size?", answer: "Asset-based lending facilities arranged by EPOCH Financial range from $10 million to $250 million and above, depending on collateral value and transaction structure. Facility capacity can increase as the company expands its receivables, inventory, or asset base. This scalability ensures the credit structure continues to support acquisitions, expansion initiatives, and evolving liquidity requirements." },
     { question: "How quickly can facilities be established?", answer: "Execution timelines vary depending on collateral complexity, reporting readiness, and diligence requirements. Once underwriting, collateral evaluation, and documentation are complete, facilities can be implemented efficiently. Companies with organized financial reporting and asset tracking systems typically experience faster execution and smoother facility implementation." },
     { question: "Does asset-based lending restrict operational flexibility?", answer: "Asset-based lending is designed to support operational continuity while maintaining appropriate financial discipline through borrowing base reporting and collateral monitoring. Compared to traditional cash flow loans, these facilities often provide greater flexibility during earnings volatility. This allows management teams to operate confidently while maintaining reliable liquidity access." },
     { question: "Can asset-based lending support acquisitions and expansion?", answer: "Yes, asset-based lending is widely used to support acquisitions, expansion initiatives, recapitalizations, and working capital optimization. As asset levels increase following acquisitions or growth, borrowing capacity can expand accordingly. This makes ABL an effective capital solution for companies executing strategic growth or sponsor-backed expansion plans." },
@@ -182,13 +105,19 @@ export default function ABLPage() {
                 ASSET-BASED LENDING
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Asset-Based Lending Services
+                Asset-Based Lending
               </h1>
-              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                EPOCH Financial specializes in structuring asset-based credit facilities anchored by accounts receivable and supported by other eligible corporate assets.
+              <p className="text-white xl:text-[26px] lg:text-[22px] text-[18px] font-semibold leading-tight">
+                $10 Million to $250 Million and Above
+              </p>
+              <p className="text-primary text-[13px] font-semibold uppercase tracking-widest">
+                Institutional Asset-Based Financing Solutions
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Our institutional funding relationships provide access to flexible financing structures supporting corporate growth, acquisitions, refinancing, liquidity requirements and complex capital needs.
+                EPOCH Financial arranges institutional asset-based lending solutions designed to enhance corporate liquidity, optimize working capital, and support complex capital requirements.
+              </p>
+              <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
+                We work directly with privately held and publicly traded corporations, private equity firms, and their portfolio companies nationwide to structure customized financing facilities secured by eligible corporate assets.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-4">
                 <Link
@@ -208,34 +137,24 @@ export default function ABLPage() {
         <div className="mx-auto max-w-[1600px]">
 
           <FadeUp className="pb-12 border-b border-border-light">
-            <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Value Proposition</p>
+            <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Our Solutions</p>
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-              Strengthen Liquidity Through<br />Asset-Based Lending Facilities
+              Structured Asset-Based<br />Lending Solutions
             </h2>
             <p className="text-body-gray md:text-[15px] text-sm max-w-2xl leading-relaxed">
-              Leverage eligible receivables, inventory, and equipment to establish committed borrowing capacity and strengthen balance sheet efficiency.
+              EPOCH Financial specializes in arranging customized asset-based lending facilities through institutional capital providers, private credit funds, and specialized non-bank lenders. Our financing solutions include:
             </p>
           </FadeUp>
 
-          <div className="grid grid-cols-1 xl:grid-cols-5 divide-y xl:divide-y-0 xl:divide-x divide-border-light">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 pt-12">
             {valueProps.map((vp, i) => (
-              <FadeUp key={vp.title} delay={i * 90} className="group px-0 xl:px-8 py-10 xl:py-12 first:xl:pl-0 last:xl:pr-0">
-                <span
-                  className="material-symbols-outlined text-primary block mb-6 transition-transform duration-300 group-hover:scale-110"
-                  style={{ fontSize: 48 }}
-                >
-                  {vp.icon}
-                </span>
-                <div
-                  className="w-10 h-[3px] rounded-full mb-6"
-                  style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }}
-                />
-                <h3 className="text-secondary lg:text-[16px] text-[15px] font-bold leading-snug mb-3 group-hover:text-primary transition-colors duration-200">
-                  {vp.title}
-                </h3>
-                <p className="text-body-gray text-[13px] leading-relaxed">
-                  {vp.description}
-                </p>
+              <FadeUp key={vp.title} delay={i * 60}>
+                <div className="group flex items-center gap-4 rounded-2xl border border-border-light bg-white p-6 h-full hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <span className="material-symbols-outlined" style={{ fontSize: 24 }}>{vp.icon}</span>
+                  </span>
+                  <h3 className="text-secondary text-[15px] font-bold leading-snug group-hover:text-primary transition-colors duration-200">{vp.title}</h3>
+                </div>
               </FadeUp>
             ))}
           </div>
@@ -248,60 +167,34 @@ export default function ABLPage() {
         <div className="mx-auto max-w-[1600px]">
           <FadeUp className="text-center max-w-3xl mx-auto mb-14">
             <span className="inline-block text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">
-              Facility Framework
+              Financing Capabilities
             </span>
             <h2 className="text-white 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Structuring Asset-Based Lending Facilities
+              $10 Million to $250 Million and Above
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-5 leading-relaxed">
-              Asset-based lending facilities are structured based on collateral quality, asset liquidity, and
-              operational performance. These facilities provide revolving and term components that expand alongside the
-              company&apos;s asset base.
+              Financing facilities are structured around the quality, value, and performance of eligible corporate assets, including:
             </p>
           </FadeUp>
 
-          <div className="max-w-[1100px] mx-auto">
-            {structuringCards.map((card, i) => (
-              <FadeUp key={card.num} delay={i * 90}>
-                <div
-                  className={`group relative flex items-start gap-6 md:gap-10 py-8 md:py-10 ${i !== structuringCards.length - 1 ? "border-b border-white/[0.06]" : ""
-                    }`}
-                >
-                  {/* Large watermark number */}
-                  <div className="shrink-0 relative w-16 md:w-24">
-                    <span
-                      className="text-[64px] md:text-[88px] font-black leading-none select-none bg-clip-text text-transparent"
-                      style={{
-                        backgroundImage: "linear-gradient(180deg, rgba(13,162,231,0.25) 0%, rgba(13,162,231,0.05) 100%)",
-                      }}
-                    >
-                      {String(card.num).padStart(2, "0")}
-                    </span>
-                    {/* Animated accent bar */}
-                    <div
-                      className="absolute left-0 top-4 w-[3px] h-10 rounded-full group-hover:h-16 transition-all duration-500"
-                      style={{ background: "linear-gradient(180deg, #0DA2E7, rgba(13,162,231,0.15))" }}
-                    />
-                  </div>
-
-                  {/* Content */}
-                  <div className="flex-1 pt-2 md:pt-4">
-                    <h3 className="text-white text-lg md:text-xl lg:text-[22px] font-bold mb-3 group-hover:text-primary transition-colors duration-300 leading-snug">
-                      {card.title}
-                    </h3>
-                    <p className="text-white/45 md:text-base text-sm leading-relaxed max-w-3xl group-hover:text-white/60 transition-colors duration-300">
-                      {card.description}
-                    </p>
-                  </div>
-
-                  {/* Hover arrow indicator */}
-                  <div className="hidden md:flex shrink-0 h-10 w-10 items-center justify-center rounded-full border border-white/[0.06] text-white/20 group-hover:border-primary/40 group-hover:text-primary mt-4 transition-all duration-300 group-hover:translate-x-1">
-                    <span className="material-symbols-outlined" style={{ fontSize: 20 }}>arrow_forward</span>
-                  </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            {eligibleAssets.map((item, i) => (
+              <FadeUp key={item.title} delay={i * 70} className="h-full">
+                <div className="flex flex-col items-center text-center gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-6 h-full">
+                  <span className="material-symbols-outlined text-primary" style={{ fontSize: 30 }}>{item.icon}</span>
+                  <p className="text-white font-semibold text-[15px] leading-snug">{item.title}</p>
                 </div>
               </FadeUp>
             ))}
           </div>
+          <FadeUp className="text-center max-w-3xl mx-auto mt-12">
+            <p className="text-white/70 md:text-base text-sm leading-relaxed">
+              Facility size and borrowing availability are determined by collateral valuations, applicable advance rates, financial performance, and transaction structure.
+            </p>
+            <p className="text-white/70 md:text-base text-sm leading-relaxed mt-4">
+              Larger and more complex transactions may be considered through customized institutional financing structures.
+            </p>
+          </FadeUp>
         </div>
       </section>
 
@@ -312,10 +205,10 @@ export default function ABLPage() {
           <FadeUp className="mb-12">
             <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Key Benefits</p>
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-              Strategic Advantages for<br />Middle Market and Large Corporations
+              Benefits of<br />Asset-Based Lending
             </h2>
             <p className="text-body-gray md:text-[15px] text-sm max-w-2xl leading-relaxed">
-              ABL facilities provide flexible, asset-driven capital that grows alongside your business.
+              Asset-based lending facilities arranged by EPOCH Financial support corporate liquidity, growth, and financial flexibility.
             </p>
           </FadeUp>
 
@@ -325,7 +218,7 @@ export default function ABLPage() {
                 <FadeUp key={adv.num} delay={i * 80} className="group py-8 first:pt-0">
                   <div className="w-8 h-[2px] rounded-full mb-4" style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }} />
                   <h3 className="text-secondary lg:text-[17px] text-[16px] font-bold leading-snug mb-2 group-hover:text-primary transition-colors duration-200">{adv.title}</h3>
-                  <p className="text-body-gray text-[14px] leading-relaxed">{adv.description}</p>
+                  {adv.description && <p className="text-body-gray text-[14px] leading-relaxed">{adv.description}</p>}
                 </FadeUp>
               ))}
             </div>
@@ -334,7 +227,7 @@ export default function ABLPage() {
                 <FadeUp key={adv.num} delay={(i + 3) * 80} className="group py-8 first:pt-0 md:first:pt-8">
                   <div className="w-8 h-[2px] rounded-full mb-4" style={{ background: "linear-gradient(90deg, #0DA2E7, #11375F)" }} />
                   <h3 className="text-secondary lg:text-[17px] text-[16px] font-bold leading-snug mb-2 group-hover:text-primary transition-colors duration-200">{adv.title}</h3>
-                  <p className="text-body-gray text-[14px] leading-relaxed">{adv.description}</p>
+                  {adv.description && <p className="text-body-gray text-[14px] leading-relaxed">{adv.description}</p>}
                 </FadeUp>
               ))}
             </div>
@@ -360,7 +253,7 @@ export default function ABLPage() {
               </div>
               <div className="mt-10 pt-8 border-t border-white/10">
                 <p className="text-white/40 text-xs uppercase tracking-widest mb-2">Financing Capabilities</p>
-                <p className="text-white text-2xl font-extrabold">$10M–$1B</p>
+                <p className="text-white text-2xl font-extrabold">$10M–$250M+</p>
                 <p className="text-white/50 text-sm mt-1">Asset Based Structures</p>
               </div>
             </FadeUp>
@@ -393,7 +286,7 @@ export default function ABLPage() {
       {/* INDUSTRIES */}
       <IndustryCards
         title="Industries We Support with Asset-Based Lending"
-        description="Asset-based lending supports asset-intensive middle market sectors, including:"
+        description="Asset-based lending supports asset-intensive sectors, including:"
         industries={industries}
       />
 
@@ -412,10 +305,10 @@ export default function ABLPage() {
               Our Commitment
             </span>
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Why Middle Market Companies<br className="sm:block hidden" />Partner with EPOCH Financial
+              Why Corporations<br className="sm:block hidden" />Partner with EPOCH Financial
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-5 leading-relaxed">
-             We deliver institutional asset-based financing solutions designed specifically for middle market enterprises and sponsor-backed platforms. These facilities provide predictable liquidity, scalable capital access, and structured financial flexibility. 
+             We arrange institutional asset-based financing solutions for privately held and publicly traded corporations, private equity firms, and their portfolio companies. These facilities provide predictable liquidity, scalable capital access, and structured financial flexibility. 
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -440,8 +333,8 @@ export default function ABLPage() {
       {/* BOTTOM CTA */}
       <CTABanner
         title={"Strengthen Liquidity with\nInstitutional Asset-Based Lending"}
-        description="Asset-based lending transforms existing asset value into scalable, dependable liquidity. For middle market companies, these facilities provide the structural flexibility required to support acquisitions, expansion, operational stability, and long-term enterprise growth."
-        description2="Our asset-based lending solutions deliver structured, institutional capital aligned with the scale, complexity, and strategic objectives of middle market businesses."
+        description="Asset-based lending transforms existing asset value into scalable, dependable liquidity. These facilities provide the structural flexibility required to support acquisitions, expansion, operational stability, and long-term enterprise growth."
+        description2="Our asset-based lending solutions deliver structured, institutional capital aligned with the scale, complexity, and strategic objectives of each corporation."
         buttonText="Contact Our Team"
         bgImage="/assets/images/cta-bg-new.jpg"
       />

@@ -101,7 +101,7 @@ const faqs = {
     {
       question: "What types of technology companies can benefit from these solutions?",
       answer:
-        "SaaS providers, software developers, IT services firms, platform-based businesses, and other middle market technology companies can benefit from structured capital strategies. These approaches are suitable for both growth-stage and established companies operating at scale.",
+        "SaaS providers, software developers, IT services firms, platform-based businesses, and other technology corporations can benefit from structured capital strategies. These approaches are suitable for both growth-stage and established companies operating at scale.",
     },
   ],
 };
@@ -125,10 +125,10 @@ export default function TechnologyPage() {
                 TECHNOLOGY INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Credit Solutions for Middle Market Technology Companies
+                Credit Solutions for Technology Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Credit-driven capital strategies for middle market technology companies align financing with revenue models, supporting product innovation, recurring income cycles, infrastructure investment, and sustained growth while maintaining liquidity discipline and financial flexibility.
+                Credit-driven capital strategies for technology corporations align financing with revenue models, supporting product innovation, recurring income cycles, infrastructure investment, and sustained growth while maintaining liquidity discipline and financial flexibility.
               </p>
               <Link
                 href="#opportunity"
@@ -153,7 +153,7 @@ export default function TechnologyPage() {
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-16">
             <FadeUp className="lg:w-[52%]" delay={120}>
               <p className="text-body-gray text-sm md:text-[17px] leading-relaxed font-medium border-l-4 border-primary pl-6 italic">
-                Capital solutions play a critical role in supporting technology operations by aligning financial resources with dynamic business needs and growth cycles. For middle market technology companies, access to structured capital enables investment in product development, cloud infrastructure, and talent acquisition without disrupting cash flow stability.
+                Capital solutions play a critical role in supporting technology operations by aligning financial resources with dynamic business needs and growth cycles. For technology corporations, access to structured capital enables investment in product development, cloud infrastructure, and talent acquisition without disrupting cash flow stability.
               </p>
             </FadeUp>
             <FadeUp className="lg:w-[48%] flex flex-col gap-5" delay={180}>
@@ -258,7 +258,7 @@ export default function TechnologyPage() {
           <FadeUp delay={140}>
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10 mb-10">
               <div className="flex flex-col items-center text-center px-8 py-6">
-                <span className="text-primary xl:text-[44px] lg:text-[36px] text-[30px] font-black leading-none mb-2">$10M–$1B</span>
+                <span className="text-primary xl:text-[44px] lg:text-[36px] text-[30px] font-black leading-none mb-2">$10M–$250M+</span>
                 <span className="text-white/55 text-sm font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
               <div className="flex flex-col items-center text-center px-8 py-6">
@@ -274,7 +274,7 @@ export default function TechnologyPage() {
           <FadeUp delay={200}>
             <div className="border-t border-white/10 pt-8 max-w-3xl mx-auto text-center">
               <p className="text-white/60 text-sm md:text-base leading-relaxed mb-2">
-                Financing solutions are structured for middle market technology companies operating within scalable business models and evolving digital ecosystems.
+                Financing solutions are structured for technology corporations operating within scalable business models and evolving digital ecosystems.
               </p>
               <p className="text-white/45 text-sm leading-relaxed">
                 Companies include SaaS providers, software developers, IT services firms, platform-based businesses, and sponsor-backed technology companies. Each structure is aligned with recurring revenue visibility, customer contracts, intellectual property value, and overall operational scalability.
@@ -293,7 +293,7 @@ export default function TechnologyPage() {
               Strategic Advantages of Capital Solutions in Technology
             </h2>
             <p className="text-body-gray text-sm md:text-base leading-relaxed max-w-3xl mb-12">
-              Structured capital solutions support middle market technology companies with the liquidity, flexibility, and scalability required to manage product development, recurring revenue models, and rapid growth cycles while maintaining operational efficiency across evolving digital environments.
+              Structured capital solutions support technology corporations with the liquidity, flexibility, and scalability required to manage product development, recurring revenue models, and rapid growth cycles while maintaining operational efficiency across evolving digital environments.
             </p>
           </FadeUp>
           <FadeUp delay={160}>
@@ -330,7 +330,7 @@ export default function TechnologyPage() {
                 Why Partner with EPOCH Financial for Technology Capital Solutions
               </h2>
               <p className="text-body-gray text-sm md:text-base leading-relaxed mb-8">
-                Middle market technology companies operate in fast-evolving, innovation-led environments shaped by recurring revenue models, rapid product cycles, and continuous investment in digital infrastructure. Capital strategies are designed to align with these dynamics, supporting operational efficiency and long-term scalability.
+                technology corporations operate in fast-evolving, innovation-led environments shaped by recurring revenue models, rapid product cycles, and continuous investment in digital infrastructure. Capital strategies are designed to align with these dynamics, supporting operational efficiency and long-term scalability.
               </p>
               <Link
                 href="/about"

@@ -162,7 +162,7 @@ const alternativeAssets = [
 ];
 
 const financingRange = [
-  { label: "Financing Capabilities", value: "$10M–$1B", icon: "payments" },
+  { label: "Financing Capabilities", value: "$10M–$250M+", icon: "payments" },
   { label: "Geographic Coverage", value: "Nationwide", icon: "trending_up" },
   { label: "Established", value: "1999", icon: "track_changes" },
 ];
@@ -231,7 +231,7 @@ const transactionStructures = [
 
 const whyPartner = [
   { icon: "shield", title: "Institutional Approach to Private Credit", description: "Commercial real estate investments are evaluated using a disciplined private credit framework focused on asset quality, debt yield coverage, loan-to-value discipline, and clearly defined exit strategies." },
-  { icon: "tune", title: "Middle Market Specialization", description: "Middle market companies frequently operate between traditional bank lending and large institutional capital markets. Financing solutions are designed specifically for this segment." },
+  { icon: "tune", title: "Corporate Specialization", description: "corporations frequently operate between traditional bank lending and large institutional capital markets. Financing solutions are designed specifically for this segment." },
   { icon: "architecture", title: "Customized Structuring Capability", description: "Each facility is structured to reflect property characteristics, investment timelines, and capital stack positioning." },
   { icon: "speed", title: "Execution Certainty", description: "Real estate transactions are time sensitive. Streamlined underwriting and credit governance improve predictability of closing timelines." },
   { icon: "handshake", title: "Long-Term Capital Relationships", description: "Real estate sponsors benefit from financing relationships that extend beyond individual transactions. Capital partnerships support portfolio growth, refinancing strategies, and future investment opportunities." },
@@ -240,10 +240,10 @@ const whyPartner = [
 const faqs = {
   intro: "Everything you need to know about our commercial real estate financing solutions. Can't find what you're looking for? Contact our team.",
   items: [
-    { question: "How is leverage determined in middle market commercial real estate transactions?", answer: "Leverage levels are determined based on asset quality, in-place and projected net operating income, debt yield coverage, and market liquidity conditions. Loan-to-value metrics are evaluated alongside debt service coverage and exit strategy visibility." },
+    { question: "How is leverage determined in commercial real estate transactions?", answer: "Leverage levels are determined based on asset quality, in-place and projected net operating income, debt yield coverage, and market liquidity conditions. Loan-to-value metrics are evaluated alongside debt service coverage and exit strategy visibility." },
     { question: "How are transitional assets underwritten?", answer: "Underwriting incorporates both current property performance and forward projections. Lease-up assumptions, tenant rollover schedules, capital improvement requirements, and market absorption trends are analyzed to determine stabilization feasibility." },
-    { question: "How is capital structured across the real estate capital stack?", answer: "Middle market real estate transactions may include layered capital structures such as senior secured facilities, mezzanine capital, and working capital components. Structural subordination and collateral priority are evaluated to align risk allocation with expected asset performance." },
-    { question: "What distinguishes advisory-led execution in middle market real estate transactions?", answer: "Advisory-led credit platforms operate with streamlined underwriting frameworks and defined decision-making authority. This allows customized structuring and faster execution in complex or time-sensitive real estate transactions." },
+    { question: "How is capital structured across the real estate capital stack?", answer: "real estate transactions may include layered capital structures such as senior secured facilities, mezzanine capital, and working capital components. Structural subordination and collateral priority are evaluated to align risk allocation with expected asset performance." },
+    { question: "What distinguishes advisory-led execution in real estate transactions?", answer: "Advisory-led credit platforms operate with streamlined underwriting frameworks and defined decision-making authority. This allows customized structuring and faster execution in complex or time-sensitive real estate transactions." },
   ],
 };
 
@@ -275,10 +275,10 @@ export default function CREPageClient() {
                 Commercial Real Estate Loans
               </h1>
               <h2 className="text-primary/90 xl:text-xl lg:text-lg text-base font-semibold -mt-2">
-                Structured Private Credit Solutions for Middle Market Real Estate Platforms
+                Structured Private Credit Solutions for Real Estate Platforms
               </h2>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Structured commercial real estate loans designed for middle market sponsors, real estate investment
+                Structured commercial real estate loans designed for sponsors, real estate investment
                 platforms, and institutional property investors. Financing solutions support acquisitions, refinancing,
                 recapitalizations, and transitional asset strategies across established commercial real estate sectors.
               </p>
@@ -383,7 +383,7 @@ export default function CREPageClient() {
               Commercial Real Estate Assets We Finance
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market commercial real estate financing is primarily directed toward established institutional
+              commercial real estate financing is primarily directed toward established institutional
               property sectors with predictable cash flow characteristics, professional management structures, and
               scalable tenant demand.
             </p>
@@ -488,7 +488,7 @@ export default function CREPageClient() {
 
       {/* CTA BANNER */}
       <CTABanner
-        title="Secure Asset-Based Lending for Middle Market Commercial Real Estate Transactions"
+        title="Secure Asset-Based Lending for Commercial Real Estate Transactions"
         buttonText="Get Consultation Now"
       />
 
@@ -497,10 +497,10 @@ export default function CREPageClient() {
         <div className="mx-auto max-w-[1600px]">
           <FadeUp className="text-center max-w-3xl mx-auto mb-10">
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Middle Market Commercial Real Estate Financing Range
+              Commercial Real Estate Financing Range
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market commercial real estate financing typically supports institutional transactions within defined capital parameters.
+              commercial real estate financing typically supports institutional transactions within defined capital parameters.
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -607,7 +607,7 @@ export default function CREPageClient() {
               Why Partner With EPOCH Financial for Structured Commercial Real Estate Capital?
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market real estate platforms require structured capital solutions aligned with asset performance, sponsor strategy, and transaction timing.
+              real estate platforms require structured capital solutions aligned with asset performance, sponsor strategy, and transaction timing.
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -630,7 +630,7 @@ export default function CREPageClient() {
       <CTABanner
         title="Partner With a Structured Credit Advisor"
         description="Commercial real estate transactions require disciplined leverage, flexible capital structures, and reliable execution."
-        description2="EPOCH structures and facilitates credit solutions designed for middle market real estate sponsors pursuing acquisitions, refinancing strategies, and transitional asset investments."
+        description2="EPOCH structures and facilitates credit solutions designed for real estate sponsors pursuing acquisitions, refinancing strategies, and transitional asset investments."
         buttonText="Request a Quote"
       />
 

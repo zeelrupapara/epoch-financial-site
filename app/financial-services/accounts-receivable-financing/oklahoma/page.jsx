@@ -10,7 +10,7 @@ const data = {
   "state": "Oklahoma",
   "hero": {
     "title": "Accounts Receivable Financing in Oklahoma for Middle-Market Businesses",
-    "intro": "EPOCH Financial works with Oklahoma middle-market companies to evaluate accounts receivable financing opportunities ranging from $10 million to $1 billion. We assess receivables performance, customer payment patterns, and available borrowing capacity to help align financing structures with liquidity demands and business objectives.",
+    "intro": "EPOCH Financial works with Oklahoma middle-market companies to evaluate accounts receivable financing opportunities ranging from $10 million to $250 million and above. We assess receivables performance, customer payment patterns, and available borrowing capacity to help align financing structures with liquidity demands and business objectives.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$1B"
+        "value": "$10MM–$250MM+"
       },
       {
         "label": "Eligible Collateral",

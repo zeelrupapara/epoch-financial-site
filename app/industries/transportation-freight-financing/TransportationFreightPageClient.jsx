@@ -205,7 +205,7 @@ const sectorsSupported = [
 const financingStats = [
   {
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
     icon: "payments",
     desc: "",
   },
@@ -323,7 +323,7 @@ const faqs = {
     {
       question: "Who can benefit from transportation financing solutions?",
       answer:
-        "Middle market trucking companies, freight brokers, 3PL providers, and logistics platforms can benefit from financing aligned with freight volumes, receivables cycles, and operational demands. These solutions are particularly relevant for businesses managing high shipment volumes and tight operating margins.",
+        "trucking corporations, freight brokers, 3PL providers, and logistics platforms can benefit from financing aligned with freight volumes, receivables cycles, and operational demands. These solutions are particularly relevant for businesses managing high shipment volumes and tight operating margins.",
     },
     {
       question:
@@ -366,10 +366,10 @@ export default function TransportationFreightPageClient() {
                 TRANSPORTATION
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Middle Market Financing Solutions for Transportation Businesses
+                Financing Solutions for Transportation Businesses
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Scalable financing solutions support middle market transportation
+                Scalable financing solutions support transportation
                 companies by aligning capital with growth, enhancing liquidity,
                 funding fleet expansion, and ensuring flexibility to manage
                 evolving operational and cash flow demands.
@@ -407,7 +407,7 @@ export default function TransportationFreightPageClient() {
 
             {[
               {
-                text: "Middle market transportation companies operate within a revenue model driven by freight volumes, contracted shipments, and delivery cycles, where cash flow realization is often delayed due to invoicing timelines and extended payment terms.",
+                text: "transportation corporations operate within a revenue model driven by freight volumes, contracted shipments, and delivery cycles, where cash flow realization is often delayed due to invoicing timelines and extended payment terms.",
                 icon: "local_shipping",
                 tag: "Revenue Model",
               },
@@ -794,10 +794,10 @@ export default function TransportationFreightPageClient() {
         <div className="mx-auto max-w-[1600px]">
           <FadeUp className="text-center max-w-3xl mx-auto mb-12">
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Middle Market Transportation Industry <br className="lg:block hidden" /> Financing Parameters
+              Transportation Industry <br className="lg:block hidden" /> Financing Parameters
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Transportation financing for middle market companies typically
+              Transportation financing for corporations typically
               operates within ranges aligned with fleet scale, freight volumes,
               and receivables intensity.
             </p>

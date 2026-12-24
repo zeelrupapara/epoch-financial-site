@@ -234,7 +234,7 @@ const whyEpoch = [
   },
   {
     number: "03",
-    title: "Focused on Middle Market Dynamics",
+    title: "Focused on Corporate Dynamics",
     description:
       "Approaches are designed specifically for companies operating at scale, where capital needs extend beyond conventional structures, supporting multi-platform operations, regional expansion, and diversified revenue streams.",
   },
@@ -322,7 +322,7 @@ export default function MediaTelecomPageClient() {
                 MEDIA & TELECOMMUNICATIONS INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Financial Solutions for Middle Market Media &amp; Telecommunications Platforms
+                Financial Solutions for Media &amp; Telecommunications Platforms
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
                 Structured capital solutions for media and telecommunications companies are aligned with
@@ -357,7 +357,7 @@ export default function MediaTelecomPageClient() {
                 </h2>
               </FadeUp>
               <div className="shrink-0 bg-primary/5 border border-primary/20 rounded-2xl px-6 py-5 flex flex-col gap-1">
-                <span className="text-[28px] font-extrabold text-primary leading-none">$10M–$1B</span>
+                <span className="text-[28px] font-extrabold text-primary leading-none">$10M–$250M+</span>
                 <span className="text-[11px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
             </div>
@@ -648,7 +648,7 @@ export default function MediaTelecomPageClient() {
               Media &amp; Telecommunications Financing Size and Structure
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-4 leading-relaxed">
-              Financing solutions are structured for middle market media and telecommunications companies
+              Financing solutions are structured for media and telecommunications corporations
               operating within defined capital frameworks and scalable business models.
             </p>
           </FadeUp>
@@ -659,8 +659,8 @@ export default function MediaTelecomPageClient() {
               {
                 icon: "payments",
                 label: "Financing Capabilities",
-                value: "$10M–$1B",
-                sub: "Scalable capital for middle market operators",
+                value: "$10M–$250M+",
+                sub: "Scalable capital for corporate operators",
               },
               {
                 icon: "bar_chart",
@@ -716,7 +716,7 @@ export default function MediaTelecomPageClient() {
               Core Benefits of Capital Solutions for Media &amp; Telecommunications Sector
             </h2>
             <p className="text-body-gray text-sm mt-4 leading-relaxed max-w-2xl">
-              Structured capital solutions support middle market telecommunications companies with the
+              Structured capital solutions support telecommunications corporations with the
               liquidity, flexibility, and scalability required to manage infrastructure investments,
               subscriber growth, and recurring revenue cycles while maintaining operational stability
               across evolving network and technology environments.
@@ -764,7 +764,7 @@ export default function MediaTelecomPageClient() {
               </h2>
               <div className="w-12 h-1 rounded-full bg-primary" />
               <p className="text-body-gray text-[13px] leading-relaxed">
-                Middle market media and telecommunications companies operate within dynamic, capital-intensive
+                media and telecommunications corporations operate within dynamic, capital-intensive
                 environments shaped by evolving technologies, recurring revenue models, and continuous
                 infrastructure demands. Structured capital approaches are designed to align with these
                 complexities, supporting operational consistency and long-term scalability.

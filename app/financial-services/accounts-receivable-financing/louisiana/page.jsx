@@ -10,7 +10,7 @@ const data = {
   "state": "Louisiana",
   "hero": {
     "title": "Accounts Receivable Financing in Louisiana",
-    "intro": "We advise Louisiana middle-market companies on accounts receivable financing opportunities ranging from $10MM to $1B. Our approach considers receivables quality, customer payment patterns, existing debt obligations, and working capital requirements to assess potential financing capacity.",
+    "intro": "We advise Louisiana middle-market companies on accounts receivable financing opportunities ranging from $10MM to $250MM+. Our approach considers receivables quality, customer payment patterns, existing debt obligations, and working capital requirements to assess potential financing capacity.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -19,7 +19,7 @@ const data = {
     "rows": [
       {
         "label": "Financing Facility",
-        "value": "$10MM–$1B"
+        "value": "$10MM–$250MM+"
       },
       {
         "label": "Eligible Collateral",

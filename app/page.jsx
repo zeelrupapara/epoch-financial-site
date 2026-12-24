@@ -136,7 +136,7 @@ export default function HomePage() {
                 Custom-Structured, Collateral-Backed Lending Advisory
               </h1>
               <p className="text-white xl:text-[26px] lg:text-[22px] text-[18px] font-semibold leading-tight">
-                $10 Million to $1 billion
+                $10 Million to $250 Million and Above
               </p>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
                 Established in 1999, EPOCH Financial is an independent commercial finance advisory firm. We arrange custom-structured, collateral-backed credit facilities for corporations, private equity firms, and their portfolio companies nationwide.

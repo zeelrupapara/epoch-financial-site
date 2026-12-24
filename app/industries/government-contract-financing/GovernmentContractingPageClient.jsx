@@ -166,7 +166,7 @@ const financingParams = [
   {
     icon: "payments",
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
   },
   {
     icon: "trending_up",
@@ -244,7 +244,7 @@ const whyEpoch = [
   },
   {
     icon: "corporate_fare",
-    title: "Dedicated Middle Market Focus",
+    title: "Dedicated Corporate Focus",
     description:
       "Solutions are designed specifically for companies operating between traditional bank lending and large institutional capital providers.",
   },
@@ -322,7 +322,7 @@ export default function GovernmentContractingPageClient() {
                 GOVERNMENT CONTRACTING INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Middle Market Credit Solutions for Government Contractors
+                Credit Solutions for Government Contractors
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
                 Structured capital solutions for government contractors financing designed specifically for middle market
@@ -356,7 +356,7 @@ export default function GovernmentContractingPageClient() {
               </h2>
               <div className="w-14 h-1 rounded-full bg-primary" />
               <p className="text-body-gray text-sm leading-relaxed mt-2">
-                Middle market government contractors operate within a revenue model defined by awarded contracts, yet
+                government contractors operate within a revenue model defined by awarded contracts, yet
                 cash flow realization is often delayed due to approval processes, milestone billing, and government
                 payment timelines.
               </p>
@@ -581,10 +581,10 @@ export default function GovernmentContractingPageClient() {
               Transaction Profile
             </span>
             <h2 className="text-white 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Middle Market Government Contract Financing Parameters
+              Government Contract Financing Parameters
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-4 leading-relaxed">
-              Government contract financing for middle market companies typically operates within defined ranges:
+              Government contract financing for corporations typically operates within defined ranges:
             </p>
             <p className="text-white/35 text-sm mt-1">Typical transaction profile:</p>
           </FadeUp>
@@ -735,11 +735,11 @@ export default function GovernmentContractingPageClient() {
                   Our Commitment
                 </span>
                 <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-                  Why Middle Market Government Contractors Partner with EPOCH Financial
+                  Why Government Contractors Partner with EPOCH Financial
                 </h2>
                 <p className="text-body-gray md:text-base text-sm leading-relaxed max-w-3xl">
                   Credit facilities are structured to align capital with contract cycles, execution demands, and growth
-                  objectives, ensuring consistent, scalable performance for middle market government contractors.
+                  objectives, ensuring consistent, scalable performance for government contractors.
                 </p>
               </div>
             </div>
@@ -787,7 +787,7 @@ export default function GovernmentContractingPageClient() {
       {/* ── FINAL CTA ── */}
       <CTABanner
         title={"Partner with a Government Contract\nFinancing Provider"}
-        description="Government contractors require consistent access to structured capital to support execution, liquidity management, and scalable growth. Credit facilities are structured to align with the operational realities of middle market government contractors."
+        description="Government contractors require consistent access to structured capital to support execution, liquidity management, and scalable growth. Credit facilities are structured to align with the operational realities of government contractors."
         buttonText="Contact Our Team"
         bgImage="/assets/images/cta-bg-alt3.jpg"
       />

@@ -17,7 +17,7 @@ const creditSolutions = [
     label: "Receivables Financing",
     title: "Operational Liquidity & Receivables Financing",
     description:
-      "Maintaining consistent cash flow is critical for service companies managing billing cycles and milestone-based payments. We advise on and structure accounts receivable financing for middle market service companies, enabling liquidity through contracted receivables. Accounts receivable financing supports ongoing working capital requirements across operations.",
+      "Maintaining consistent cash flow is critical for service companies managing billing cycles and milestone-based payments. We advise on and structure accounts receivable financing for service corporations, enabling liquidity through contracted receivables. Accounts receivable financing supports ongoing working capital requirements across operations.",
     useCasesTitle: "Typical use cases include:",
     useCases: [
       "Managing delays in client payments and billing cycles",
@@ -163,7 +163,7 @@ const capitalStats = [
   {
     icon: "payments",
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
   },
   {
     icon: "trending_up",
@@ -295,7 +295,7 @@ export default function BusinessServicesPageClient() {
                 BUSINESS SERVICES INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Tailored Credit Advisory for Service-Based Middle Market Companies
+                Tailored Credit Advisory for Service-Based Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
                 We advise on and structure flexible credit facilities aligned with contract-driven revenue models,
@@ -591,7 +591,7 @@ export default function BusinessServicesPageClient() {
               Credit Size and Capital Frameworks Across Service-Based Enterprises
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-4 leading-relaxed">
-              Financing solutions are structured for middle market service-based companies operating within defined
+              Financing solutions are structured for service-based companies operating within defined
               capital parameters and institutional credit frameworks.
             </p>
           </FadeUp>
@@ -699,7 +699,7 @@ export default function BusinessServicesPageClient() {
               Why Partner with EPOCH Financial for Business Services Financing
             </h2>
             <p className="text-body-gray md:text-base text-sm leading-relaxed">
-              EPOCH Financial acts as an advisor to middle market business services companies, structuring and
+              EPOCH Financial acts as an advisor to business services corporations, structuring and
               executing financing solutions aligned with contract-based revenue models, workforce intensity, and
               multi-client operating environments. We structure and execute financing strategies aligned with
               contract-driven revenue models, including opportunity positioning, lender selection, and execution.

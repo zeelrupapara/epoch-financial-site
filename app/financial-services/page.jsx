@@ -91,7 +91,7 @@ export default function FinancialServicesPage() {
                 Senior Secured Working Capital Solutions
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Structured credit solutions for middle market companies seeking disciplined liquidity access, receivable-based borrowing capacity, and dependable capital support aligned with operational performance, financial transparency, and long-term business continuity.
+                Structured credit solutions for corporations seeking disciplined liquidity access, receivable-based borrowing capacity, and dependable capital support aligned with operational performance, financial transparency, and long-term business continuity.
               </p>
               <Link
                 href="/contact"
@@ -112,7 +112,7 @@ export default function FinancialServicesPage() {
               <FadeUp delay={80}>
                 <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">About EPOCH Financial</p>
                 <h2 className="text-secondary 2xl:text-[34px] lg:text-[26px] md:text-[24px] text-[22px] font-bold leading-tight">
-                  Structured Credit Advisory for Middle Market and Large Corporations
+                  Structured Credit Advisory for and Large Corporations
                 </h2>
               </FadeUp>
             </div>

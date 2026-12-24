@@ -148,7 +148,7 @@ const sectorsSupported = [
 const financingStats = [
   {
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
     icon: "payments",
     desc: "",
   },
@@ -302,11 +302,11 @@ export default function OilGasPageClient() {
                 OIL &amp; GAS
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Middle Market Oil &amp; Gas Credit Facilities and Structured
+                Oil &amp; Gas Credit Facilities and Structured
                 Energy Financing
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Credit facilities for middle market oil and gas companies structured around reserve value, production cycles, and contract-backed revenues to support operations, liquidity, and disciplined growth.
+                Credit facilities for oil and gas corporations structured around reserve value, production cycles, and contract-backed revenues to support operations, liquidity, and disciplined growth.
               </p>
               <Link
                 href="/contact"
@@ -484,7 +484,7 @@ export default function OilGasPageClient() {
               Industries Supported Across Oil &amp; Gas Sectors
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market oil and gas businesses require credit structures aligned with asset strength, production efficiency, and contract-driven cash flows.
+              oil and gas businesses require credit structures aligned with asset strength, production efficiency, and contract-driven cash flows.
             </p>
           </FadeUp>
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -584,7 +584,7 @@ export default function OilGasPageClient() {
               Mid Market Oil &amp; Gas Energy Financing Range
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market oil and gas financing supports companies operating
+              oil and gas financing supports corporations operating
               within defined capital ranges, aligned with asset intensity,
               reserve value, and production scale across upstream and midstream
               segments.

@@ -135,7 +135,7 @@ const sectorsSupported = [
 const financingStats = [
   {
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
     icon: "payments",
     desc: "",
   },
@@ -201,9 +201,9 @@ const whyPartner = [
   },
   {
     icon: "business_center",
-    title: "Middle Market Specialization",
+    title: "Corporate Specialization",
     description:
-      "Focused on companies operating beyond traditional bank lending thresholds, providing flexible financing solutions designed to meet the capital needs of growing distribution and logistics businesses in the middle market segment.",
+      "Focused on companies operating beyond traditional bank lending thresholds, providing flexible financing solutions designed to meet the capital needs of growing distribution and logistics businesses in the segment.",
   },
   {
     icon: "verified",
@@ -243,7 +243,7 @@ const faqs = {
     },
     {
       question:
-        "What diligence is typically required for middle market distribution financing transactions?",
+        "What diligence is typically required for distribution financing transactions?",
       answer:
         "Diligence includes detailed reviews of financial statements, accounts receivable aging, inventory reports, customer contracts, supply chain relationships, and operational performance metrics to validate credit quality and structure alignment.",
     },
@@ -521,7 +521,7 @@ export default function DistributionLogisticsPageClient() {
                 Businesses
               </h2>
               <p className="text-white/60 md:text-base text-sm mt-4 leading-relaxed">
-                Financing solutions are structured for middle market companies
+                Financing solutions are structured for corporations
                 operating within defined capital parameters.
               </p>
               <p className="text-white/40 text-sm mt-6 leading-relaxed">
@@ -679,7 +679,7 @@ export default function DistributionLogisticsPageClient() {
       <CTABanner
         title="Work With a Dedicated Distribution &amp; Logistics Capital Partner"
         description="Distribution and logistics companies require dependable access to capital to manage inventory, maintain supply chains, and scale operations."
-        description2="Structured distribution financing and logistics funding solutions are delivered to align with the needs of middle market businesses."
+        description2="Structured distribution financing and logistics funding solutions are delivered to align with the needs of corporations."
         buttonText="Contact Our Team"
       />
 

@@ -10,7 +10,7 @@ const data = {
   "state": "Nevada",
   "hero": {
     "title": "Accounts Receivable Financing in Nevada",
-    "intro": "EPOCH Financial advises Nevada middle-market companies on accounts receivable financing ranging from $10MM–$1B. We assess receivables eligibility, borrowing capacity, existing debt, and working capital requirements to evaluate suitable financing structures.",
+    "intro": "EPOCH Financial advises Nevada middle-market companies on accounts receivable financing ranging from $10MM–$250MM+. We assess receivables eligibility, borrowing capacity, existing debt, and working capital requirements to evaluate suitable financing structures.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Financing Range",
-        "value": "$10MM–$1B"
+        "value": "$10MM–$250MM+"
       },
       {
         "label": "Primary Collateral",
@@ -203,7 +203,7 @@ const data = {
       },
       {
         "question": "What size of Nevada company can qualify for accounts receivable financing?",
-        "answer": "EPOCH Financial generally evaluates financing requirements of $10MM to $1B. Eligibility depends on receivables quality, customer creditworthiness, and the company's financial position."
+        "answer": "EPOCH Financial generally evaluates financing requirements of $10MM to $250MM+. Eligibility depends on receivables quality, customer creditworthiness, and the company's financial position."
       }
     ]
   }

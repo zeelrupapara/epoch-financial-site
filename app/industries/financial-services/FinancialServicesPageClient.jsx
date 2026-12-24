@@ -151,7 +151,7 @@ const segments = [
 ];
 
 const financingParams = [
-  { icon: "payments", label: "Financing Capabilities", value: "$10M–$1B" },
+  { icon: "payments", label: "Financing Capabilities", value: "$10M–$250M+" },
   { icon: "trending_up", label: "Geographic Coverage", value: "Nationwide" },
   { icon: "track_changes", label: "Established", value: "1999" },
 ];
@@ -318,10 +318,10 @@ export default function FinancialServicesPageClient() {
                 FINANCIAL SERVICES INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Middle Market Financial Services Capital Solutions and Structured Financing
+                Financial Services Capital Solutions and Structured Financing
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
-                Strategic capital solutions for middle market financial services platforms, structured around
+                Strategic capital solutions for financial services platforms, structured around
                 recurring fee income, portfolio performance, and contracted revenue streams to support
                 liquidity, platform scalability, and long-term value creation.
               </p>
@@ -647,7 +647,7 @@ export default function FinancialServicesPageClient() {
               Transaction Profile
             </span>
             <h2 className="text-white 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight">
-              Middle Market Financial Services Transaction Profile
+              Financial Services Transaction Profile
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-4 leading-relaxed">
               Capital solutions are structured for firms operating at scale, where revenue visibility and
@@ -717,7 +717,7 @@ export default function FinancialServicesPageClient() {
               </div>
 
               <p className="text-body-gray text-[14px] leading-relaxed">
-                Five structural advantages that define how EPOCH Financial approaches capital solutions for middle market financial services platforms.
+                Five structural advantages that define how EPOCH Financial approaches capital solutions for financial services platforms.
               </p>
 
               {/* Stat row */}

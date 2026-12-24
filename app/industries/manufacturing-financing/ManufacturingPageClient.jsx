@@ -147,7 +147,7 @@ const industriesSupported = [
 const financingStats = [
   {
     label: "Financing Capabilities",
-    value: "$10M–$1B",
+    value: "$10M–$250M+",
     icon: "payments",
     desc: "Structured facilities sized to match your operational scale and capital requirements",
   },
@@ -155,7 +155,7 @@ const financingStats = [
     label: "Geographic Coverage",
     value: "Nationwide",
     icon: "trending_up",
-    desc: "Middle market companies with consistent and measurable revenue generation",
+    desc: "corporations with consistent and measurable revenue generation",
   },
   {
     label: "Established",
@@ -223,9 +223,9 @@ const whyPartner = [
   },
   {
     icon: "business_center",
-    title: "Dedicated Middle Market Focus",
+    title: "Dedicated Corporate Focus",
     description:
-      "We focus specifically on middle market companies that operate between traditional bank lending and large institutional capital markets. Our financing solutions are structured to address the unique capital requirements of this segment.",
+      "We focus specifically on corporations that operate between traditional bank lending and large institutional capital markets. Our financing solutions are structured to address the unique capital requirements of this segment.",
   },
   {
     icon: "build",
@@ -298,10 +298,10 @@ export default function ManufacturingPageClient() {
                 MANUFACTURING &amp; INDUSTRIAL
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Manufacturing &amp; Industrial Credit Facilities for Structured Middle Market Capital
+                Manufacturing &amp; Industrial Credit Facilities for Structured Capital
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Structured credit solutions for middle market manufacturing and industrial companies designed to enhance liquidity,
+                Structured credit solutions for manufacturing and industrial corporations designed to enhance liquidity,
                 support operational execution, and enable disciplined expansion across capital-intensive production environments.
               </p>
               <Link
@@ -332,7 +332,7 @@ export default function ManufacturingPageClient() {
               {[
                 "Financing structures align with the operating profile of mid-market manufacturing and industrial businesses, focusing on production capacity, revenue consistency, customer diversification, and asset strength to support disciplined capital deployment.",
                 "These businesses operate within capital-intensive environments with ongoing inventory cycles and extended operating timelines. Financing solutions maintain liquidity, support operational stability, and enable scalable growth without disrupting core execution.",
-                "EPOCH Financial structures financing services tailored to middle market manufacturing and industrial businesses. The focus remains on delivering disciplined, flexible capital aligned with operational requirements and growth objectives.",
+                "EPOCH Financial structures financing services tailored to manufacturing and industrial businesses. The focus remains on delivering disciplined, flexible capital aligned with operational requirements and growth objectives.",
               ].map((text, i) => (
                 <FadeUp key={i} delay={i * 80}>
                   <div className="flex gap-4">
@@ -507,7 +507,7 @@ export default function ManufacturingPageClient() {
               Mid Market Manufacturing &amp; Industrial Financing Range
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              Middle market manufacturing financing typically supports companies operating within defined capital
+              manufacturing financing typically supports corporations operating within defined capital
               ranges. Typical transaction characteristics include:
             </p>
           </FadeUp>
@@ -607,7 +607,7 @@ export default function ManufacturingPageClient() {
               Why Partner With EPOCH Financial for Industrial &amp; Manufacturing Financing?
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-4 leading-relaxed">
-              We work with middle market manufacturing and industrial businesses that require capital partners with a
+              We work with manufacturing and industrial businesses that require capital partners with a
               clear understanding of production environments, asset structures, and supply chain dynamics.
             </p>
           </FadeUp>
@@ -649,7 +649,7 @@ export default function ManufacturingPageClient() {
       <CTABanner
         title="Partner With Manufacturing &amp; Industrial Capital Provider"
         description="Manufacturing companies require reliable access to capital to support production growth, equipment investment, and operational expansion."
-        description2="EPOCH provides structured financing solutions designed specifically for middle market manufacturing businesses."
+        description2="EPOCH provides structured financing solutions designed specifically for manufacturing businesses."
         buttonText="Contact Our Team"
       />
 

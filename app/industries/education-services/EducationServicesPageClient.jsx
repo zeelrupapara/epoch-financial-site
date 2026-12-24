@@ -321,10 +321,10 @@ export default function EducationServicesPageClient() {
                 EDUCATION SERVICES INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Middle Market Education Financing and Structured Credit Solutions
+                Education Financing and Structured Credit Solutions
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
-                Credit facilities for middle market education service providers structured around
+                Credit facilities for education service providers structured around
                 enrollment cycles, tuition receivables, and contract-backed revenues to support
                 operations, liquidity, and long-term institutional growth.
               </p>
@@ -387,7 +387,7 @@ export default function EducationServicesPageClient() {
           </div>
           <FadeUp className="mt-8">
             <div className="inline-flex items-center gap-4 bg-primary/5 border border-primary/15 rounded-2xl px-7 py-5">
-              <span className="text-[32px] font-extrabold text-primary leading-none">$10M–$1B</span>
+              <span className="text-[32px] font-extrabold text-primary leading-none">$10M–$250M+</span>
               <span className="text-[13px] text-body-gray font-medium uppercase tracking-wider">Financing Capabilities</span>
             </div>
           </FadeUp>
@@ -532,7 +532,7 @@ export default function EducationServicesPageClient() {
               Industries Supported Across Education Services
             </h2>
             <p className="text-body-gray text-[15px] mt-3 max-w-2xl leading-relaxed">
-              Middle market education service providers require credit structures aligned with
+              education service providers require credit structures aligned with
               enrollment trends, institutional strength, and contract-driven cash flows.
             </p>
           </FadeUp>
@@ -595,10 +595,10 @@ export default function EducationServicesPageClient() {
               Transaction Profile
             </span>
             <h2 className="text-white 2xl:text-[36px] lg:text-[30px] md:text-[26px] text-[22px] font-bold leading-tight max-w-2xl">
-              Middle Market Education Financing Range
+              Education Financing Range
             </h2>
             <p className="text-white/70 text-[15px] mt-3 max-w-2xl leading-relaxed">
-              Middle market education financing supports institutions operating within defined
+              education financing supports institutions operating within defined
               capital ranges aligned with enrollment scale, infrastructure, and revenue visibility.
             </p>
           </FadeUp>
@@ -613,7 +613,7 @@ export default function EducationServicesPageClient() {
                     Financing Capabilities
                   </p>
                   <p className="text-white 2xl:text-[32px] lg:text-[26px] text-[24px] font-extrabold leading-none">
-                    $10M–$1B
+                    $10M–$250M+
                   </p>
                 </div>
               </FadeUp>

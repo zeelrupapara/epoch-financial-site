@@ -459,7 +459,7 @@ export default function BridgePage() {
           <FadeUp className="mb-12">
             <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-3">Key Benefits</p>
             <h2 className="text-secondary 2xl:text-[36px] lg:text-[28px] md:text-[24px] text-[22px] font-bold leading-tight mb-4">
-              Benefits of Bridge Financing<br />for Middle Market Companies
+              Benefits of Commercial<br />Bridge Financing
             </h2>
             <p className="text-body-gray md:text-[15px] text-sm max-w-2xl leading-relaxed">
               Bridge capital solutions provide dependable short-term liquidity aligned with acquisition, refinancing, and transitional financing objectives.
@@ -513,8 +513,8 @@ export default function BridgePage() {
               Who Qualifies for Bridge Loan Financing
             </h2>
             <p className="text-body-gray md:text-base text-sm mt-2 leading-relaxed">
-              This bridge financing solution is designed for private and
-              publicly traded middle market companies as well as commercial real
+              This bridge financing solution is designed for privately held and
+              publicly traded corporations as well as commercial real
               estate investors with established revenue streams, institutional
               reporting, diversified operations, and defined refinancing or exit
               strategies.
@@ -552,7 +552,7 @@ export default function BridgePage() {
       {/* INDUSTRIES */}
       <IndustryCards
         title="Industries We Support With Commercial Bridge Financing"
-        description="We advise on and deliver access to bridge capital and commercial real estate financing solutions to middle market companies across multiple industries."
+        description="We advise on and deliver access to bridge capital and commercial real estate financing solutions to corporations across multiple industries."
         industries={industries}
       />
 

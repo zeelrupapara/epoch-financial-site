@@ -10,7 +10,7 @@ const data = {
   "state": "North Dakota",
   "hero": {
     "title": "Accounts Receivable Financing Services in North Dakota",
-    "intro": "We advise North Dakota middle-market companies on $10M–$1B accounts receivable financing opportunities. Our process evaluates eligible receivables, borrowing capacity, existing debt, and liquidity requirements to prepare lender-ready opportunities and coordinate financing execution.",
+    "intro": "We advise North Dakota middle-market companies on $10M–$250M+ accounts receivable financing opportunities. Our process evaluates eligible receivables, borrowing capacity, existing debt, and liquidity requirements to prepare lender-ready opportunities and coordinate financing execution.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM to $1B"
+        "value": "$10MM to $250MM+"
       },
       {
         "label": "Collateral",

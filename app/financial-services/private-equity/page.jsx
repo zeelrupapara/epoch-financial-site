@@ -35,11 +35,20 @@ export default function PrivateEquityPage() {
                 <span className="material-symbols-outlined" style={{ fontSize: 14 }}>domain</span>
                 PRIVATE EQUITY
               </span>
-              <h1 className="text-white xl:text-[44px] lg:text-[34px] text-[26px] font-extrabold leading-[1.15] tracking-tight">
-                Financing Solutions for Private Equity Firms &amp; Portfolio Companies
+              <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
+                Private Equity Financing
               </h1>
+              <p className="text-white xl:text-[26px] lg:text-[22px] text-[18px] font-semibold leading-tight">
+                $10 Million to $250 Million and Above
+              </p>
+              <p className="text-primary text-[13px] font-semibold uppercase tracking-widest">
+                Institutional Financing Solutions for Private Equity
+              </p>
               <p className="text-white/80 md:text-base text-sm leading-relaxed">
-                EPOCH Financial works directly with private equity sponsors, operating partners and portfolio company executives to facilitate access to institutional credit solutions supporting acquisitions, refinancing, recapitalizations and strategic growth initiatives.
+                EPOCH Financial arranges customized institutional debt financing solutions for private equity firms and their portfolio companies nationwide.
+              </p>
+              <p className="text-white/80 md:text-base text-sm leading-relaxed">
+                Through established relationships with institutional capital providers, private credit funds, and specialized non-bank lenders, EPOCH Financial facilitates complex financing transactions supporting acquisitions, leveraged buyouts, recapitalizations, refinancing, portfolio company growth, and corporate restructuring.
               </p>
               <Link
                 href="/contact"

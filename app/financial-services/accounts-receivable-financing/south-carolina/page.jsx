@@ -19,7 +19,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$1B"
+        "value": "$10MM–$250MM+"
       },
       {
         "label": "Eligible Collateral",
@@ -196,14 +196,14 @@ const data = {
   },
   "cta": {
     "title": "Discuss Your South Carolina Accounts Receivable Financing Requirements",
-    "body": "Contact our team to discuss your accounts receivable financing requirements and evaluate potential facility structures ranging from $10MM to $1B.",
+    "body": "Contact our team to discuss your accounts receivable financing requirements and evaluate potential facility structures ranging from $10MM to $250MM+.",
     "button": "Contact Our Team"
   },
   "faqs": {
     "items": [
       {
         "question": "What is the typical facility size for accounts receivable financing in South Carolina?",
-        "answer": "Accounts receivable financing opportunities generally range from $10MM to $1B. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, existing obligations, and overall financial performance."
+        "answer": "Accounts receivable financing opportunities generally range from $10MM to $250MM+. The potential facility size depends on eligible receivables, customer credit quality, concentration levels, existing obligations, and overall financial performance."
       },
       {
         "question": "Which South Carolina businesses may qualify for accounts receivable financing?",

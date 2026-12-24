@@ -10,7 +10,7 @@ const data = {
   "state": "Washington",
   "hero": {
     "title": "Accounts Receivable Financing in Washington",
-    "intro": "EPOCH Financial advises Washington middle-market companies on accounts receivable financing opportunities ranging from $10MM to $1B. We assess receivables quality, customer payment patterns, existing debt obligations, and working capital requirements to determine how outstanding invoices may support a financing structure.",
+    "intro": "EPOCH Financial advises Washington middle-market companies on accounts receivable financing opportunities ranging from $10MM to $250MM+. We assess receivables quality, customer payment patterns, existing debt obligations, and working capital requirements to determine how outstanding invoices may support a financing structure.",
     "cta": "Discuss Your Financing Requirements"
   },
   "profile": {
@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10MM–$1B"
+        "value": "$10MM–$250MM+"
       },
       {
         "label": "Primary Collateral",
@@ -286,7 +286,7 @@ const data = {
     "items": [
       {
         "question": "What size of company may qualify for accounts receivable financing in Washington?",
-        "answer": "We generally assess opportunities with facility requirements of $10MM to $1B. Actual suitability depends on receivables quality, financial performance, existing debt, and transaction requirements."
+        "answer": "We generally assess opportunities with facility requirements of $10MM to $250MM+. Actual suitability depends on receivables quality, financial performance, existing debt, and transaction requirements."
       },
       {
         "question": "How is borrowing capacity assessed for Washington businesses?",

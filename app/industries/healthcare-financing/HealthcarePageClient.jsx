@@ -178,7 +178,7 @@ const operatingSegments = [
 ];
 
 const financingParams = [
-  { icon: "payments", label: "Financing Capabilities", value: "$10M–$1B" },
+  { icon: "payments", label: "Financing Capabilities", value: "$10M–$250M+" },
   { icon: "trending_up", label: "Geographic Coverage", value: "Nationwide" },
   { icon: "track_changes", label: "Established", value: "1999" },
 ];
@@ -237,7 +237,7 @@ const whyEpoch = [
   },
   {
     icon: "corporate_fare",
-    title: "Middle Market Specialization",
+    title: "Corporate Specialization",
     description:
       "Solutions are focused on healthcare organizations operating beyond traditional bank thresholds, supporting flexible capital approaches suited to multi-site providers, specialty practices, and expanding healthcare platforms.",
   },
@@ -325,11 +325,11 @@ export default function HealthcarePageClient() {
                 HEALTHCARE INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[38px] text-[28px] font-extrabold leading-[1.12] tracking-tight">
-                Middle Market Credit Solutions for Healthcare Companies
+                Credit Solutions for Healthcare Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-xl leading-relaxed">
                 Mid-market healthcare companies require consistent working capital to manage receivables cycles, regulatory
-                costs, and operational demands. Structured middle market financing solutions help maintain liquidity,
+                costs, and operational demands. Structured financing solutions help maintain liquidity,
                 support expansion, and ensure financial stability.
               </p>
               <div className="flex flex-wrap items-center gap-4 mt-2">
@@ -632,7 +632,7 @@ export default function HealthcarePageClient() {
               Healthcare Industry Financing Size and Structure
             </h2>
             <p className="text-white/50 md:text-base text-sm mt-4 leading-relaxed">
-              Financing solutions are structured for middle market healthcare companies operating within clearly defined
+              Financing solutions are structured for healthcare corporations operating within clearly defined
               capital parameters and institutional frameworks.
             </p>
             <p className="text-white/35 text-sm mt-1">Typical transaction profile:</p>
@@ -740,7 +740,7 @@ export default function HealthcarePageClient() {
               </h2>
               <div className="w-14 h-1 rounded-full bg-primary" />
               <p className="text-body-gray text-sm leading-relaxed">
-                Structured and scalable capital solutions are provided to middle market healthcare operators across
+                Structured and scalable capital solutions are provided to healthcare operators across
                 complex care delivery models and multi-asset environments.
               </p>
 

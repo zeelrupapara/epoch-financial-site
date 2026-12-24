@@ -85,7 +85,7 @@ export default function IndustriesPage() {
                 Industry-Focused Structured Credit Solutions
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                EPOCH Financial provides structured credit advisory solutions for middle-market companies operating across industries that have recurring commercial receivables, predictable billing cycles, and established operational infrastructure supporting disciplined working capital structures.
+                EPOCH Financial provides structured credit advisory solutions for corporations operating across industries that have recurring commercial receivables, predictable billing cycles, and established operational infrastructure supporting disciplined working capital structures.
               </p>
               <Link
                 href="/contact"

@@ -137,6 +137,12 @@ const legacyIndustryRedirects = [
 ];
 
 // Legacy blog-post URLs (renamed slugs and bare /slug paths) → current /blog/slug.
+// Articles retired on 2026-12-23 (Todd's repositioning); the rebranded versions live on epochfunding.net.
+const retiredArticleRedirects = ["what-is-a-factoring-company", "hotel-financing", "invoice-factoring-guide", "how-does-factoring-work"].flatMap((slug) => [
+  { source: `/articles/${slug}`, destination: `https://www.epochfunding.net/blog/${slug}`, permanent: true },
+  { source: `/blog/${slug}`, destination: `https://www.epochfunding.net/blog/${slug}`, permanent: true },
+]);
+
 const blogRedirects = [
   { source: "/account-receivable-management-tips", destination: "/blog/account-receivable-management-tips", permanent: true },
   { source: "/accounting-for-factoring-receivables", destination: "/blog/accounting-for-factoring-receivables", permanent: true },
@@ -335,6 +341,7 @@ const nextConfig = {
       ...structureRedirects,
       ...legacyServiceRedirects,
       ...legacyIndustryRedirects,
+      ...retiredArticleRedirects,
       ...blogRedirects,
       // Legacy WordPress service-area pages (/business-loans/<state>[/city|/service]).
       // Per the SEO team's mapping these all 301 to the home page. Declared LAST

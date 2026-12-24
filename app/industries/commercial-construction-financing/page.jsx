@@ -73,7 +73,7 @@ const whyEpoch = [
   },
   {
     num: "05",
-    title: "Middle Market Specialization",
+    title: "Corporate Specialization",
     description:
       "Focused on companies operating beyond traditional bank thresholds, where structure, flexibility, and execution capability are critical.",
   },
@@ -123,10 +123,10 @@ export default function ConstructionPage() {
                 CONSTRUCTION INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Credit Solutions for Middle Market Construction Companies
+                Credit Solutions for Construction Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Credit facilities for middle market construction companies are structured around project timelines, contract cycles, and asset performance. We structure and execute credit facilities aligned with construction workflows, supporting project delivery, liquidity across active jobs, and disciplined capital management in complex operating environments.
+                Credit facilities for construction corporations are structured around project timelines, contract cycles, and asset performance. We structure and execute credit facilities aligned with construction workflows, supporting project delivery, liquidity across active jobs, and disciplined capital management in complex operating environments.
               </p>
               <Link
                 href="#opportunity"
@@ -232,7 +232,7 @@ export default function ConstructionPage() {
                 Construction Industry Financing Size and Structure
               </h2>
               <p className="text-white/60 text-sm md:text-base leading-relaxed">
-                Credit facilities are structured for middle market construction companies based on contract backlog, receivables quality, and asset coverage. We design and execute these facilities in coordination with lenders, aligning structure, sizing, and availability with project-driven cash flow dynamics.
+                Credit facilities are structured for construction corporations based on contract backlog, receivables quality, and asset coverage. We design and execute these facilities in coordination with lenders, aligning structure, sizing, and availability with project-driven cash flow dynamics.
               </p>
             </FadeUp>
             {/* Right — stat blocks */}
@@ -240,7 +240,7 @@ export default function ConstructionPage() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-white/10 rounded-2xl overflow-hidden mb-6">
                 <div className="bg-[#0c2d50] p-8 flex flex-col gap-1">
                   <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-2">Financing Capabilities</p>
-                  <p className="text-white text-3xl font-extrabold">$10M–$1B</p>
+                  <p className="text-white text-3xl font-extrabold">$10M–$250M+</p>
                 </div>
                 <div className="bg-[#0d3258] p-8 flex flex-col gap-1">
                   <p className="text-primary text-[11px] font-semibold uppercase tracking-widest mb-2">Geographic Coverage</p>
@@ -298,7 +298,7 @@ export default function ConstructionPage() {
               Why Partner with EPOCH Financial for Construction Capital Solutions 
             </h2>
             <p className="text-body-gray text-sm md:text-base leading-relaxed mt-4">
-              EPOCH Financial works alongside middle market construction companies requiring structured and scalable capital solutions across complex project cycles and asset-intensive environments. 
+              EPOCH Financial works alongside construction corporations requiring structured and scalable capital solutions across complex project cycles and asset-intensive environments. 
             </p>
           </FadeUp>
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">

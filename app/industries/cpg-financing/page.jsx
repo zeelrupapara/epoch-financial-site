@@ -58,7 +58,7 @@ const whyEpoch = [
       "Each financing solution is tailored to receivables quality, inventory composition, and sales channels, ensuring capital structures align with operating models, growth strategies, and evolving market conditions.",
   },
   {
-    title: "Middle Market Specialization",
+    title: "Corporate Specialization",
     description:
       "Focused on companies operating beyond conventional bank thresholds, supporting flexible capital strategies designed to align with growth-stage CPG businesses with complex working capital and supply chain requirements.",
   },
@@ -120,10 +120,10 @@ export default function ConsumerPackagedPage() {
                 CONSUMER PACKAGED GOODS INDUSTRY
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Middle Market Financing for Consumer Product Companies
+                Financing for Consumer Product Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Middle market consumer packaged goods companies require scalable liquidity solutions through middle market CPG financing to manage inventory, production, and distribution cycles. Consumer packaged goods financing solutions provide liquidity, align capital with cash flow, and support operational scale across production and distribution cycles.
+                consumer packaged goods corporations require scalable liquidity solutions through CPG financing to manage inventory, production, and distribution cycles. Consumer packaged goods financing solutions provide liquidity, align capital with cash flow, and support operational scale across production and distribution cycles.
               </p>
               <Link
                 href="#opportunity"
@@ -254,7 +254,7 @@ export default function ConsumerPackagedPage() {
           <FadeUp delay={140}>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-white/10 mb-12">
               <div className="flex flex-col items-center text-center px-8 py-6">
-                <span className="text-primary xl:text-[48px] lg:text-[38px] text-[32px] font-black leading-none mb-2">$10M–$1B</span>
+                <span className="text-primary xl:text-[48px] lg:text-[38px] text-[32px] font-black leading-none mb-2">$10M–$250M+</span>
                 <span className="text-white/55 text-sm font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
               <div className="flex flex-col items-center text-center px-8 py-6">
@@ -270,7 +270,7 @@ export default function ConsumerPackagedPage() {
           <FadeUp delay={200}>
             <div className="border-t border-white/10 pt-8 max-w-3xl mx-auto text-center">
               <p className="text-white/60 text-sm md:text-base leading-relaxed mb-2">
-                Borrowing base facilities are structured for middle market consumer packaged goods companies operating within defined capital parameters.
+                Borrowing base facilities are structured for consumer packaged goods corporations operating within defined capital parameters.
               </p>
               <p className="text-white/45 text-sm leading-relaxed">
                 Borrowers include manufacturers, brand owners, private label producers, and sponsor-backed CPG platforms. Each facility is structured using borrowing base financing CPG methodologies based on receivables quality, inventory profile, and distribution channels.
@@ -375,7 +375,7 @@ export default function ConsumerPackagedPage() {
                 Consumer packaged goods companies require consistent access to capital to support production cycles, manage inventory, and execute across complex, multi-channel distribution networks.
               </p>
               <p className="text-white/55 text-sm md:text-base leading-relaxed mb-10">
-                Structured financing frameworks are designed to align with the working capital dynamics of middle market CPG businesses, enabling operational efficiency and scalable growth.
+                Structured financing frameworks are designed to align with the working capital dynamics of CPG businesses, enabling operational efficiency and scalable growth.
               </p>
               <Link
                 href="/contact"

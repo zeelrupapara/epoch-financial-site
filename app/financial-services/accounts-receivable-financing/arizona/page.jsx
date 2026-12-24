@@ -20,7 +20,7 @@ const data = {
     "rows": [
       {
         "label": "Facility Size",
-        "value": "$10 million to $1 billion"
+        "value": "$10 million to $250 million and above"
       },
       {
         "label": "Eligible Receivables",

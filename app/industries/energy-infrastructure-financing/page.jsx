@@ -124,10 +124,10 @@ export default function EnergyInfrastructurePage() {
                 ENERGY &amp; INFRASTRUCTURE
               </span>
               <h1 className="text-white xl:text-[48px] lg:text-[36px] text-[28px] font-extrabold leading-[1.15] tracking-tight">
-                Credit Solutions for Middle Market Energy &amp; Infrastructure Companies
+                Credit Solutions for Energy &amp; Infrastructure Companies
               </h1>
               <p className="text-white/80 md:text-base text-sm max-w-2xl leading-relaxed">
-                Structured capital strategies for middle market energy and infrastructure companies align financing with project cycles, contracts, and receivables — supporting execution, equipment investment, and sustained growth while maintaining liquidity discipline.
+                Structured capital strategies for energy and infrastructure corporations align financing with project cycles, contracts, and receivables — supporting execution, equipment investment, and sustained growth while maintaining liquidity discipline.
               </p>
               <Link
                 href="#opportunity"
@@ -152,7 +152,7 @@ export default function EnergyInfrastructurePage() {
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-16">
             <FadeUp className="lg:w-[52%]" delay={120}>
               <p className="text-body-gray text-sm md:text-[17px] leading-relaxed font-medium border-l-4 border-primary pl-6 italic">
-                Capital solutions play a critical role in supporting energy and infrastructure operations by aligning financial resources with extended project cycles and capital-intensive execution. For middle market companies, access to structured capital enables investment in equipment, mobilization, and project delivery without disrupting cash flow stability.
+                Capital solutions play a critical role in supporting energy and infrastructure operations by aligning financial resources with extended project cycles and capital-intensive execution. For corporations, access to structured capital enables investment in equipment, mobilization, and project delivery without disrupting cash flow stability.
               </p>
             </FadeUp>
             <FadeUp className="lg:w-[48%] flex flex-col gap-5" delay={180}>
@@ -179,7 +179,7 @@ export default function EnergyInfrastructurePage() {
           <FadeUp delay={140}>
             <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-white/10 mb-10">
               <div className="flex flex-col items-center text-center px-8 py-6">
-                <span className="text-primary xl:text-[44px] lg:text-[36px] text-[30px] font-black leading-none mb-2">$10M–$1B</span>
+                <span className="text-primary xl:text-[44px] lg:text-[36px] text-[30px] font-black leading-none mb-2">$10M–$250M+</span>
                 <span className="text-white/55 text-sm font-medium uppercase tracking-wider">Financing Capabilities</span>
               </div>
               <div className="flex flex-col items-center text-center px-8 py-6">
@@ -195,7 +195,7 @@ export default function EnergyInfrastructurePage() {
           <FadeUp delay={200}>
             <div className="border-t border-white/10 pt-8 max-w-3xl mx-auto text-center">
               <p className="text-white/60 text-sm md:text-base leading-relaxed mb-2">
-                Financing solutions are structured for middle market energy and infrastructure companies operating across capital-intensive, project-driven business models.
+                Financing solutions are structured for energy and infrastructure corporations operating across capital-intensive, project-driven business models.
               </p>
               <p className="text-white/45 text-sm leading-relaxed">
                 Companies include energy services firms, power and utility contractors, infrastructure developers, EPC contractors, and equipment-intensive operators. Each structure is aligned with receivables, progress billings, contract strength, and counterparty performance.
@@ -250,7 +250,7 @@ export default function EnergyInfrastructurePage() {
                 Why Partner with EPOCH Financial for Energy &amp; Infrastructure Capital
               </h2>
               <p className="text-body-gray text-sm md:text-base leading-relaxed mb-8">
-                Middle market energy and infrastructure companies operate in capital-intensive, project-driven environments shaped by long timelines, milestone billing, and complex counterparty structures. Capital strategies are designed to align with these dynamics, supporting execution and long-term scalability.
+                energy and infrastructure corporations operate in capital-intensive, project-driven environments shaped by long timelines, milestone billing, and complex counterparty structures. Capital strategies are designed to align with these dynamics, supporting execution and long-term scalability.
               </p>
               <Link
                 href="/about"
