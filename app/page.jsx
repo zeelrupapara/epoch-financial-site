@@ -322,8 +322,7 @@ export default function HomePage() {
             {approachCards.map((card, i) => (
               <FadeUp key={card.title} delay={i * 100}>
                 <div className={`relative flex flex-col items-center text-center px-8 py-8 lg:py-0 ${i < approachCards.length - 1 ? "lg:border-r border-b lg:border-b-0 border-secondary/10" : ""}`}>
-                  <span className="text-[72px] font-black text-secondary/[0.04] leading-none select-none absolute top-0 lg:-top-2">0{i + 1}</span>
-                  <div className="relative z-10 flex flex-col items-center gap-3 mt-6">
+                  <div className="relative z-10 flex flex-col items-center gap-3">
                     <span className="material-symbols-outlined text-primary" style={{ fontSize: 32 }}>{card.icon}</span>
                     <h3 className="lg:text-xl md:text-lg text-base font-bold text-secondary">{card.title}</h3>
                     <div className="w-8 h-[2px] bg-primary/40 rounded-full" />
