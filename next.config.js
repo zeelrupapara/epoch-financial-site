@@ -337,6 +337,15 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Retired Atenhan family site (formerly a subdomain of epochfinancial.com,
+      // now at www.atenhan.com). Matched on the Host header only, so the main
+      // epochfinancial.com hostnames are unaffected.
+      ...["atenhan.epochfinancial.com", "www.atenhan.epochfinancial.com"].map((host) => ({
+        source: "/:path*",
+        has: [{ type: "host", value: host }],
+        destination: "https://www.atenhan.com/",
+        permanent: true,
+      })),
       ...pageRedirects,
       ...structureRedirects,
       ...legacyServiceRedirects,
